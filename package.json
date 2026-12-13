@@ -1,0 +1,9 @@
+{
+  "name": "equity-calc",
+  "private": true,
+  "description": "Draft static site: free calculators for startup employees and founders.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}

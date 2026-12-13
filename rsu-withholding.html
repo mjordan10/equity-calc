@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>RSU withholding gap calculator (2026) | Equity Calc</title>
+  <meta name="description" content="See whether the 22% federal withholding on your RSU vests covers your 2026 tax, and how much you may owe at filing.">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/rsu-withholding.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner" role="note">Draft site. Figures pending review by a CPA. Not tax advice.</div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Equity Calc</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html" aria-current="page">RSU withholding</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>RSU withholding gap calculator (2026)</h1>
+    <p class="lede">Employers usually withhold a flat 22% federal income tax on RSU vests. If your real tax rate is higher, you owe the difference when you file. Estimate that gap here.</p>
+    <p class="draft-note">Draft: figures pending review by a CPA</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Your 2026 pay</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="status">Filing status</label>
+            <select id="status">
+              <option value="single">Single</option>
+              <option value="mfj">Married filing jointly</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="salary">Regular salary (household total if married)</label>
+            <span class="hint" id="salary-hint">Base pay for 2026, in dollars</span>
+            <input type="number" id="salary" inputmode="decimal" min="0" step="1000" value="200000" aria-describedby="salary-hint">
+          </div>
+          <div class="field">
+            <label for="bonus">Cash bonuses</label>
+            <span class="hint" id="bonus-hint">Also withheld at the flat rate</span>
+            <input type="number" id="bonus" inputmode="decimal" min="0" step="1000" value="0" aria-describedby="bonus-hint">
+          </div>
+          <div class="field">
+            <label for="rsu">RSU income from vests in 2026</label>
+            <span class="hint" id="rsu-hint">Share price at vest x shares vested, added up for the year</span>
+            <input type="number" id="rsu" inputmode="decimal" min="0" step="1000" value="150000" aria-describedby="rsu-hint">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Calculate</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p>The IRS treats RSU vests and bonuses as supplemental wages. Most employers withhold federal income tax on them at a flat 22%. Once your supplemental wages for the year pass $1 million, the rate on the excess is 37%.</p>
+    <p>Your actual tax depends on your bracket. If your RSUs push you into the 24%, 32%, 35% or 37% bracket, 22% is not enough and the gap shows up as a balance due when you file. This calculator works out the extra federal income tax your bonuses and RSUs cause, then compares it to what the flat rate withholds.</p>
+    <p>If the gap is large, you may want to raise withholding on your W-4 or make estimated tax payments during the year, since the IRS can charge a penalty for underpaying. IRS Publication 505 explains the rules.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>Federal income tax only, tax year 2026, single or married filing jointly.</li>
+      <li>Withholding on your regular salary roughly matches the tax on your salary.</li>
+      <li>Your employer uses the flat-rate method for all bonuses and RSU vests. Some employers use a different method.</li>
+      <li>You take the standard deduction and have no other income, deductions or credits.</li>
+      <li>Social Security and Medicare are withheld separately and are not included. The Additional Medicare Tax is not included.</li>
+      <li>State taxes are not modeled.</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>Single filer with a $200,000 salary and $150,000 of RSUs vesting in 2026, no cash bonus.</p>
+    <ul>
+      <li>Withheld on the RSUs: 22% x $150,000 = $33,000.</li>
+      <li>Tax on salary alone: $183,900 taxable after the $16,100 standard deduction, which gives $36,734.</li>
+      <li>Tax on salary plus RSUs: $333,900 taxable, which gives $85,634.25. Top bracket: 35%.</li>
+      <li>Extra tax caused by the RSUs: $85,634.25 - $36,734 = $48,900 (about 32.6% of the RSU income).</li>
+      <li>Likely owed at filing: $48,900 - $33,000 = <strong>about $15,900</strong>.</li>
+    </ul>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Draft: figures pending review by a CPA</p>
+      <ul id="sources"></ul>
+      <p>Any figure marked TODO-VERIFY has not yet been confirmed on an official page. All figures live in <code>js/tax-2026.js</code>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </footer>
+</body>
+</html>

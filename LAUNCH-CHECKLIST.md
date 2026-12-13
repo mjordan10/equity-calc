@@ -1,0 +1,40 @@
+# Launch checklist
+
+Things only the owner can do before Equity Calc goes live. Work roughly top to bottom.
+
+## Name and domain
+
+- [ ] Choose the final site name (Equity Calc is a working name).
+- [ ] Choose and buy a domain.
+- [ ] Point the domain at GitHub Pages (custom domain setting plus DNS records at the registrar) and turn on "Enforce HTTPS".
+
+## Hosting
+
+- [ ] Enable GitHub Pages for this repo: Settings > Pages > Deploy from a branch > `main` / root.
+- [ ] Note: GitHub Pages on a **private** repo needs a paid GitHub plan. On a free plan, make the repo public first.
+
+## Content and review
+
+- [ ] Replace every `AUTHOR_NAME` placeholder (about.html) with the real author name, and add a short bio.
+- [ ] Have a CPA review the tax pages: iso-amt.html, rsu-withholding.html, 83b-deadline.html, the assumptions on each, and `js/tax-2026.js`.
+- [ ] Resolve every `TODO-VERIFY` item in `js/tax-2026.js` (search the repo for TODO-VERIFY). Currently: Inauguration Day date rule for the 83(b) calculator.
+- [ ] Recheck the 50% AMT phase-out rate against the final 2026 Form 6251 instructions (it was read from the draft).
+- [ ] After review, remove the "Draft: figures pending review by a CPA" notes and the draft banner, and update the review status on about.html.
+- [ ] Remove `<meta name="robots" content="noindex">` from every page (search the repo for `noindex`).
+- [ ] Add a privacy policy page before adding analytics or ads (both set cookies), and a cookie consent banner if you will have EU or UK visitors.
+
+## Measurement
+
+- [ ] Add the site to Google Search Console and verify the domain.
+- [ ] Add a sitemap.xml and submit it in Search Console.
+- [ ] Add GA4 (Google Analytics 4).
+
+## Revenue
+
+- [ ] Apply to Google AdSense now (once the site is live and indexable).
+- [ ] Apply to Journey by Mediavine after the domain is 4 months old and the site has 5,000 monthly sessions.
+- [ ] Apply to finance affiliate programs (for example tax prep, equity management, brokerage or financial adviser referral programs). Label every referral link and add an affiliate disclosure.
+
+## Each new tax year
+
+- [ ] When the IRS publishes the next year's inflation adjustments, add a new figures file, update the worked examples and tests, and change the year on the pages.

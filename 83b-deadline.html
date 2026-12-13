@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>83(b) election deadline calculator | Equity Calc</title>
+  <meta name="description" content="Find the last day to file a section 83(b) election: 30 days after the transfer, moved past weekends and legal holidays.">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/83b-deadline.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner" role="note">Draft site. Figures pending review by a CPA. Not tax advice.</div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Equity Calc</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html" aria-current="page">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>83(b) election deadline calculator</h1>
+    <p class="lede">An 83(b) election must reach the IRS no later than 30 days after you receive restricted stock or early-exercise options. Miss it and you cannot fix it. Find your last day here.</p>
+    <p class="draft-note">Draft: figures pending review by a CPA</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Your stock</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="transfer">Transfer date</label>
+            <span class="hint" id="transfer-hint">The day the stock was issued or transferred to you (for an early exercise, the exercise date)</span>
+            <input type="date" id="transfer" value="2026-06-03" aria-describedby="transfer-hint">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Find deadline</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p>Section 83(b) lets you choose to be taxed on restricted stock when you receive it, instead of as it vests. If the stock is worth little today, that can mean little or no tax now, and future growth taxed later as capital gain. The trade-off: if you leave before vesting or the stock becomes worthless, you generally cannot get back tax you paid.</p>
+    <p>The election is due no later than 30 days after the transfer. The calculator counts 30 days starting the day after the transfer. If the 30th day falls on a Saturday, Sunday or legal holiday, federal law (26 U.S.C. 7503) treats the election as timely if filed on the next day that is not a Saturday, Sunday or legal holiday. For this rule, a legal holiday means a legal holiday in the District of Columbia, including days observed when a holiday falls on a weekend.</p>
+    <p>You mail the signed election (IRS Form 15620 or your own statement) to the IRS office where you file your return, and give a copy to your employer or the company. Do not wait for the last day. Many advisers suggest sending it by USPS certified mail with a dated receipt and keeping a copy.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>The transfer date you enter is correct. Ask the company if you are unsure.</li>
+      <li>Legal holidays are those in the District of Columbia (D.C. Code 28-2701), with the D.C. rules for holidays on a Saturday or Sunday.</li>
+      <li>If you file at an IRS office outside D.C., a statewide holiday in that state also counts. State holidays are not modeled here.</li>
+      <li>One-off closures, such as a day the President names as a holiday, are not modeled.</li>
+      <li>Inauguration Day is assumed to be January 20 every fourth year from 2029 (TODO-VERIFY).</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>Stock transferred on Wednesday, June 3, 2026.</p>
+    <ul>
+      <li>30 days later is Friday, July 3, 2026.</li>
+      <li>July 4, 2026 is a Saturday, so Friday, July 3 is the observed Independence Day holiday. Saturday and Sunday follow.</li>
+      <li>Last day to file: <strong>Monday, July 6, 2026</strong>. Filing by July 2 avoids relying on the holiday rule at all.</li>
+    </ul>
+
+    <h2>Legal holidays used</h2>
+    <p>The holidays this calculator skips for the year you pick appear below. The list includes New Year's Day, Martin Luther King Jr.'s Birthday, Washington's Birthday, D.C. Emancipation Day (April 16), Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day (Indigenous Peoples' Day in D.C.), Veterans Day, Thanksgiving, Christmas, and Inauguration Day every fourth year.</p>
+    <div class="table-wrap" id="holidays"></div>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Draft: figures pending review by a CPA</p>
+      <ul id="sources"></ul>
+      <p>Any figure marked TODO-VERIFY has not yet been confirmed on an official page. All figures live in <code>js/tax-2026.js</code>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </footer>
+</body>
+</html>

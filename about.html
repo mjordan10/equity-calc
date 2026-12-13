@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>About | Equity Calc</title>
+  <meta name="description" content="Who writes Equity Calc, how AI was used to build it, and its review status.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner" role="note">Draft site. Figures pending review by a CPA. Not tax advice.</div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Equity Calc</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>About Equity Calc</h1>
+    <p class="draft-note">Draft: figures pending review by a CPA</p>
+
+    <h2>Who writes it</h2>
+    <p>Equity Calc is written and maintained by AUTHOR_NAME. AUTHOR_NAME is responsible for every page on this site, including the math and the wording.</p>
+
+    <h2>Why it exists</h2>
+    <p>Startup equity comes with tax rules that are easy to get wrong and expensive to learn the hard way: the AMT on ISO exercises, under-withholding on RSUs, dilution you did not plan for, and an 83(b) deadline that cannot be extended. These calculators show the math in plain English so you can ask better questions of your tax adviser.</p>
+
+    <h2>How AI was used to build it</h2>
+    <p>This site was drafted with the help of Claude, an AI model made by Anthropic. Claude wrote the first version of the code, the calculator logic, the automated tests and the explanatory text, and looked up the 2026 tax figures on IRS pages and in the U.S. Code.</p>
+    <ul>
+      <li>Every tax figure lives in one file, <code>js/tax-2026.js</code>, with the source URL and the date it was read.</li>
+      <li>Any figure that could not be confirmed on an official page is marked TODO-VERIFY on the page where it is used.</li>
+      <li>The calculation code has automated tests, including tests that check the bracket tables against the amounts printed by the IRS.</li>
+      <li>AUTHOR_NAME reviews the content before it is published.</li>
+    </ul>
+
+    <h2>Review status</h2>
+    <ul>
+      <li>Status: draft. Not yet reviewed by a CPA or tax attorney.</li>
+      <li>Tax year covered: 2026, federal only.</li>
+      <li>Open items: Inauguration Day handling in the 83(b) calculator is marked TODO-VERIFY. The 50% AMT phase-out rate was read from the draft 2026 Form 6251 instructions and should be rechecked against the final version.</li>
+    </ul>
+
+    <h2>Money</h2>
+    <p>The calculators are free. The site may carry clearly labeled ads or referral links in the future. Those will never change the math.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </footer>
+</body>
+</html>

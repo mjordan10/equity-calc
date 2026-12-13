@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>ISO exercise AMT estimator (2026) | Equity Calc</title>
+  <meta name="description" content="Estimate 2026 federal alternative minimum tax (AMT) from exercising incentive stock options (ISOs).">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/iso-amt.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner" role="note">Draft site. Figures pending review by a CPA. Not tax advice.</div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Equity Calc</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html" aria-current="page">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>ISO exercise AMT estimator (2026)</h1>
+    <p class="lede">Exercising incentive stock options (ISOs) and holding the shares can trigger the alternative minimum tax (AMT). Estimate your 2026 federal AMT here.</p>
+    <p class="draft-note">Draft: figures pending review by a CPA</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Your 2026 income</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="status">Filing status</label>
+            <select id="status">
+              <option value="single">Single</option>
+              <option value="mfj">Married filing jointly</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="income">Wages and other ordinary income</label>
+            <span class="hint" id="income-hint">Total for 2026, before deductions, in dollars</span>
+            <input type="number" id="income" inputmode="decimal" min="0" step="1000" value="200000" aria-describedby="income-hint">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>ISO exercise</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="shares">Shares exercised</label>
+            <input type="number" id="shares" inputmode="numeric" min="0" step="1" value="10000">
+          </div>
+          <div class="field">
+            <label for="strike">Strike price per share</label>
+            <span class="hint" id="strike-hint">The price in your option grant</span>
+            <input type="number" id="strike" inputmode="decimal" min="0" step="0.01" value="1" aria-describedby="strike-hint">
+          </div>
+          <div class="field">
+            <label for="fmv">Fair market value per share at exercise</label>
+            <span class="hint" id="fmv-hint">Usually the latest 409A value for a private company</span>
+            <input type="number" id="fmv" inputmode="decimal" min="0" step="0.01" value="21" aria-describedby="fmv-hint">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Calculate</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p>When you exercise ISOs and keep the shares past December 31, you owe no regular income tax at exercise. But the spread between the fair market value and your strike price, called the bargain element, counts as income for the AMT.</p>
+    <p>Each year you pay the higher of two numbers: your regular income tax, or your tentative minimum tax. The tentative minimum tax is 26% (then 28% above a breakpoint) of your AMT income minus an exemption. The exemption shrinks as AMT income rises. The difference, if any, is your AMT.</p>
+    <p>For 2026 the exemption phases out faster than before: 50 cents for every dollar of AMT income above the threshold, up from 25 cents. AMT paid because of ISOs often comes back later as a credit (the minimum tax credit) in years when your regular tax is higher than your tentative minimum tax. If you sell the shares in the same calendar year you exercise, the spread is taxed as ordinary income instead and this AMT estimate does not apply.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>Federal tax only, tax year 2026, single or married filing jointly.</li>
+      <li>You take the standard deduction. The AMT does not allow it, so it is added back.</li>
+      <li>All other income is ordinary income. No long-term capital gains or qualified dividends.</li>
+      <li>No other AMT adjustments or preferences, and no tax credits.</li>
+      <li>You hold the shares past the end of 2026.</li>
+      <li>State taxes are not modeled. Some states, such as California, have their own AMT.</li>
+      <li>Payroll taxes and the net investment income tax are not included.</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>Single filer with $200,000 of wages exercises 10,000 ISOs with a $1 strike when the fair market value is $21.</p>
+    <ul>
+      <li>Bargain element: 10,000 x ($21 - $1) = $200,000. Cash to exercise: $10,000.</li>
+      <li>Regular tax: $200,000 - $16,100 standard deduction = $183,900 taxable, which gives $36,734 of tax.</li>
+      <li>AMT income: $200,000 + $200,000 = $400,000. That is below the $500,000 phase-out threshold, so the full $90,100 exemption applies.</li>
+      <li>Taxable excess: $400,000 - $90,100 = $309,900.</li>
+      <li>Tentative minimum tax: 26% of $244,500 plus 28% of $65,400 = $63,570 + $18,312 = $81,882.</li>
+      <li>AMT: $81,882 - $36,734 = <strong>$45,148</strong>.</li>
+      <li>With the same wages, this person could exercise about $31,384 of spread before any AMT is due.</li>
+    </ul>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Draft: figures pending review by a CPA</p>
+      <ul id="sources"></ul>
+      <p>Any figure marked TODO-VERIFY has not yet been confirmed on an official page. All figures live in <code>js/tax-2026.js</code>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </footer>
+</body>
+</html>

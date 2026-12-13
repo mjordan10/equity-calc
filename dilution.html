@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Startup dilution calculator | Equity Calc</title>
+  <meta name="description" content="See how your ownership changes through up to four funding rounds with option pool top-ups.">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/dilution.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner" role="note">Draft site. Figures pending review by a CPA. Not tax advice.</div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Equity Calc</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html" aria-current="page">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>Startup dilution calculator</h1>
+    <p class="lede">Each funding round issues new shares, so your slice of the company gets smaller even though your share count stays the same. Follow your ownership through up to four rounds.</p>
+    <p class="draft-note">Draft: figures pending review by a CPA</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Today</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="mine">Your shares</label>
+            <span class="hint" id="mine-hint">Shares plus options you hold</span>
+            <input type="number" id="mine" inputmode="numeric" min="0" step="1" value="100000" aria-describedby="mine-hint">
+          </div>
+          <div class="field">
+            <label for="total">Total fully diluted shares</label>
+            <span class="hint" id="total-hint">All shares, options and the unissued pool</span>
+            <input type="number" id="total" inputmode="numeric" min="1" step="1" value="10000000" aria-describedby="total-hint">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Round 1</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="r1-name">Round name</label>
+            <input type="text" id="r1-name" value="Seed" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="r1-inv">New investors get (% after the round)</label>
+            <input type="number" id="r1-inv" inputmode="decimal" min="0" max="99" step="0.1" value="20">
+          </div>
+          <div class="field">
+            <label for="r1-pool">Option pool top-up (% after the round)</label>
+            <span class="hint" id="r1-pool-hint">New pool shares only, 0 if none</span>
+            <input type="number" id="r1-pool" inputmode="decimal" min="0" max="99" step="0.1" value="10" aria-describedby="r1-pool-hint">
+          </div>
+          <div class="field">
+            <label for="r1-post">Post-money valuation (optional)</label>
+            <span class="hint" id="r1-post-hint">Company value right after the round, in dollars</span>
+            <input type="number" id="r1-post" inputmode="decimal" min="0" step="100000" value="12000000" aria-describedby="r1-post-hint">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Round 2</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="r2-name">Round name</label>
+            <input type="text" id="r2-name" value="Series A" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="r2-inv">New investors get (% after the round)</label>
+            <input type="number" id="r2-inv" inputmode="decimal" min="0" max="99" step="0.1" value="20">
+          </div>
+          <div class="field">
+            <label for="r2-pool">Option pool top-up (% after the round)</label>
+            <span class="hint" id="r2-pool-hint">New pool shares only, 0 if none</span>
+            <input type="number" id="r2-pool" inputmode="decimal" min="0" max="99" step="0.1" value="5" aria-describedby="r2-pool-hint">
+          </div>
+          <div class="field">
+            <label for="r2-post">Post-money valuation (optional)</label>
+            <span class="hint" id="r2-post-hint">Company value right after the round, in dollars</span>
+            <input type="number" id="r2-post" inputmode="decimal" min="0" step="100000" value="50000000" aria-describedby="r2-post-hint">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Round 3</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="r3-name">Round name</label>
+            <input type="text" id="r3-name" value="Series B" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="r3-inv">New investors get (% after the round)</label>
+            <input type="number" id="r3-inv" inputmode="decimal" min="0" max="99" step="0.1" value="15">
+          </div>
+          <div class="field">
+            <label for="r3-pool">Option pool top-up (% after the round)</label>
+            <span class="hint" id="r3-pool-hint">New pool shares only, 0 if none</span>
+            <input type="number" id="r3-pool" inputmode="decimal" min="0" max="99" step="0.1" value="3" aria-describedby="r3-pool-hint">
+          </div>
+          <div class="field">
+            <label for="r3-post">Post-money valuation (optional)</label>
+            <span class="hint" id="r3-post-hint">Company value right after the round, in dollars</span>
+            <input type="number" id="r3-post" inputmode="decimal" min="0" step="100000" value="200000000" aria-describedby="r3-post-hint">
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Round 4 (optional)</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="r4-name">Round name</label>
+            <input type="text" id="r4-name" value="" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="r4-inv">New investors get (% after the round)</label>
+            <input type="number" id="r4-inv" inputmode="decimal" min="0" max="99" step="0.1" value="">
+          </div>
+          <div class="field">
+            <label for="r4-pool">Option pool top-up (% after the round)</label>
+            <span class="hint" id="r4-pool-hint">New pool shares only, 0 if none</span>
+            <input type="number" id="r4-pool" inputmode="decimal" min="0" max="99" step="0.1" value="" aria-describedby="r4-pool-hint">
+          </div>
+          <div class="field">
+            <label for="r4-post">Post-money valuation (optional)</label>
+            <span class="hint" id="r4-post-hint">Company value right after the round, in dollars</span>
+            <input type="number" id="r4-post" inputmode="decimal" min="0" step="100000" value="" aria-describedby="r4-post-hint">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Calculate</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p>In a priced round, investors buy newly issued shares. If they buy 20% of the company after the round, everyone who held shares before now owns 80% of what they had. Companies often also add shares to the employee option pool in the same round, which dilutes existing holders again.</p>
+    <p>For each round, your new ownership is your old ownership times (1 - investor % - new pool %). If you enter a post-money valuation, the calculator shows your percentage times that valuation. That is a paper value. What you would receive in a sale can be much lower because investors usually get their money back first.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>You do not buy shares in any round.</li>
+      <li>Convertible notes and SAFEs that convert in a round are counted inside the investor percentage.</li>
+      <li>No secondary sales, anti-dilution adjustments, or option exercises change the share count between rounds.</li>
+      <li>Stake value ignores liquidation preferences and the strike price of any options you hold.</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>You hold 100,000 of 10,000,000 fully diluted shares, so you own 1%.</p>
+    <ul>
+      <li>Seed: investors get 20% and the pool grows by 10%. You keep 70% of 1% = 0.70%. At a $12 million post-money valuation, that is $84,000 on paper.</li>
+      <li>Series A: investors get 20% and the pool grows by 5%. You keep 75% of 0.70% = 0.525%, or $262,500 at $50 million.</li>
+      <li>Series B: investors get 15% and the pool grows by 3%. You keep 82% of 0.525% = <strong>0.4305%</strong>, or $861,000 at $200 million.</li>
+    </ul>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Draft: figures pending review by a CPA</p>
+      <p>This calculator uses no tax rates or IRS figures. It adds and divides the numbers you enter. Results are before tax.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </footer>
+</body>
+</html>

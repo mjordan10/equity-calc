@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Job offer comparison calculator | Equity Calc</title>
+  <meta name="description" content="Compare up to three job offers over four years: salary, bonus, signing bonus and equity with vesting and cliff.">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/offer-comparison.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="draft-banner" role="note">Draft site. Figures pending review by a CPA. Not tax advice.</div>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Equity Calc</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="offer-comparison.html" aria-current="page">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>Job offer comparison calculator</h1>
+    <p class="lede">Compare up to three offers over four years. Salary, bonus and signing bonus are added to the equity that actually vests each year, so a cliff or a short vesting schedule shows up in the numbers.</p>
+    <p class="draft-note">Draft: figures pending review by a CPA</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Offer 1</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="o1-name">Name</label>
+            <input type="text" id="o1-name" value="Startup" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="o1-salary">Base salary per year</label>
+            <input type="number" id="o1-salary" inputmode="decimal" min="0" step="1000" value="170000">
+          </div>
+          <div class="field">
+            <label for="o1-bonus">Annual bonus</label>
+            <span class="hint" id="o1-bonus-hint">Expected cash bonus per year, in dollars</span>
+            <input type="number" id="o1-bonus" inputmode="decimal" min="0" step="1000" value="0" aria-describedby="o1-bonus-hint">
+          </div>
+          <div class="field">
+            <label for="o1-signing">Signing bonus</label>
+            <span class="hint" id="o1-signing-hint">Paid in year 1</span>
+            <input type="number" id="o1-signing" inputmode="decimal" min="0" step="1000" value="0" aria-describedby="o1-signing-hint">
+          </div>
+          <div class="field">
+            <label for="o1-equity">Equity grant value</label>
+            <span class="hint" id="o1-equity-hint">Total value of the whole grant today</span>
+            <input type="number" id="o1-equity" inputmode="decimal" min="0" step="1000" value="240000" aria-describedby="o1-equity-hint">
+          </div>
+          <div class="field">
+            <label for="o1-years">Vesting period (years)</label>
+            <input type="number" id="o1-years" inputmode="numeric" min="1" max="10" step="1" value="4">
+          </div>
+          <div class="field">
+            <label for="o1-cliff">Cliff (months)</label>
+            <span class="hint" id="o1-cliff-hint">0 for no cliff</span>
+            <input type="number" id="o1-cliff" inputmode="numeric" min="0" max="48" step="1" value="12" aria-describedby="o1-cliff-hint">
+          </div>
+          <div class="field">
+            <label for="o1-freq">Vests every</label>
+            <select id="o1-freq">
+                <option value="1" selected>Month</option>
+                <option value="3">Quarter</option>
+                <option value="12">Year</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Offer 2</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="o2-name">Name</label>
+            <input type="text" id="o2-name" value="Big Co" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="o2-salary">Base salary per year</label>
+            <input type="number" id="o2-salary" inputmode="decimal" min="0" step="1000" value="190000">
+          </div>
+          <div class="field">
+            <label for="o2-bonus">Annual bonus</label>
+            <span class="hint" id="o2-bonus-hint">Expected cash bonus per year, in dollars</span>
+            <input type="number" id="o2-bonus" inputmode="decimal" min="0" step="1000" value="19000" aria-describedby="o2-bonus-hint">
+          </div>
+          <div class="field">
+            <label for="o2-signing">Signing bonus</label>
+            <span class="hint" id="o2-signing-hint">Paid in year 1</span>
+            <input type="number" id="o2-signing" inputmode="decimal" min="0" step="1000" value="20000" aria-describedby="o2-signing-hint">
+          </div>
+          <div class="field">
+            <label for="o2-equity">Equity grant value</label>
+            <span class="hint" id="o2-equity-hint">Total value of the whole grant today</span>
+            <input type="number" id="o2-equity" inputmode="decimal" min="0" step="1000" value="160000" aria-describedby="o2-equity-hint">
+          </div>
+          <div class="field">
+            <label for="o2-years">Vesting period (years)</label>
+            <input type="number" id="o2-years" inputmode="numeric" min="1" max="10" step="1" value="4">
+          </div>
+          <div class="field">
+            <label for="o2-cliff">Cliff (months)</label>
+            <span class="hint" id="o2-cliff-hint">0 for no cliff</span>
+            <input type="number" id="o2-cliff" inputmode="numeric" min="0" max="48" step="1" value="0" aria-describedby="o2-cliff-hint">
+          </div>
+          <div class="field">
+            <label for="o2-freq">Vests every</label>
+            <select id="o2-freq">
+                <option value="1">Month</option>
+                <option value="3" selected>Quarter</option>
+                <option value="12">Year</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Offer 3 (optional)</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="o3-name">Name</label>
+            <input type="text" id="o3-name" value="" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="o3-salary">Base salary per year</label>
+            <input type="number" id="o3-salary" inputmode="decimal" min="0" step="1000" value="">
+          </div>
+          <div class="field">
+            <label for="o3-bonus">Annual bonus</label>
+            <span class="hint" id="o3-bonus-hint">Expected cash bonus per year, in dollars</span>
+            <input type="number" id="o3-bonus" inputmode="decimal" min="0" step="1000" value="" aria-describedby="o3-bonus-hint">
+          </div>
+          <div class="field">
+            <label for="o3-signing">Signing bonus</label>
+            <span class="hint" id="o3-signing-hint">Paid in year 1</span>
+            <input type="number" id="o3-signing" inputmode="decimal" min="0" step="1000" value="" aria-describedby="o3-signing-hint">
+          </div>
+          <div class="field">
+            <label for="o3-equity">Equity grant value</label>
+            <span class="hint" id="o3-equity-hint">Total value of the whole grant today</span>
+            <input type="number" id="o3-equity" inputmode="decimal" min="0" step="1000" value="" aria-describedby="o3-equity-hint">
+          </div>
+          <div class="field">
+            <label for="o3-years">Vesting period (years)</label>
+            <input type="number" id="o3-years" inputmode="numeric" min="1" max="10" step="1" value="4">
+          </div>
+          <div class="field">
+            <label for="o3-cliff">Cliff (months)</label>
+            <span class="hint" id="o3-cliff-hint">0 for no cliff</span>
+            <input type="number" id="o3-cliff" inputmode="numeric" min="0" max="48" step="1" value="12" aria-describedby="o3-cliff-hint">
+          </div>
+          <div class="field">
+            <label for="o3-freq">Vests every</label>
+            <select id="o3-freq">
+                <option value="1" selected>Month</option>
+                <option value="3">Quarter</option>
+                <option value="12">Year</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Compare</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p>For each year, the calculator adds base salary, the annual bonus, the signing bonus in year 1, and the part of the equity grant that vests in that year. Nothing vests before the cliff. At the cliff, everything that would have vested up to then vests at once. After that, shares vest in equal pieces every month, quarter or year until the vesting period ends.</p>
+    <p>The hard part is the equity value. For a public company, use the current share price times the shares granted. For a private company, the value is a guess. Stock options are worth the share value minus the strike price, not the full share value. Ask the company for the number of shares, the strike price, the latest 409A value, the latest preferred share price and the total shares outstanding.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>All amounts are before tax.</li>
+      <li>No raises, no refresh grants, and the bonus is paid in full every year.</li>
+      <li>Equity is valued at today's value. Share prices can go up or down, and private company shares may never be sellable.</li>
+      <li>You stay for all four years. Leaving early forfeits unvested equity and may claw back a signing bonus.</li>
+      <li>Only standard vesting (equal pieces after a cliff). Back-loaded schedules are not modeled.</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>Startup: $170,000 salary, $240,000 grant over 4 years with a 1-year cliff, monthly vesting. Big Co: $190,000 salary, $19,000 bonus, $20,000 signing bonus, $160,000 grant over 4 years, no cliff, quarterly vesting.</p>
+    <ul>
+      <li>Startup: $170,000 + $60,000 of equity = $230,000 each year, $920,000 over 4 years.</li>
+      <li>Big Co year 1: $190,000 + $19,000 + $20,000 + $40,000 = $269,000. Years 2 to 4: $249,000 each.</li>
+      <li>Big Co over 4 years: <strong>$1,016,000</strong>, about $96,000 more than the startup at today's values.</li>
+    </ul>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Draft: figures pending review by a CPA</p>
+      <p>This calculator uses no tax rates or IRS figures. It adds and divides the numbers you enter. Results are before tax.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a></p>
+    </div>
+  </footer>
+</body>
+</html>
