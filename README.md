@@ -1,4 +1,4 @@
-# Equity Calc (working name)
+# Vesting Math
 
 Free calculators for startup employees and founders:
 

@@ -1,5 +1,5 @@
 {
-  "name": "equity-calc",
+  "name": "vesting-math",
   "private": true,
   "description": "Draft static site: free calculators for startup employees and founders.",
   "type": "module",

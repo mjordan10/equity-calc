@@ -1,11 +1,12 @@
 # Launch checklist
 
-Things only the owner can do before Equity Calc goes live. Work roughly top to bottom.
+Things only the owner can do before Vesting Math goes live. Work roughly top to bottom.
 
 ## Name and domain
 
-- [ ] Choose the final site name (Equity Calc is a working name).
-- [ ] Choose and buy a domain.
+- [x] Site name chosen: Vesting Math (Dec 14, 2026).
+- [ ] Buy vestingmath.com (main site) and stockoptionmath.com (forwards to vestingmath.com), with domain privacy and auto-renew on.
+- [ ] At the registrar, set stockoptionmath.com to forward (301) to https://vestingmath.com. GitHub Pages serves one custom domain per repo.
 - [ ] Point the domain at GitHub Pages (custom domain setting plus DNS records at the registrar) and turn on "Enforce HTTPS".
 
 ## Hosting
