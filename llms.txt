@@ -1,0 +1,16 @@
+# Vesting Math
+
+> Vesting Math (vestingmath.com) has free, plain-English calculators for startup employees and founders: ISO exercise and AMT, RSU withholding, offer comparison, dilution and 83(b) deadlines. Federal US rules for tax year 2026, with every figure sourced to an official page. Calculators run in the browser; nothing typed is uploaded. Educational only, not tax advice. Written by Michael Jordan.
+
+## Pages
+- [Free calculators for startup equity](https://vestingmath.com/): Free calculators for startup employees and founders: ISO exercise and AMT, RSU withholding, offer comparison, dilution and 83(b) deadlines.
+- [83(b) election deadline calculator](https://vestingmath.com/83b-deadline.html): Find the last day to file a section 83(b) election: 30 days after the transfer, moved past weekends and legal holidays.
+- [Startup dilution calculator](https://vestingmath.com/dilution.html): See how your ownership changes through up to four funding rounds with option pool top-ups.
+- [ISO exercise AMT estimator (2026)](https://vestingmath.com/iso-amt.html): Estimate 2026 federal alternative minimum tax (AMT) from exercising incentive stock options (ISOs).
+- [Job offer comparison calculator](https://vestingmath.com/offer-comparison.html): Compare up to three job offers over four years: salary, bonus, signing bonus and equity with vesting and cliff.
+- [RSU withholding gap calculator (2026)](https://vestingmath.com/rsu-withholding.html): See whether the 22% federal withholding on your RSU vests covers your 2026 tax, and how much you may owe at filing.
+
+## About the site
+- [About](https://vestingmath.com/about.html): Who writes Vesting Math, how AI was used to build it, and its review status.
+- [Disclaimer](https://vestingmath.com/disclaimer.html): Vesting Math is educational only and is not tax, legal or investment advice.
+- [Privacy policy](https://vestingmath.com/privacy.html): What Vesting Math collects and what it doesn't: no accounts, no analytics or ad cookies yet, and how affiliate links work.

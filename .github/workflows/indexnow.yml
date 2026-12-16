@@ -1,0 +1,44 @@
+# After each GitHub Pages deploy, tell IndexNow (Bing and others) which pages changed.
+# Pages that still carry a noindex tag are never sent, so this is safe to keep on while the site is a draft.
+# Run it by hand (Actions > IndexNow ping > Run workflow) with "all" ticked to resend every page in the sitemap.
+name: IndexNow ping
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Send every page in sitemap.xml
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+concurrency: indexnow
+jobs:
+  ping:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Send changed pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          ALL: ${{ inputs.all }}
+        run: |
+          if [ "$ALL" = "true" ]; then node tools/indexnow-ping.mjs --all; exit 0; fi
+          if [ -z "$RUN_ID" ]; then node tools/indexnow-ping.mjs --since HEAD~1; exit 0; fi
+          PREV=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?status=success&per_page=50" \
+            --jq "[.workflow_runs[] | select(.name == \"pages-build-deployment\" and .id != ${RUN_ID})][0].head_sha // empty")
+          if [ -z "$PREV" ] || ! git cat-file -e "$PREV^{commit}" 2>/dev/null; then PREV=HEAD~1; fi
+          echo "Changes since $PREV"
+          node tools/indexnow-ping.mjs --since "$PREV"
