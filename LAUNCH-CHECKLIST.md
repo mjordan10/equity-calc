@@ -16,7 +16,7 @@ Things only the owner can do before Vesting Math goes live. Work roughly top to 
 
 ## Content and review
 
-- [ ] Replace every `AUTHOR_NAME` placeholder (about.html) with the real author name, and add a short bio.
+- [x] (Dec 16) Name set to Michael Jordan. Still to do: bio and contact. Replace every `AUTHOR_NAME` placeholder (about.html) with the real author name, and add a short bio.
 - [ ] Have a CPA review the tax pages: iso-amt.html, rsu-withholding.html, 83b-deadline.html, the assumptions on each, and `js/tax-2026.js`.
 - [ ] Resolve every `TODO-VERIFY` item in `js/tax-2026.js` (search the repo for TODO-VERIFY). Currently: Inauguration Day date rule for the 83(b) calculator.
 - [ ] Recheck the 50% AMT phase-out rate against the final 2026 Form 6251 instructions (it was read from the draft).
