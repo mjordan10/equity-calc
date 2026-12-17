@@ -244,3 +244,13 @@ dl.summary dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Email signup (Kit) */
+.signup { margin-top: 2rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--accent-soft, #f3f6fa); }
+.signup h2 { margin-top: 0; }
+.signup-form label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.signup-row { display: flex; gap: .5rem; flex-wrap: wrap; }
+.signup-row input[type="email"] { flex: 1 1 16rem; font: inherit; padding: .5rem .6rem; border: 1px solid #767d88; border-radius: 6px; background: #fff; color: var(--text); min-height: 2.75rem; }
+.signup-row button { flex: 0 0 auto; font: inherit; font-weight: 700; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .65rem 1.25rem; min-height: 2.75rem; cursor: pointer; }
+.signup-row button:hover { background: var(--accent-dark); }
+.signup-note { font-size: .875rem; color: var(--muted); margin: .5rem 0 0; }
