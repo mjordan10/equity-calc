@@ -20,8 +20,8 @@ Things only the owner can do before Vesting Math goes live. Work roughly top to 
 - [ ] Have a CPA review the tax pages: iso-amt.html, rsu-withholding.html, 83b-deadline.html, the assumptions on each, and `js/tax-2026.js`.
 - [ ] Resolve every `TODO-VERIFY` item in `js/tax-2026.js` (search the repo for TODO-VERIFY). Currently: Inauguration Day date rule for the 83(b) calculator.
 - [ ] Recheck the 50% AMT phase-out rate against the final 2026 Form 6251 instructions (it was read from the draft).
-- [ ] After review, remove the "Draft: figures pending review by a CPA" notes and the draft banner, and update the review status on about.html.
-- [ ] Remove `<meta name="robots" content="noindex">` from every page (search the repo for `noindex`).
+- [ ] After review, remove the "Figures pending review by a CPA" notes (the draft banner came off Dec 17), and update the review status on about.html.
+- [x] (Dec 17) Removed `<meta name="robots" content="noindex">` from every page except 404.html; launched before CPA review by Michael's choice, with "Figures pending review by a CPA. Not tax advice." kept on.
 - [x] (Dec 16) privacy.html added; update it before analytics or ads go on. Add a privacy policy page before adding analytics or ads (both set cookies), and a cookie consent banner if you will have EU or UK visitors.
 
 ## Measurement
