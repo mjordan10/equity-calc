@@ -1,0 +1,22 @@
+# Weekly site check (tools/site-check.mjs). Runs every Monday at 14:00 UTC, on every push to main,
+# and by hand from Actions > Site check > Run workflow. A failed run means a page needs fixing;
+# GitHub emails the repo owner when it fails.
+name: Site check
+on:
+  schedule:
+    - cron: '0 14 * * 1'
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/site-check.mjs

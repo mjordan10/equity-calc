@@ -10,12 +10,25 @@ Search volumes below are not checked yet. Check them in Search Console once the 
 - sitemap.xml, robots.txt, llms.txt, privacy.html and 404.html.
 - IndexNow: `.github/workflows/indexnow.yml` tells Bing and others about changed pages after every Pages deploy. It skips any page that still has a noindex tag.
 
-## Before indexing (go-live switch)
-1. CPA review of iso-amt, rsu-withholding, 83b-deadline and `js/tax-2026.js` (see LAUNCH-CHECKLIST.md), or Michael decides to launch with the "pending CPA review, not tax advice" note kept on.
-2. Remove `<meta name="robots" content="noindex">` from every page and the draft banner.
-3. Search Console: add a Domain property for vestingmath.com and verify with the DNS TXT record (added in Porkbun). Submit sitemap.xml. Request indexing for the home page and each calculator.
-4. Bing Webmaster Tools: import the site from Search Console.
-5. GA4 through Google Tag Manager, the same setup as whewbiks.com, with a consent banner for EU and UK visitors. Update privacy.html first.
+## Launch status (Dec 17, 2026)
+Live at https://vestingmath.com on GitHub Pages, open to search engines, with the note "Figures pending review by a CPA. Not tax advice." on the tax calculators. stockoptionmath.com forwards here.
+
+Still to do:
+1. Search Console: add a Domain property for vestingmath.com; Claude adds the TXT record it gives in Porkbun. Submit sitemap.xml and request indexing for the home page and each calculator.
+2. Bing Webmaster Tools: import the site from Search Console.
+3. GA4 through Google Tag Manager, the same setup as whewbiks.com, with a consent banner for EU and UK visitors. Update privacy.html first.
+4. CPA review of iso-amt, rsu-withholding, 83b-deadline and `js/tax-2026.js` (see LAUNCH-CHECKLIST.md), then replace the pending-review note with the reviewer and date.
+
+## Recurring jobs (automation)
+Running inside GitHub, no person needed:
+- **IndexNow ping** (`.github/workflows/indexnow.yml`): after every deploy, tells Bing and others which pages changed.
+- **Site check** (`.github/workflows/site-check.yml`, `tools/site-check.mjs`): every Monday and on every push. Fails, and GitHub emails the owner, when a page loses its title, description, canonical tag or H1, has a broken internal link or bad structured data, or drops out of the sitemap.
+
+Run by Claude on a schedule (set up from the main chat). Each one prepares work for Michael and publishes nothing on its own:
+- **Weekly draft (Mondays):** take the next page from the content queue below, write it to the on-page rules, and push it on a new branch with the page kept noindex, ready for Michael to review. Tax pages stay noindex until a CPA has reviewed them.
+- **Monthly fact check (1st of the month):** recheck every tax figure and source date against the official IRS page each one cites, and list what changed.
+- **Quarterly scorecard:** once Search Console and GA4 are connected, compare clicks, top queries, emails and Pro signups with the growth plan's gate, and re-rank the content queue.
+- **Yearly tax update (each November):** gather the new year's IRS figures for `js/tax-2026.js` so the January update page is ready first.
 
 ## On-page rules for every new page
 - One target query per page, in the title (under 60 characters), the H1 and the first sentence.
