@@ -28,7 +28,7 @@ Things only the owner can do before Vesting Math goes live. Work roughly top to 
 
 - [ ] Add the site to Google Search Console and verify the domain.
 - [ ] Submit sitemap.xml in Search Console (the file was added Dec 16).
-- [ ] Add GA4 (Google Analytics 4).
+- [x] (Dec 18) Add GA4 (Google Analytics 4). Property "Vesting Math", tag G-KTL1F5FL1K on every page, consent banner for EU/UK/CH.
 
 ## Revenue
 

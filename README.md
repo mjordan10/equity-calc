@@ -10,7 +10,7 @@ Free calculators for startup employees and founders:
 
 This is a **draft**. Every page carries `<meta name="robots" content="noindex">`, and the tax pages are pending review by a CPA. There is no ad code, analytics or affiliate links yet. See `LAUNCH-CHECKLIST.md` for what has to happen before launch.
 
-Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies, no external scripts or fonts.
+Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies, no external fonts; the only external script is the Google Analytics tag (G-KTL1F5FL1K).
 
 ## File layout
 
