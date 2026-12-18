@@ -19,6 +19,11 @@ import {
   legalHolidays,
   deadline83b,
   parseDate,
+  esppSale,
+  esppSplit,
+  form3921,
+  ficaOnExtraWages,
+  exerciseCost,
 } from "../js/calc.js";
 
 const close = (a, b, eps = 0.01) => assert.ok(Math.abs(a - b) <= eps, `${a} is not within ${eps} of ${b}`);
@@ -256,4 +261,95 @@ test("deadline83b: D.C. Emancipation Day counts", () => {
   // March 17, 2026 + 30 = Thu April 16, 2026.
   const r = deadline83b("2026-03-17");
   assert.equal(r.deadline, "2026-04-17");
+});
+
+// --- ESPP ---------------------------------------------------------------------
+
+const esppBase = { grantDate: "2025-01-02", purchaseDate: "2025-06-30", grantFmv: 40, purchaseFmv: 60, salePrice: 70, shares: 100, ordinaryRate: 32, capitalGainsRate: 15 };
+
+test("esppSale: lookback price is 85% of the lower of the two prices", () => {
+  const r = esppSale({ ...esppBase, saleDate: "2026-03-02" });
+  close(r.purchasePrice, 34);
+  close(r.discountAtPurchase, 2600);
+});
+
+test("esppSale: disqualifying sale makes the whole discount at purchase ordinary income", () => {
+  const r = esppSale({ ...esppBase, saleDate: "2026-03-02" });
+  assert.equal(r.actual.qualifying, false);
+  assert.equal(r.actual.longTerm, false);
+  close(r.actual.ordinaryIncome, 2600); // (60 - 34) x 100
+  close(r.actual.capitalGain, 1000); // (70 - 60) x 100
+  close(r.actual.adjustedBasis, 6000);
+  close(r.actual.estimatedTax, 2600 * 0.32 + 1000 * 0.32);
+});
+
+test("esppSale: qualifying sale caps ordinary income at the grant-date discount", () => {
+  const r = esppSale({ ...esppBase, saleDate: "2027-01-04" });
+  assert.equal(r.firstQualifyingDay, "2027-01-03");
+  assert.equal(r.actual.qualifying, true);
+  close(r.actual.ordinaryIncome, 600); // (40 - 34) x 100
+  close(r.actual.capitalGain, 3000);
+  close(r.actual.estimatedTax, 600 * 0.32 + 3000 * 0.15);
+});
+
+test("esppSale: the day the holding period ends is still disqualifying", () => {
+  assert.equal(esppSale({ ...esppBase, saleDate: "2027-01-02" }).actual.qualifying, false);
+});
+
+test("esppSplit: a qualifying sale below the purchase price has no ordinary income", () => {
+  const r = esppSplit({ qualifying: true, grantFmv: 40, purchaseFmv: 60, purchasePrice: 34, optionPriceAtGrant: 34, salePrice: 30 });
+  assert.equal(r.ordinary, 0);
+  close(r.capital, -4);
+});
+
+test("esppSplit: a qualifying sale with a small gain makes only that gain ordinary", () => {
+  const r = esppSplit({ qualifying: true, grantFmv: 40, purchaseFmv: 60, purchasePrice: 34, optionPriceAtGrant: 34, salePrice: 37 });
+  close(r.ordinary, 3);
+  close(r.capital, 0);
+});
+
+test("esppSale: rejects a sale before the purchase", () => {
+  assert.throws(() => esppSale({ ...esppBase, saleDate: "2025-06-01" }));
+});
+
+// --- Form 3921 ------------------------------------------------------------------
+
+test("form3921: AMT adjustment matches the Form 6251 instructions example", () => {
+  // Instructions for Form 6251 (2025), line 2i: 100 shares, $25 FMV, $10 price -> $1,500.
+  const r = form3921({ grantDate: "2024-01-10", exerciseDate: "2026-02-01", box3: 10, box4: 25, box5: 100 });
+  close(r.amtAdjustment, 1500);
+  close(r.regularBasis, 1000);
+  close(r.amtBasis, 2500);
+  assert.equal(r.firstQualifyingDay, "2027-02-02");
+});
+
+// --- Exercise cost --------------------------------------------------------------
+
+test("ficaOnExtraWages: Social Security stops at the 2026 wage base", () => {
+  const r = ficaOnExtraWages(100000, 180000);
+  close(r.socialSecurity, 4500 * 0.062);
+  close(r.medicare, 1450);
+  close(r.additionalMedicare, 80000 * 0.009);
+});
+
+test("ficaOnExtraWages: nothing extra above the wage base, no Additional Medicare below $200k", () => {
+  assert.equal(ficaOnExtraWages(10000, 190000).socialSecurity, 0);
+  assert.equal(ficaOnExtraWages(10000, 50000).additionalMedicare, 0);
+});
+
+test("exerciseCost: NSO spread is withheld at 22% plus FICA", () => {
+  const r = exerciseCost({ type: "nso", status: "single", salary: 180000, shares: 10000, strike: 2, fmv: 12 });
+  close(r.spread, 100000);
+  close(r.withheld.federal, 22000);
+  close(r.cashAtExercise, 20000 + 22000 + 279 + 1450 + 720);
+  // Taxable 163,900 -> 263,900 single.
+  close(r.extraIncomeTax, 29200.25);
+  close(r.dueAtFiling, 7200.25);
+});
+
+test("exerciseCost: ISO has no withholding and uses the AMT estimate", () => {
+  const r = exerciseCost({ type: "iso", status: "single", salary: 180000, shares: 10000, strike: 2, fmv: 12 });
+  close(r.cashAtExercise, 20000);
+  close(r.amt, isoAmt({ status: "single", ordinaryIncome: 180000, shares: 10000, strike: 2, fmv: 12 }).amt);
+  close(r.amt, 17440);
 });

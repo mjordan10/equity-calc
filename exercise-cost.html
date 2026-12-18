@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock option exercise cost calculator (2026) | Vesting Math</title>
+  <meta name="description" content="Estimate the cash you need to exercise NSOs or ISOs in 2026: strike cost, withholding on the spread, and tax or AMT due at filing.">
+  <link rel="canonical" href="https://vestingmath.com/exercise-cost.html">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vesting Math">
+  <meta property="og:title" content="Stock option exercise cost calculator (2026) | Vesting Math">
+  <meta property="og:description" content="Estimate the cash you need to exercise NSOs or ISOs in 2026: strike cost, withholding on the spread, and tax or AMT due at filing.">
+  <meta property="og:url" content="https://vestingmath.com/exercise-cost.html">
+  <meta property="og:image" content="https://vestingmath.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stock option exercise cost calculator (2026) | Vesting Math">
+  <meta name="twitter:description" content="Estimate the cash you need to exercise NSOs or ISOs in 2026: strike cost, withholding on the spread, and tax or AMT due at filing.">
+  <meta name="twitter:image" content="https://vestingmath.com/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://vestingmath.com/#org", "name": "Vesting Math", "url": "https://vestingmath.com/", "logo": "https://vestingmath.com/og-image.png"}, {"@type": "WebSite", "@id": "https://vestingmath.com/#website", "name": "Vesting Math", "url": "https://vestingmath.com/", "publisher": {"@id": "https://vestingmath.com/#org"}, "inLanguage": "en"}, {"@type": "WebApplication", "@id": "https://vestingmath.com/exercise-cost.html#app", "name": "Stock option exercise cost calculator (2026)", "url": "https://vestingmath.com/exercise-cost.html", "description": "Estimate the cash you need to exercise NSOs or ISOs in 2026: strike cost, withholding on the spread, and tax or AMT due at filing.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://vestingmath.com/#org"}}, {"@type": "WebPage", "@id": "https://vestingmath.com/exercise-cost.html#page", "url": "https://vestingmath.com/exercise-cost.html", "name": "Stock option exercise cost calculator (2026) | Vesting Math", "description": "Estimate the cash you need to exercise NSOs or ISOs in 2026: strike cost, withholding on the spread, and tax or AMT due at filing.", "isPartOf": {"@id": "https://vestingmath.com/#website"}, "inLanguage": "en", "dateModified": "2026-12-18", "mainEntity": {"@id": "https://vestingmath.com/exercise-cost.html#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vesting Math", "item": "https://vestingmath.com/"}, {"@type": "ListItem", "position": 2, "name": "Stock option exercise cost calculator (2026)", "item": "https://vestingmath.com/exercise-cost.html"}]}]}</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/exercise-cost.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Vesting Math</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="espp-calculator.html">ESPP</a></li>
+          <li><a href="exercise-cost.html" aria-current="page">Exercise cost</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>Stock option exercise cost calculator (2026)</h1>
+    <p class="lede">Exercising stock options costs the strike price times your shares, plus tax on the spread. With nonstatutory options (NSOs) the spread is wages, withheld at 22% plus Social Security and Medicare when you exercise. With ISOs nothing is withheld, but the spread can trigger AMT when you file. See the total cash you need either way.</p>
+    <p class="draft-note">Figures pending review by a CPA. Not tax advice.</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Your options</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="type">Option type</label>
+            <span class="hint" id="type-hint">Your grant paperwork says which</span>
+            <select id="type" aria-describedby="type-hint">
+              <option value="nso">Nonstatutory (NSO / NQSO)</option>
+              <option value="iso">Incentive (ISO)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="status">Filing status</label>
+            <select id="status">
+              <option value="single">Single</option>
+              <option value="mfj">Married filing jointly</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="salary">Other wages in 2026 (household total if married)</label>
+            <span class="hint" id="salary-hint">Salary and bonus, in dollars</span>
+            <input type="number" id="salary" inputmode="decimal" min="0" step="1000" value="180000" aria-describedby="salary-hint">
+          </div>
+          <div class="field">
+            <label for="shares">Options to exercise</label>
+            <input type="number" id="shares" inputmode="decimal" min="0" step="1" value="10000">
+          </div>
+          <div class="field">
+            <label for="strike">Strike price per share</label>
+            <input type="number" id="strike" inputmode="decimal" min="0" step="0.01" value="2">
+          </div>
+          <div class="field">
+            <label for="fmv">Current share value (409A or market price)</label>
+            <input type="number" id="fmv" inputmode="decimal" min="0" step="0.01" value="12">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Calculate</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p><strong>NSOs.</strong> The spread, meaning the share value minus the strike price, times the shares, counts as wages on the day you exercise. Employers usually withhold federal income tax on it at the 22% flat rate for supplemental wages, plus 6.2% Social Security up to the yearly wage base and 1.45% Medicare, with another 0.9% once your wages pass $200,000. At a private company you often pay that withholding in cash along with the strike price. If 22% is below your real bracket, you owe the rest when you file.</p>
+    <p><strong>ISOs.</strong> Nothing is withheld and there's no regular income tax at exercise if you keep the shares past year end. The spread counts for the alternative minimum tax, though, so a large exercise can mean a tax bill the next April. The full math is in the <a href="iso-amt.html">ISO AMT estimator</a>, and <a href="form-3921.html">Form 3921, box by box</a> explains the form you'll get afterwards.</p>
+    <p><strong>Leaving your job?</strong> To keep ISO treatment you have to exercise within 3 months after your last day of employment. After that the options are taxed as NSOs. Your plan may give you even less time, so check your grant agreement.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>Federal tax only, tax year 2026, single or married filing jointly, standard deduction, no other income or credits.</li>
+      <li>NSO: your employer uses the 22% flat rate and you have no other bonuses or RSU vests this year. Withholding on your salary covers the tax on your salary.</li>
+      <li>NSO: Social Security and Medicare are figured on your wages alone, even if married. The Additional Medicare Tax you actually owe can differ from what's withheld.</li>
+      <li>ISO: you keep the shares through December 31, and the AMT estimate uses the same simplified model as the <a href="iso-amt.html">ISO AMT estimator</a>.</li>
+      <li>State taxes are not modeled.</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>Single, $180,000 of other wages, exercising 10,000 options at a $2 strike when the shares are worth $12.</p>
+    <ul>
+      <li>Strike cost: 10,000 x $2 = $20,000. Spread: 10,000 x ($12 - $2) = $100,000.</li>
+      <li>As NSOs, withheld at exercise: $22,000 federal (22%), $279 Social Security (only $4,500 of room left under the $184,500 wage base), $1,450 Medicare and $720 Additional Medicare. Cash at exercise: <strong>$44,449</strong>.</li>
+      <li>The $100,000 spread adds $29,200 of federal income tax, so about $7,200 more is due when you file.</li>
+      <li>As ISOs: $20,000 at exercise, nothing withheld, and an estimated $17,440 of AMT due when you file.</li>
+    </ul>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Figures pending review by a CPA. Not tax advice.</p>
+      <ul id="sources"></ul>
+      <p>Any figure marked TODO-VERIFY has not yet been confirmed on an official page. All figures live in <code>js/tax-2026.js</code>.</p>
+    </section>
+    <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get Vesting Math Pro early</h2>
+      <p>Pro is planned for people who want to save their scenarios and get a reminder before deadlines like an 83(b) filing or an option exercise window. Join the waitlist and we'll email you when it opens, plus the occasional new calculator. Unsubscribe anytime.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+        <label for="signup-email">Email address</label>
+        <div class="signup-row">
+          <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="signup-note">See the <a href="privacy.html">privacy policy</a> for how we handle your email.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

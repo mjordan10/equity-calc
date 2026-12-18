@@ -13,8 +13,16 @@ const USC_26_7503 = "https://www.law.cornell.edu/uscode/text/26/7503";
 const CFR_301_7503_1 = "https://www.law.cornell.edu/cfr/text/26/301.7503-1";
 const DC_CODE_28_2701 = "https://code.dccouncil.gov/us/dc/council/code/sections/28-2701";
 const USC_5_6103 = "https://law.cornell.edu/uscode/text/5/6103";
+const SSA_CBB = "https://www.ssa.gov/oact/COLA/cbb.html";
+const IRS_ADMT_FAQ = "https://www.irs.gov/ADMTfaqs";
+const IRS_ESPP_FAQ = "https://www.irs.gov/help-resources/tools-faqs/faqs-for-individuals/frequently-asked-tax-questions-answers/capital-gains-losses-and-sale-of-home/stocks-options-splits-traders/stocks-options-splits-traders-5";
+const I3921 = "https://www.irs.gov/instructions/i3921";
+const I6251_2025 = "https://www.irs.gov/instructions/i6251";
+const CFR_1_422_1 = "https://www.law.cornell.edu/cfr/text/26/1.422-1";
+const IRS_TOPIC_427 = "https://www.irs.gov/taxtopics/tc427";
 
 const READ_ON = "2026-12-13";
+const READ_ON_DEC18 = "2026-12-18";
 
 export const TAX_2026 = {
   taxYear: 2026,
@@ -115,6 +123,46 @@ export const TAX_2026 = {
     // https://www.law.cornell.edu/cfr/text/26/301.7503-1 (read 2026-12-13). Status: confirmed.
     weekendHolidayRollForward: true,
   },
+
+  fica: {
+    // Employee Social Security (OASDI) tax rate and the 2026 wage base, and the
+    // employee Medicare (HI) rate.
+    // Source: SSA, Contribution and benefit base, 2026 row ($184,500), and the
+    // employee rates 6.2% OASDI and 1.45% HI on the same page.
+    // URL: https://www.ssa.gov/oact/COLA/cbb.html (read 2026-12-18). Status: confirmed.
+    socialSecurityRate: 0.062,
+    socialSecurityWageBase: 184500,
+    medicareRate: 0.0145,
+    // Additional Medicare Tax: 0.9%. Employers must withhold it on wages paid
+    // over $200,000 in a calendar year, whatever the filing status.
+    // Source: IRS, Questions and answers for the Additional Medicare Tax.
+    // URL: https://www.irs.gov/ADMTfaqs (read 2026-12-18). Status: confirmed.
+    additionalMedicareRate: 0.009,
+    additionalMedicareWithholdingThreshold: 200000,
+  },
+
+  espp: {
+    // Section 423 ESPP holding period: no sale until after the later of 2 years
+    // from the grant (offering) date and 1 year from the purchase (transfer) date.
+    // In a qualifying sale, ordinary income is the lesser of (1) FMV at grant
+    // minus the option price and (2) FMV at sale minus the purchase price.
+    // In a disqualifying sale, ordinary income is FMV at purchase minus the
+    // purchase price; the rest is capital gain or loss.
+    // Source: IRS FAQ "Stocks (options, splits, traders) 5" (ESPP).
+    // URL: see IRS_ESPP_FAQ (read 2026-12-18). Status: confirmed.
+    yearsFromGrant: 2,
+    yearsFromPurchase: 1,
+  },
+
+  iso: {
+    // ISO holding period: later of 2 years from grant and 1 year from transfer.
+    // Employment: employed from grant until 3 months before exercise.
+    // Source: 26 CFR 1.422-1(a)(1)(i). URL: https://www.law.cornell.edu/cfr/text/26/1.422-1
+    // (read 2026-12-18). Status: confirmed.
+    yearsFromGrant: 2,
+    yearsFromExercise: 1,
+    monthsAfterLeaving: 3,
+  },
 };
 
 // Legal holidays in the District of Columbia used for the 83(b) deadline.
@@ -164,5 +212,12 @@ export const FIGURE_SOURCES = {
   legalHolidayDefinition: { label: "Legal holiday means a D.C. legal holiday (26 CFR 301.7503-1(b))", url: CFR_301_7503_1, read: READ_ON, status: "confirmed" },
   dcHolidays: { label: "D.C. legal holidays and Saturday/Sunday observance rules (D.C. Code 28-2701)", url: DC_CODE_28_2701, read: READ_ON, status: "confirmed" },
   federalHolidays: { label: "Federal legal public holidays (5 U.S.C. 6103)", url: USC_5_6103, read: READ_ON, status: "confirmed" },
+  socialSecurity: { label: "Social Security: 6.2% employee rate on wages up to the 2026 wage base of $184,500; Medicare: 1.45%", url: SSA_CBB, read: READ_ON_DEC18, status: "confirmed" },
+  additionalMedicare: { label: "Additional Medicare Tax: 0.9%, withheld by the employer on wages over $200,000 in a year", url: IRS_ADMT_FAQ, read: READ_ON_DEC18, status: "confirmed" },
+  esppRules: { label: "ESPP holding period and how a qualifying or disqualifying sale is taxed", url: IRS_ESPP_FAQ, read: READ_ON_DEC18, status: "confirmed" },
+  form3921Boxes: { label: "Form 3921 boxes 1 to 6 (Instructions for Forms 3921 and 3922, Rev. 04/2025)", url: I3921, read: READ_ON_DEC18, status: "confirmed" },
+  form6251Line2i: { label: "AMT adjustment for ISOs goes on Form 6251, line 2i (2025 instructions)", url: I6251_2025, read: READ_ON_DEC18, status: "confirmed" },
+  isoRules: { label: "ISO holding period (2 years from grant, 1 year from exercise) and 3-month employment rule (26 CFR 1.422-1)", url: CFR_1_422_1, read: READ_ON_DEC18, status: "confirmed" },
+  nsoExercise: { label: "Nonstatutory options: the spread at exercise is income; ISOs: no regular income at exercise, AMT may apply (IRS Topic 427)", url: IRS_TOPIC_427, read: READ_ON_DEC18, status: "confirmed" },
   inaugurationDay: { label: "Inauguration Day assumed to be January 20 every fourth year starting 2029", url: DC_CODE_28_2701, read: READ_ON, status: "TODO-VERIFY" },
 };

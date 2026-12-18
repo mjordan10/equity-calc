@@ -41,4 +41,8 @@ Things only the owner can do before Vesting Math goes live. Work roughly top to 
 - [ ] When the IRS publishes the next year's inflation adjustments, add a new figures file, update the worked examples and tests, and change the year on the pages.
 
 
+## Added after launch
+
+- Dec 18: espp-calculator.html, exercise-cost.html and form-3921.html went live, indexable, with the CPA note, by Michael's choice. Add them to the CPA review with the other tax pages. New figures (2026 Social Security wage base, Medicare and Additional Medicare rates, ESPP and ISO holding rules) are sourced in js/tax-2026.js.
+
 SEO setup and the content queue are in SEO-PLAN.md.

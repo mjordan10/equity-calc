@@ -357,3 +357,180 @@ export function deadline83b(transferDate, tables = TAX_2026) {
     skipped,
   };
 }
+
+// ---------------------------------------------------------------------------
+// 6. ESPP sale (section 423 plans)
+// ---------------------------------------------------------------------------
+
+/** Same calendar day `n` years later (Feb 29 rolls to Mar 1). */
+export function addYears(d, n) {
+  const r = new Date(d.getTime());
+  r.setUTCFullYear(r.getUTCFullYear() + n);
+  return r;
+}
+
+function laterOf(a, b) {
+  return a.getTime() >= b.getTime() ? a : b;
+}
+
+/** Split one share's gain in an ESPP sale into ordinary income and capital gain. */
+export function esppSplit({ qualifying, grantFmv, purchaseFmv, purchasePrice, optionPriceAtGrant, salePrice }) {
+  if (!qualifying) {
+    const ordinary = Math.max(0, purchaseFmv - purchasePrice);
+    return { ordinary, capital: salePrice - purchasePrice - ordinary };
+  }
+  const gain = salePrice - purchasePrice;
+  if (gain <= 0) return { ordinary: 0, capital: gain };
+  const ordinary = Math.min(Math.max(0, grantFmv - optionPriceAtGrant), gain);
+  return { ordinary, capital: gain - ordinary };
+}
+
+/**
+ * Tax on a sale of ESPP shares, for the sale date given and, for comparison,
+ * for a qualifying sale at the same price on the first qualifying day.
+ * Rates are the user's own estimates (ordinary and long-term capital gains).
+ * discountPct is given like 15 for 15%.
+ */
+export function esppSale(
+  { grantDate, purchaseDate, saleDate, grantFmv, purchaseFmv, salePrice, shares, discountPct = 15, lookback = true, ordinaryRate = 0, capitalGainsRate = 0 },
+  tables = TAX_2026,
+) {
+  const grant = parseDate(grantDate);
+  const purchase = parseDate(purchaseDate);
+  const sale = parseDate(saleDate);
+  if (purchase < grant) throw new Error("The purchase date can't be before the offering (grant) date.");
+  if (sale < purchase) throw new Error("The sale date can't be before the purchase date.");
+  const d = Math.min(nonNegative(discountPct), 15) / 100;
+  const gFmv = nonNegative(grantFmv);
+  const pFmv = nonNegative(purchaseFmv);
+  const sPrice = nonNegative(salePrice);
+  const n = nonNegative(shares);
+  const ordRate = nonNegative(ordinaryRate) / 100;
+  const ltRate = nonNegative(capitalGainsRate) / 100;
+  const purchasePrice = (1 - d) * (lookback ? Math.min(gFmv, pFmv) : pFmv);
+  const optionPriceAtGrant = (1 - d) * gFmv;
+  const e = tables.espp;
+  const holdingEnds = laterOf(addYears(grant, e.yearsFromGrant), addYears(purchase, e.yearsFromPurchase));
+  const firstQualifyingDay = addDays(holdingEnds, 1);
+  const longTermFrom = addDays(addYears(purchase, 1), 1);
+
+  const scenario = (qualifying, longTerm) => {
+    const per = esppSplit({ qualifying, grantFmv: gFmv, purchaseFmv: pFmv, purchasePrice, optionPriceAtGrant, salePrice: sPrice });
+    const ordinary = per.ordinary * n;
+    const capital = per.capital * n;
+    const capRate = longTerm ? ltRate : ordRate;
+    return {
+      qualifying,
+      longTerm,
+      ordinaryIncome: ordinary,
+      capitalGain: capital,
+      adjustedBasis: (purchasePrice + per.ordinary) * n,
+      estimatedTax: ordinary * ordRate + capital * capRate,
+    };
+  };
+
+  const qualifying = sale.getTime() >= firstQualifyingDay.getTime();
+  const longTerm = sale.getTime() >= longTermFrom.getTime();
+  const actual = scenario(qualifying, longTerm);
+  const ifQualifying = scenario(true, true);
+  return {
+    purchasePrice,
+    optionPriceAtGrant,
+    discountAtPurchase: Math.max(0, pFmv - purchasePrice) * n,
+    cost: purchasePrice * n,
+    proceeds: sPrice * n,
+    firstQualifyingDay: formatISO(firstQualifyingDay),
+    longTermFrom: formatISO(longTermFrom),
+    actual,
+    ifQualifying,
+    taxSavedByWaiting: actual.estimatedTax - ifQualifying.estimatedTax,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// 7. Form 3921 (ISO exercise) reader
+// ---------------------------------------------------------------------------
+
+/** What the numbers on a Form 3921 add up to. Boxes 3, 4 and 5 are per share / shares. */
+export function form3921({ grantDate, exerciseDate, box3, box4, box5 }, tables = TAX_2026) {
+  const grant = parseDate(grantDate);
+  const exercise = parseDate(exerciseDate);
+  if (exercise < grant) throw new Error("Box 2 (exercise date) can't be before box 1 (grant date).");
+  const shares = nonNegative(box5);
+  const cost = nonNegative(box3) * shares;
+  const value = nonNegative(box4) * shares;
+  const i = tables.iso;
+  const holdingEnds = laterOf(addYears(grant, i.yearsFromGrant), addYears(exercise, i.yearsFromExercise));
+  return {
+    exerciseCost: cost,
+    valueAtExercise: value,
+    amtAdjustment: Math.max(0, value - cost),
+    regularBasis: cost,
+    amtBasis: value,
+    firstQualifyingDay: formatISO(addDays(holdingEnds, 1)),
+    taxYear: exercise.getUTCFullYear(),
+  };
+}
+
+// ---------------------------------------------------------------------------
+// 8. Stock option exercise cost (NSO or ISO)
+// ---------------------------------------------------------------------------
+
+/** Employee Social Security and Medicare withheld on extra wages, given wages already paid this year. */
+export function ficaOnExtraWages(extraWages, wagesBefore, tables = TAX_2026) {
+  const f = tables.fica;
+  const extra = nonNegative(extraWages);
+  const before = nonNegative(wagesBefore);
+  const ssRoom = Math.max(0, f.socialSecurityWageBase - before);
+  const socialSecurity = Math.min(extra, ssRoom) * f.socialSecurityRate;
+  const medicare = extra * f.medicareRate;
+  const overThreshold = Math.max(0, before + extra - Math.max(before, f.additionalMedicareWithholdingThreshold));
+  const additionalMedicare = overThreshold * f.additionalMedicareRate;
+  return { socialSecurity, medicare, additionalMedicare, total: socialSecurity + medicare + additionalMedicare };
+}
+
+/**
+ * Cash needed to exercise stock options and the federal tax that follows.
+ * NSO: the spread is wages; assumes flat-rate supplemental withholding and that
+ * no other supplemental wages were paid this year. ISO: no regular tax at
+ * exercise; AMT from the simplified isoAmt model, due when you file.
+ */
+export function exerciseCost({ type, status, salary, shares, strike, fmv }, tables = TAX_2026) {
+  checkStatus(status);
+  if (type !== "nso" && type !== "iso") throw new Error('Option type must be "nso" or "iso".');
+  const pay = nonNegative(salary);
+  const cost = nonNegative(shares) * nonNegative(strike);
+  const spread = bargainElement(shares, strike, fmv);
+  if (type === "iso") {
+    const r = isoAmt({ status, ordinaryIncome: pay, shares, strike, fmv }, tables);
+    return {
+      type,
+      exerciseCost: cost,
+      spread,
+      withheld: { federal: 0, socialSecurity: 0, medicare: 0, additionalMedicare: 0, total: 0 },
+      extraIncomeTax: 0,
+      amt: r.amt,
+      cashAtExercise: cost,
+      dueAtFiling: r.amt,
+      totalCash: cost + r.amt,
+    };
+  }
+  const federal = supplementalWithholding(spread, tables);
+  const fica = ficaOnExtraWages(spread, pay, tables);
+  const taxWithout = incomeTax(taxableAfterStandardDeduction(pay, status, tables), status, tables);
+  const taxWith = incomeTax(taxableAfterStandardDeduction(pay + spread, status, tables), status, tables);
+  const extraIncomeTax = taxWith - taxWithout;
+  const dueAtFiling = extraIncomeTax - federal; // negative means likely refund
+  const withheldTotal = federal + fica.total;
+  return {
+    type,
+    exerciseCost: cost,
+    spread,
+    withheld: { federal, ...fica, total: withheldTotal },
+    extraIncomeTax,
+    amt: 0,
+    cashAtExercise: cost + withheldTotal,
+    dueAtFiling,
+    totalCash: cost + withheldTotal + Math.max(0, dueAtFiling),
+  };
+}

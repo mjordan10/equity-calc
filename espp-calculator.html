@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESPP sale tax calculator (2026) | Vesting Math</title>
+  <meta name="description" content="See how your ESPP sale is taxed: ordinary income vs capital gain, qualifying vs disqualifying, and what waiting for a qualifying sale could save.">
+  <link rel="canonical" href="https://vestingmath.com/espp-calculator.html">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vesting Math">
+  <meta property="og:title" content="ESPP sale tax calculator (2026) | Vesting Math">
+  <meta property="og:description" content="See how your ESPP sale is taxed: ordinary income vs capital gain, qualifying vs disqualifying, and what waiting for a qualifying sale could save.">
+  <meta property="og:url" content="https://vestingmath.com/espp-calculator.html">
+  <meta property="og:image" content="https://vestingmath.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ESPP sale tax calculator (2026) | Vesting Math">
+  <meta name="twitter:description" content="See how your ESPP sale is taxed: ordinary income vs capital gain, qualifying vs disqualifying, and what waiting for a qualifying sale could save.">
+  <meta name="twitter:image" content="https://vestingmath.com/og-image.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://vestingmath.com/#org", "name": "Vesting Math", "url": "https://vestingmath.com/", "logo": "https://vestingmath.com/og-image.png"}, {"@type": "WebSite", "@id": "https://vestingmath.com/#website", "name": "Vesting Math", "url": "https://vestingmath.com/", "publisher": {"@id": "https://vestingmath.com/#org"}, "inLanguage": "en"}, {"@type": "WebApplication", "@id": "https://vestingmath.com/espp-calculator.html#app", "name": "ESPP tax calculator: qualifying vs disqualifying sale", "url": "https://vestingmath.com/espp-calculator.html", "description": "See how your ESPP sale is taxed: ordinary income vs capital gain, qualifying vs disqualifying, and what waiting for a qualifying sale could save.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://vestingmath.com/#org"}}, {"@type": "WebPage", "@id": "https://vestingmath.com/espp-calculator.html#page", "url": "https://vestingmath.com/espp-calculator.html", "name": "ESPP sale tax calculator (2026) | Vesting Math", "description": "See how your ESPP sale is taxed: ordinary income vs capital gain, qualifying vs disqualifying, and what waiting for a qualifying sale could save.", "isPartOf": {"@id": "https://vestingmath.com/#website"}, "inLanguage": "en", "dateModified": "2026-12-18", "mainEntity": {"@id": "https://vestingmath.com/espp-calculator.html#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vesting Math", "item": "https://vestingmath.com/"}, {"@type": "ListItem", "position": 2, "name": "ESPP tax calculator: qualifying vs disqualifying sale", "item": "https://vestingmath.com/espp-calculator.html"}]}]}</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/pages/espp.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="index.html">Vesting Math</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="iso-amt.html">ISO AMT</a></li>
+          <li><a href="rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="espp-calculator.html" aria-current="page">ESPP</a></li>
+          <li><a href="exercise-cost.html">Exercise cost</a></li>
+          <li><a href="offer-comparison.html">Offer comparison</a></li>
+          <li><a href="dilution.html">Dilution</a></li>
+          <li><a href="83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <h1>ESPP tax calculator: qualifying vs disqualifying sale</h1>
+    <p class="lede">Selling ESPP shares within 2 years of the offering date or 1 year of the purchase is a disqualifying sale, and the whole discount you got at purchase is taxed as ordinary income. Wait past both dates and only the smaller of your actual gain or the grant-date discount is ordinary income. Enter your dates and prices to see the split and what waiting could save.</p>
+    <p class="draft-note">Figures pending review by a CPA. Not tax advice.</p>
+
+    <form id="calc-form" class="calc" novalidate>
+      <fieldset>
+        <legend>Your ESPP purchase and sale</legend>
+        <div class="fields">
+          <div class="field">
+            <label for="grant-date">Offering (grant) date</label>
+            <span class="hint" id="grant-date-hint">First day of the offering period</span>
+            <input type="date" id="grant-date" value="2025-01-02" aria-describedby="grant-date-hint">
+          </div>
+          <div class="field">
+            <label for="grant-fmv">Share price on the offering date</label>
+            <span class="hint" id="grant-fmv-hint">Form 3922, box 3</span>
+            <input type="number" id="grant-fmv" inputmode="decimal" min="0" step="0.01" value="40" aria-describedby="grant-fmv-hint">
+          </div>
+          <div class="field">
+            <label for="purchase-date">Purchase date</label>
+            <span class="hint" id="purchase-date-hint">Form 3922, box 2</span>
+            <input type="date" id="purchase-date" value="2025-06-30" aria-describedby="purchase-date-hint">
+          </div>
+          <div class="field">
+            <label for="purchase-fmv">Share price on the purchase date</label>
+            <span class="hint" id="purchase-fmv-hint">Form 3922, box 4</span>
+            <input type="number" id="purchase-fmv" inputmode="decimal" min="0" step="0.01" value="60" aria-describedby="purchase-fmv-hint">
+          </div>
+          <div class="field">
+            <label for="discount">Plan discount (%)</label>
+            <span class="hint" id="discount-hint">Most plans use 15%, the most a section 423 plan allows</span>
+            <input type="number" id="discount" inputmode="decimal" min="0" step="1" value="15" aria-describedby="discount-hint">
+          </div>
+          <div class="field">
+            <label for="lookback">Lookback</label>
+            <select id="lookback">
+              <option value="yes">Yes: price is based on the lower of the two dates</option>
+              <option value="no">No: price is based on the purchase date only</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="shares">Shares sold</label>
+            <input type="number" id="shares" inputmode="decimal" min="0" step="1" value="100">
+          </div>
+          <div class="field">
+            <label for="sale-date">Sale date</label>
+            <input type="date" id="sale-date" value="2026-03-02">
+          </div>
+          <div class="field">
+            <label for="sale-price">Sale price per share</label>
+            <input type="number" id="sale-price" inputmode="decimal" min="0" step="0.01" value="70">
+          </div>
+          <div class="field">
+            <label for="ord-rate">Your ordinary income tax rate (%)</label>
+            <span class="hint" id="ord-rate-hint">Your top federal bracket; add your state rate if you like</span>
+            <input type="number" id="ord-rate" inputmode="decimal" min="0" step="1" value="32" aria-describedby="ord-rate-hint">
+          </div>
+          <div class="field">
+            <label for="cg-rate">Your long-term capital gains rate (%)</label>
+            <span class="hint" id="cg-rate-hint">Federal rate on gains held over a year, plus state if you like</span>
+            <input type="number" id="cg-rate" inputmode="decimal" min="0" step="1" value="15" aria-describedby="cg-rate-hint">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Calculate</button>
+      <div class="results" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The worked example below shows the math step by step.</p></noscript></div>
+    </form>
+
+    <h2>How it works</h2>
+    <p>A section 423 ESPP lets you buy company stock at a discount of up to 15%. With a lookback, the price is the discount applied to the lower of the share price on the offering date and on the purchase date. You owe nothing when you buy. The tax comes when you sell, and how much of the gain counts as ordinary income depends on how long you held the shares.</p>
+    <p><strong>Disqualifying sale.</strong> If you sell before the holding period ends, the ordinary income is the share price on the purchase date minus what you paid. That amount usually shows up on your W-2. Anything above or below the purchase-date price is a capital gain or loss, short-term unless you held more than a year.</p>
+    <p><strong>Qualifying sale.</strong> If you sell after both 2 years from the offering date and 1 year from the purchase date, the ordinary income is the lesser of the discount figured on the offering-date price and your actual gain. The rest is long-term capital gain. If you sell for less than you paid, there's no ordinary income at all.</p>
+    <p><strong>Watch your cost basis.</strong> Your broker's Form 1099-B often shows only what you paid. Add the ordinary income to it, or you'll pay tax on the same dollars twice. This calculator shows the adjusted basis to use.</p>
+    <p>Your employer reports the purchase on Form 3922. Its boxes line up with the fields above. If you also hold incentive stock options, see <a href="form-3921.html">Form 3921, box by box</a>, and use the <a href="exercise-cost.html">exercise cost calculator</a> before you exercise.</p>
+
+    <h2>Assumptions</h2>
+    <ul>
+      <li>A section 423 plan. Plans that aren't qualified are taxed like RSUs or nonstatutory options.</li>
+      <li>You enter your own tax rates. The estimate is a simple rate times income, not a full return.</li>
+      <li>A capital loss is shown as a tax saving at the same rate. Loss limits and netting with other gains are not modeled.</li>
+      <li>The holding period ends on the later anniversary; a sale the next day or after qualifies. Feb 29 dates roll to Mar 1.</li>
+      <li>Social Security, Medicare and the net investment income tax are not included. State taxes are only in the rates you enter.</li>
+    </ul>
+
+    <h2>Worked example</h2>
+    <p>Offering date Jan 2, 2025 at $40. Purchase on June 30, 2025 at $60, with a 15% discount and a lookback. You sell 100 shares at $70 on Mar 2, 2026. Ordinary rate 32%, long-term rate 15%.</p>
+    <ul>
+      <li>Purchase price: 85% x $40 (the lower price) = $34 a share, so you paid $3,400.</li>
+      <li>This sale is disqualifying. Ordinary income: ($60 - $34) x 100 = $2,600. Short-term gain: ($70 - $60) x 100 = $1,000.</li>
+      <li>Estimated tax: $2,600 x 32% + $1,000 x 32% = <strong>$1,152</strong>. Adjusted basis: $3,400 + $2,600 = $6,000.</li>
+      <li>Holding period ends Jan 2, 2027, so the first qualifying day is Jan 3, 2027.</li>
+      <li>Sold then at $70: ordinary income ($40 - $34) x 100 = $600, long-term gain $3,000. Estimated tax $600 x 32% + $3,000 x 15% = <strong>$642</strong>, about $510 less, if the price holds.</li>
+    </ul>
+    <section class="footnote" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Figures and sources</h2>
+      <p class="draft-note">Figures pending review by a CPA. Not tax advice.</p>
+      <ul id="sources"></ul>
+      <p>Any figure marked TODO-VERIFY has not yet been confirmed on an official page. All figures live in <code>js/tax-2026.js</code>.</p>
+    </section>
+    <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get Vesting Math Pro early</h2>
+      <p>Pro is planned for people who want to save their scenarios and get a reminder before deadlines like an 83(b) filing or an option exercise window. Join the waitlist and we'll email you when it opens, plus the occasional new calculator. Unsubscribe anytime.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+        <label for="signup-email">Email address</label>
+        <div class="signup-row">
+          <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="signup-note">See the <a href="privacy.html">privacy policy</a> for how we handle your email.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="index.html">All calculators</a> &middot; <a href="about.html">About</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>

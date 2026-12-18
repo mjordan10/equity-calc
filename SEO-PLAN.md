@@ -44,7 +44,7 @@ Run by Claude on a schedule (set up from the main chat). Each one prepares work 
 | 2 | Should I exercise my stock options? | decision guide | Top-of-funnel question that leads to every calculator |
 | 3 | ISO vs NSO: how each is taxed | explainer | Comparison query with steady demand |
 | 4 | Leaving a startup: the 90-day exercise window | explainer + deadline tool | High stakes, time-bound, strong Pro reminder hook |
-| 5 | ESPP tax calculator (qualifying vs disqualifying sale) | calculator | Large audience at public companies |
+| 5 | ESPP tax calculator (qualifying vs disqualifying sale) | calculator | Large audience at public companies. Live Dec 18 as espp-calculator.html |
 | 6 | Early exercise and the 83(b) election | explainer | Links to the 83(b) deadline tool |
 | 7 | What is a 409A valuation? | explainer | Explains the number every calculator asks for |
 | 8 | Tender offer taxes | explainer + calculator | Timely each time a big startup runs one |
