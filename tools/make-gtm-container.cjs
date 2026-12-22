@@ -21,8 +21,8 @@ const regex = '^(' + EVENTS.join('|') + ')$';
 const trigger = [{ ...ids, triggerId: String(n++), name: 'Event - site activity', type: 'CUSTOM_EVENT',
   customEventFilter: [{ type: 'MATCH_REGEX', parameter: [T('arg0', '{{_event}}'), T('arg1', regex)] }] }];
 const INIT_ALL_PAGES = '2147479573';
-// The page head also runs gtag('set', facts), which is what puts the page facts on the Google tag's own page_view
-// (its configuration settings alone did not reach the page_view hit). The event tag sends them as well.
+// Note (tested Dec 22, 2026): the Google tag's automatic page_view arrives in GA4 without these configuration
+// settings, so split page views by page path. Every custom event carries the page facts through the event tag.
 const FACTS = ['content_group', ...PAGE_KEYS];
 const tag = [
   { ...ids, tagId: String(n++), name: `Google tag - GA4 (${NAME})`, type: 'googtag',
