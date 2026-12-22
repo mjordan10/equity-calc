@@ -21,20 +21,14 @@ const regex = '^(' + EVENTS.join('|') + ')$';
 const trigger = [{ ...ids, triggerId: String(n++), name: 'Event - site activity', type: 'CUSTOM_EVENT',
   customEventFilter: [{ type: 'MATCH_REGEX', parameter: [T('arg0', '{{_event}}'), T('arg1', regex)] }] }];
 const INIT_ALL_PAGES = '2147479573';
-const ALL_PAGES = '2147479553'; // built-in "All Pages" (page view) trigger
-// The Google tag's own page_view would not carry the page facts, so it is turned off and page_view is sent by an
-// event tag with them. Every event tag also sends the page facts, so any report can be split by page type.
+// The page head also runs gtag('set', facts), which is what puts the page facts on the Google tag's own page_view
+// (its configuration settings alone did not reach the page_view hit). The event tag sends them as well.
 const FACTS = ['content_group', ...PAGE_KEYS];
 const tag = [
   { ...ids, tagId: String(n++), name: `Google tag - GA4 (${NAME})`, type: 'googtag',
     parameter: [T('tagId', '{{GA4 measurement ID}}'),
-      { type: 'LIST', key: 'configSettingsTable', list: [row('send_page_view', 'false'), ...FACTS.map(k => row(k, `{{DLV - ${k}}}`))] }],
+      { type: 'LIST', key: 'configSettingsTable', list: [...FACTS.map(k => row(k, `{{DLV - ${k}}}`))] }],
     firingTriggerId: [INIT_ALL_PAGES], tagFiringOption: 'ONCE_PER_EVENT' },
-  { ...ids, tagId: String(n++), name: 'GA4 event - page_view', type: 'gaawe',
-    parameter: [T('eventName', 'page_view'), T('measurementIdOverride', '{{GA4 measurement ID}}'),
-      { type: 'BOOLEAN', key: 'sendEcommerceData', value: 'false' },
-      { type: 'LIST', key: 'eventSettingsTable', list: FACTS.map(k => row(k, `{{DLV - ${k}}}`)) }],
-    firingTriggerId: [ALL_PAGES], tagFiringOption: 'ONCE_PER_EVENT' },
   { ...ids, tagId: String(n++), name: 'GA4 event - site activity', type: 'gaawe',
     parameter: [T('eventName', '{{Event}}'), T('measurementIdOverride', '{{GA4 measurement ID}}'),
       { type: 'BOOLEAN', key: 'sendEcommerceData', value: 'false' },
