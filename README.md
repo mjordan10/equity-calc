@@ -10,7 +10,7 @@ Free calculators for startup employees and founders:
 
 This is a **draft**. Every page carries `<meta name="robots" content="noindex">`, and the tax pages are pending review by a CPA. There is no ad code, analytics or affiliate links yet. See `LAUNCH-CHECKLIST.md` for what has to happen before launch.
 
-Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies, no external fonts; the only external script is the Google Analytics tag (G-KTL1F5FL1K).
+Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies, no external fonts; the only external script is Google Tag Manager (GTM-NRLQQQL4), which loads Google Analytics (G-KTL1F5FL1K). See Analytics below.
 
 ## File layout
 
@@ -66,3 +66,16 @@ Then open http://localhost:8000/ in a browser.
 ## Deploy
 
 The site is ready for GitHub Pages from the repository root (`index.html` is at the root). See `LAUNCH-CHECKLIST.md` first.
+
+## Analytics
+
+Every page's head pushes the page facts (`site_name`, `page_type`, `content_group`, and `calculator_name` on calculators) to the dataLayer and loads Google Tag Manager container GTM-NRLQQQL4 (GTM account "Whewbiks"). The container's Google tag sends to GA4 G-KTL1F5FL1K; consent defaults (ads off everywhere, analytics off in the EU/UK/CH until they agree) are set before GTM loads. The Google tag's own page view is off; a GA4 event tag sends `page_view` with the page facts instead, and every event carries them too, so any report can be split by `page_type`. `?notrack=1` turns tracking off for a browser (`?notrack=0` turns it back on), and automated browsers (`navigator.webdriver`) are never counted.
+
+`js/analytics.js` (same file on Vesting Math, STEM Gift Lab and AI Stack Review; change all three together) pushes these events: `affiliate_click` (store or partner link: `affiliate_program`, `product_name`, `link_domain`, `link_location`), `outbound_click`, `internal_link_click`, `generate_lead` (Kit signup form sent), `sign_up` (confirmed page), `signup_view`, `product_view`, `calculator_start`, `calculator_result`, `scroll_depth` (25/50/75/90), `article_complete` and `faq_open`. It never sends what a visitor types.
+
+Key events in GA4: `affiliate_click`, `generate_lead`, `sign_up` (and `calculator_result` on Vesting Math).
+
+New page: copy the head tag block from an existing page and set its `page_type`, and keep `<script src="/js/analytics.js" defer></script>` before `</body>`.
+
+New event or parameter: add it to `EVENTS`/`KEYS` in the analytics file, run `node tools/make-gtm-container.cjs vestingmath.com G-KTL1F5FL1K js/analytics.js tools/gtm-container.json`, then in Tag Manager use Admin > Import container (Merge) and publish.
+
