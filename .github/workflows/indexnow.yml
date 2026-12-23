@@ -38,7 +38,7 @@ jobs:
           if [ "$ALL" = "true" ]; then node tools/indexnow-ping.mjs --all; exit 0; fi
           if [ -z "$RUN_ID" ]; then node tools/indexnow-ping.mjs --since HEAD~1; exit 0; fi
           PREV=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?status=success&per_page=50" \
-            --jq "[.workflow_runs[] | select(.name == \"pages-build-deployment\" and .id != ${RUN_ID})][0].head_sha // empty")
+            --jq "[.workflow_runs[] | select(.path == \"dynamic/pages/pages-build-deployment\" and .id != ${RUN_ID})][0].head_sha // empty")
           if [ -z "$PREV" ] || ! git cat-file -e "$PREV^{commit}" 2>/dev/null; then PREV=HEAD~1; fi
           echo "Changes since $PREV"
           node tools/indexnow-ping.mjs --since "$PREV"
