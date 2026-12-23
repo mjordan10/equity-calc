@@ -254,3 +254,38 @@ dl.summary dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums
 .signup-row button { flex: 0 0 auto; font: inherit; font-weight: 700; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .65rem 1.25rem; min-height: 2.75rem; cursor: pointer; }
 .signup-row button:hover { background: var(--accent-dark); }
 .signup-note { font-size: .875rem; color: var(--muted); margin: .5rem 0 0; }
+
+/* Home hero: quick ISO estimate (Dec 2026 design) */
+:root { --navy: #0b1f3a; --navy-2: #132c52; --mint: #7cf2c4; }
+.hero { background: var(--navy); color: #eaf2ff; }
+.hero-inner { max-width: var(--max); margin: 0 auto; padding: 1.75rem 1rem 2rem; }
+.hero a { color: #bcd6ff; }
+.hero-kicker { margin: 0 0 .35rem; font-weight: 600; color: var(--mint); }
+.hero h1 { margin: 0 0 1rem; font-size: clamp(1.75rem, 4.5vw, 2.6rem); line-height: 1.1; color: #fff; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.chip { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem; border: 1px solid #4d6b99; border-radius: 999px; color: #eaf2ff !important; text-decoration: none; font-size: .95rem; }
+.chip:hover { border-color: var(--mint); }
+.chip[aria-current] { background: var(--mint); border-color: var(--mint); color: var(--navy) !important; font-weight: 700; }
+.hero-calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; background: var(--navy-2); border: 0; color: #eaf2ff; }
+@media (max-width: 44rem) { .hero-calc { grid-template-columns: minmax(0, 1fr); } }
+.hero-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .6rem 1rem; }
+.hero-calc label { color: #d3e2f7; font-weight: 600; font-size: .95rem; }
+.hero-calc input, .hero-calc select { background: var(--navy); color: #fff; border-color: #4d6b99; font-variant-numeric: tabular-nums; }
+.result-card { background: #eaf2ff; color: var(--navy); border-radius: var(--radius); padding: 1rem 1.25rem; align-self: start; }
+.result-card a { color: var(--accent); }
+.result-label { margin: 0; font-size: .95rem; color: #40536f; }
+.result-number { margin: .1rem 0 .5rem; font-size: clamp(2rem, 6vw, 2.75rem); font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.result-rows { display: grid; grid-template-columns: 1fr auto; gap: 0; margin: 0; }
+.result-rows dt, .result-rows dd { margin: 0; padding: .4rem 0; border-top: 1px solid #c9d6ea; }
+.result-rows dd { font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.result-foot { margin: .6rem 0 0; font-size: .875rem; color: #40536f; }
+.save-box { background: #fff; color: var(--text); border: 0; margin-top: 1rem; }
+.save-box h2 { font-size: 1.15rem; margin-bottom: .3rem; }
+.save-box a { color: var(--accent); }
+.trust { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; padding: 0; margin: 1rem 0 0; font-size: .925rem; }
+.trust li::before { content: "\2713\00a0"; color: var(--mint); font-weight: 700; }
+h2.first { margin-top: .5rem; }
+
+/* Waitlist right under each calculator's result */
+.signup.after-result { margin-top: 1.25rem; }
+.signup.after-result h2 { font-size: 1.15rem; margin-bottom: .3rem; }

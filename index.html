@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#hero-heading">Skip to content</a>
   <header class="site-header">
     <div class="inner">
       <a class="brand" href="index.html">Vesting Math</a>
@@ -45,41 +45,98 @@
       </nav>
     </div>
   </header>
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <p class="hero-kicker">Free startup equity calculators</p>
+      <h1 id="hero-heading">What will exercising my stock options cost?</h1>
+      <nav class="chips" aria-label="Pick your situation">
+        <a class="chip" href="index.html#calc-form" aria-current="true">I have ISOs</a>
+        <a class="chip" href="exercise-cost.html">NSOs</a>
+        <a class="chip" href="rsu-withholding.html">RSUs</a>
+        <a class="chip" href="espp-calculator.html">ESPP</a>
+        <a class="chip" href="offer-comparison.html">Comparing offers</a>
+      </nav>
+      <form id="calc-form" class="calc hero-calc" novalidate>
+        <div class="hero-fields">
+          <div class="field">
+            <label for="shares">Shares to exercise</label>
+            <input type="number" id="shares" inputmode="numeric" min="0" step="1" value="10000">
+          </div>
+          <div class="field">
+            <label for="strike">Strike price</label>
+            <input type="number" id="strike" inputmode="decimal" min="0" step="0.01" value="1">
+          </div>
+          <div class="field">
+            <label for="fmv">409A value now</label>
+            <input type="number" id="fmv" inputmode="decimal" min="0" step="0.01" value="21">
+          </div>
+          <div class="field">
+            <label for="income">2026 wages</label>
+            <input type="number" id="income" inputmode="decimal" min="0" step="1000" value="200000">
+          </div>
+          <div class="field">
+            <label for="status">Filing status</label>
+            <select id="status">
+              <option value="single">Single</option>
+              <option value="mfj">Married filing jointly</option>
+            </select>
+          </div>
+        </div>
+        <div class="result-card" data-results id="results" aria-live="polite"><noscript><p>This calculator needs JavaScript. The <a href="iso-amt.html">ISO AMT page</a> shows the math step by step.</p></noscript></div>
+      </form>
+      <section class="signup save-box" aria-labelledby="save-heading">
+        <h2 id="save-heading">Want to save this scenario?</h2>
+        <p>Vesting Math Pro is planned to save your scenarios and remind you before deadlines like an option exercise window. Join the waitlist and we'll email you when it opens.</p>
+        <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+          <label for="hero-email">Email address</label>
+          <div class="signup-row">
+            <input id="hero-email" type="email" name="email_address" autocomplete="email" required>
+            <button type="submit">Join the waitlist</button>
+          </div>
+          <p class="signup-note">Unsubscribe anytime. See the <a href="privacy.html">privacy policy</a>.</p>
+        </form>
+      </section>
+      <ul class="trust">
+        <li>Every figure links to its IRS source</li>
+        <li>2026 federal rules</li>
+        <li>Free, no sign-up</li>
+      </ul>
+    </div>
+  </section>
   <main id="main">
-    <h1>Free calculators for startup equity</h1>
+    <h2 class="first">All calculators</h2>
     <p class="lede">Plain-English calculators for startup employees and founders. Enter your numbers, see the math, and read the assumptions behind it.</p>
-    <p class="draft-note">Figures pending review by a CPA. Not tax advice.</p>
     <ul class="card-list">
       <li>
-        <h2><a href="iso-amt.html">ISO exercise AMT estimator</a></h2>
+        <h3><a href="iso-amt.html">ISO exercise AMT estimator</a></h3>
         <p>Estimate 2026 federal alternative minimum tax from exercising incentive stock options, and how much you can exercise before AMT starts.</p>
       </li>
       <li>
-        <h2><a href="rsu-withholding.html">RSU withholding gap</a></h2>
+        <h3><a href="rsu-withholding.html">RSU withholding gap</a></h3>
         <p>Compare the 22% flat withholding on RSU vests with your likely tax rate and see what you may owe at filing.</p>
       </li>
       <li>
-        <h2><a href="espp-calculator.html">ESPP sale tax</a></h2>
+        <h3><a href="espp-calculator.html">ESPP sale tax</a></h3>
         <p>See how an ESPP sale is taxed, qualifying or disqualifying, and what waiting for a qualifying sale could save.</p>
       </li>
       <li>
-        <h2><a href="exercise-cost.html">Option exercise cost</a></h2>
+        <h3><a href="exercise-cost.html">Option exercise cost</a></h3>
         <p>Find the cash you need to exercise NSOs or ISOs: strike cost, withholding on the spread, and tax or AMT due at filing.</p>
       </li>
       <li>
-        <h2><a href="form-3921.html">Form 3921, box by box</a></h2>
+        <h3><a href="form-3921.html">Form 3921, box by box</a></h3>
         <p>What each box on your ISO exercise form means, and how boxes 3 to 5 give your AMT adjustment.</p>
       </li>
       <li>
-        <h2><a href="offer-comparison.html">Offer comparison</a></h2>
+        <h3><a href="offer-comparison.html">Offer comparison</a></h3>
         <p>Line up to three offers side by side over four years, with salary, bonus and equity vesting with a cliff.</p>
       </li>
       <li>
-        <h2><a href="dilution.html">Dilution</a></h2>
+        <h3><a href="dilution.html">Dilution</a></h3>
         <p>Follow your ownership through up to four funding rounds, including option pool top-ups.</p>
       </li>
       <li>
-        <h2><a href="83b-deadline.html">83(b) deadline</a></h2>
+        <h3><a href="83b-deadline.html">83(b) deadline</a></h3>
         <p>Find the last day to file an 83(b) election, with weekend and legal holiday rules applied.</p>
       </li>
     </ul>
@@ -105,5 +162,6 @@
     </div>
   </footer>
   <script src="/js/analytics.js" defer></script>
+  <script type="module" src="js/pages/home.js"></script>
 </body>
 </html>
