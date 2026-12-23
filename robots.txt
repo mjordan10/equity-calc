@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /tools/
+Disallow: /blog-src/
 Disallow: /tests/
 
 Sitemap: https://vestingmath.com/sitemap.xml

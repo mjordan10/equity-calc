@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HOST = fs.readFileSync(path.join(ROOT, 'CNAME'), 'utf8').trim();
 const ORIGIN = 'https://' + HOST;
-const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', 'tests', 'templates', 'tools']);
+const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', 'tests', 'templates', 'tools', 'blog-src']);
 
 const errors = [];
 const warnings = [];
@@ -28,8 +28,10 @@ function walk(dir) {
   return out;
 }
 
-const pages = walk(ROOT).sort();
-const urlFor = f => ORIGIN + '/' + (f === 'index.html' ? '' : f);
+// Search Console verification files (googleXXXX.html) are not pages.
+const pages = walk(ROOT).filter(f => !/(^|\/)google[0-9a-f]+\.html$/.test(f)).sort();
+// A folder's index.html is served (and canonical) at the folder address, e.g. blog/index.html -> /blog/.
+const urlFor = f => ORIGIN + '/' + f.replace(/(^|\/)index\.html$/, '$1');
 const isNoindex = html => /<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html);
 
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
@@ -79,7 +81,8 @@ for (const file of pages) {
 
 for (const url of listed) {
   if (!url.startsWith(ORIGIN + '/')) { err('sitemap.xml', `${url} is not on ${HOST}`); continue; }
-  const rel = url.slice(ORIGIN.length + 1) || 'index.html';
+  let rel = url.slice(ORIGIN.length + 1) || 'index.html';
+  if (rel.endsWith('/')) rel += 'index.html';
   const full = path.join(ROOT, rel);
   if (!fs.existsSync(full)) err('sitemap.xml', `${url} has no file`);
   else if (isNoindex(fs.readFileSync(full, 'utf8'))) err('sitemap.xml', `${url} is listed but noindex`);

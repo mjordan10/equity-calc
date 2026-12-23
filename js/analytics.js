@@ -44,6 +44,9 @@
     if (el.closest('.sources, .footnote, [aria-labelledby="sources-h"]')) return 'sources';
     if (el.closest('[aria-labelledby="more-guides"]')) return 'more_guides';
     if (el.closest('.calc, [data-results]')) return 'calculator';
+    if (el.closest('.blog-cta')) return 'blog_cta';
+    if (el.closest('[aria-labelledby="related-h"]')) return 'related_posts';
+    if (el.closest('.quick-answer')) return 'quick_answer';
     if (el.closest('main')) {
       // first screen of the page vs further down
       var r = el.getBoundingClientRect();

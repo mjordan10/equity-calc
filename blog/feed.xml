@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Vesting Math blog</title>
+<link>https://vestingmath.com/blog/</link>
+<atom:link href="https://vestingmath.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Plain-English explainers on stock options, RSUs, ESPP and startup equity taxes, each paired with a free calculator that does the math.</description>
+<language>en-us</language>
+<item><title>ESPP cost basis on your 1099-B: how to avoid paying tax twice</title><link>https://vestingmath.com/blog/espp-cost-basis-1099-b-double-taxed.html</link><guid>https://vestingmath.com/blog/espp-cost-basis-1099-b-double-taxed.html</guid><pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate><description>Your broker's 1099-B often shows ESPP shares at the price you paid, so the discount gets taxed twice. How to find the right basis and fix it on Form 8949.</description></item>
+<item><title>Leaving a startup with stock options: the 90-day window explained</title><link>https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html</link><guid>https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html</guid><pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate><description>What happens to your stock options when you leave a startup: the 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise first.</description></item>
+</channel>
+</rss>

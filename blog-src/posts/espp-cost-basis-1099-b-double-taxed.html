@@ -1,0 +1,76 @@
+<!--
+{"title": "ESPP cost basis on your 1099-B: avoid double tax",
+ "desc": "Your broker's 1099-B often shows ESPP shares at the price you paid, so the discount gets taxed twice. How to find the right basis and fix it on Form 8949.",
+ "h1": "ESPP cost basis on your 1099-B: how to avoid paying tax twice",
+ "lead": "If you sold ESPP shares, the cost basis on your broker's Form 1099-B is often too low. Here is why that happens, how to work out the right number, and where the fix goes on your return.",
+ "date": "2026-12-23", "category": "espp",
+ "keyword": "espp cost basis 1099-b",
+ "keywords": ["espp double taxed", "espp form 8949 adjustment", "espp disqualifying disposition w-2", "form 3922 cost basis"],
+ "related": ["leaving-a-startup-stock-options-90-day-window"],
+ "cta": {"href": "/espp-calculator.html", "label": "Open the ESPP tax calculator", "text": "Run your own sale: the ESPP calculator splits it into ordinary income and capital gain."},
+ "q": "Why does my ESPP sale look double taxed?",
+ "answer": "Your broker's Form 1099-B usually shows only the price you paid for ESPP shares, while the discount is already in your wages on your W-2. Add that compensation income to your cost basis on Form 8949, and the double count goes away.",
+ "faq": [
+  ["Where do I find the numbers I need?", "Form 3922 from your employer gives the offering date price, the purchase date price and what you paid. Your W-2 or your broker's supplemental statement often shows the ESPP income already included in your wages."],
+  ["Which code do I use on Form 8949?", "Use code B in column (f) when the basis shown on Form 1099-B is incorrect, then enter the adjustment in column (g) as the IRS instructions describe."],
+  ["Does this apply to a qualifying sale too?", "Yes. A qualifying sale still has some ordinary income, usually the discount figured at the offering date, and that amount also belongs in your basis if the 1099-B leaves it out."],
+  ["Is my broker wrong?", "Usually not. For shares from options granted after 2013, brokers report basis without the compensation income, so the adjustment is yours to make."]
+ ],
+ "sources": [
+  ["IRS, Instructions for Form 8949 (2025)", "https://www.irs.gov/instructions/i8949"],
+  ["IRS FAQ: employee stock purchase plans and holding periods", "https://www.irs.gov/help-resources/tools-faqs/faqs-for-individuals/frequently-asked-tax-questions-answers/capital-gains-losses-and-sale-of-home/stocks-options-splits-traders/stocks-options-splits-traders-5"]
+ ]}
+-->
+<p>Every spring, people who sold shares from an employee stock purchase plan (ESPP) open their tax software and see a capital gain that looks far too big. Most of the time nothing is wrong with the sale. The cost basis on the broker's form is just missing a piece.</p>
+
+<h2>Why the 1099-B basis is usually too low</h2>
+<p>When you buy through an ESPP, you pay less than the stock is worth. Part of that discount is treated as pay, so it shows up as ordinary income. For a sale that doesn't meet the holding periods (a disqualifying sale), your employer normally adds it to your wages on your W-2.</p>
+<p>Your broker reports the sale on Form 1099-B. The IRS instructions for Form 8949 say that for options granted after 2013, the basis on the 1099-B won't reflect any amount you included in income. An ESPP purchase right counts here, so the broker shows only what you paid.</p>
+<p>If you type that number in as is, the discount is taxed once as wages and again as capital gain.</p>
+
+<h2>A worked example</h2>
+<p>Say your plan gives a 15% discount on the lower of two prices: the price on the offering date and the price on the purchase date.</p>
+<ul>
+  <li>Price on the offering date: $40</li>
+  <li>Price on the purchase date: $50</li>
+  <li>Your price: 85% of $40, so $34 a share</li>
+  <li>You bought 100 shares for $3,400</li>
+</ul>
+<p>Eight months later you sell all 100 shares at $60, for $6,000. That's a disqualifying sale, because you held the shares less than a year after purchase.</p>
+<table>
+  <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td>Ordinary income: ($50 - $34) x 100</td><td>$1,600</td></tr>
+    <tr><td>Basis on the 1099-B (what you paid)</td><td>$3,400</td></tr>
+    <tr><td>Correct basis: $3,400 + $1,600</td><td>$5,000</td></tr>
+    <tr><td>Gain if you use the 1099-B basis</td><td>$2,600</td></tr>
+    <tr><td>Correct capital gain: $6,000 - $5,000</td><td>$1,000</td></tr>
+  </tbody>
+</table>
+<p>Using the broker's number would add $1,600 of gain that you've already paid tax on through your W-2.</p>
+
+<!--cta-->
+
+<h2>How to fix it on Form 8949</h2>
+<ol>
+  <li><strong>Gather three forms.</strong> Form 3922 from your employer (it has the offering date price, purchase date price and price paid), your W-2, and the 1099-B with any supplemental statement from your broker.</li>
+  <li><strong>Work out the ordinary income for each lot.</strong> For a disqualifying sale it's the price on the purchase date minus what you paid, times the shares. Many brokers print an "adjusted cost basis" on the supplemental statement, which you can check against your own math.</li>
+  <li><strong>Enter the sale as the 1099-B shows it.</strong> When the 1099-B says basis was reported to the IRS, the Form 8949 instructions say to enter that basis in column (e), even though it's incorrect.</li>
+  <li><strong>Add code B and the adjustment.</strong> Put code B in column (f) and the correction in column (g). In the example, the adjustment lowers the gain by $1,600.</li>
+  <li><strong>Check the result.</strong> Your capital gain should now be the sale price minus the corrected basis, $1,000 in the example. Tax software does this when you choose the option for an ESPP sale or an incorrect basis.</li>
+</ol>
+<div class="note"><p>If your 1099-B says basis was not reported to the IRS, the instructions work differently: you enter the correct basis in column (e) directly. Follow the instructions for the box your 1099-B shows.</p></div>
+
+<h2>What changes for a qualifying sale</h2>
+<p>If you hold the shares at least two years after the offering date and one year after purchase, the sale is qualifying. The IRS describes the ordinary income as the lesser of two amounts: the discount figured on the offering date price, or your actual gain over what you paid.</p>
+<p>In the example, a qualifying sale at $60 would give ordinary income of $600 (15% of the $40 offering date price, times 100 shares), because that is less than the $2,600 total gain. Your basis becomes $3,400 + $600 = $4,000, and the rest, $2,000, is long-term capital gain.</p>
+<p>Some employers don't put qualifying sale income on your W-2. In that case you report it as wages yourself, and it still belongs in your basis.</p>
+
+<h2>Three mistakes to avoid</h2>
+<ul>
+  <li><strong>Adding the full discount on a qualifying sale.</strong> Only the ordinary income amount goes into basis, which can be smaller than the discount you saw at purchase.</li>
+  <li><strong>Adjusting twice.</strong> If your broker's 1099-B already includes the compensation in basis, a second adjustment would understate your gain.</li>
+  <li><strong>Mixing lots.</strong> Each purchase date is its own lot with its own prices. Work each one out separately.</li>
+</ul>
+<p>The same basis problem shows up with stock from exercised options. If you exercised ISOs, our <a href="/form-3921.html">Form 3921 guide</a> walks through the boxes that set your basis, and the <a href="/rsu-withholding.html">RSU withholding calculator</a> covers shares that vest as pay.</p>
+<p>This is general education, not tax advice. If your numbers are large or your forms disagree, a CPA can confirm the right basis before you file.</p>

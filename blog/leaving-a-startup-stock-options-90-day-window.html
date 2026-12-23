@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-NRLQQQL4',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name':'vesting_math','page_type':'blog_post','content_group':'blog'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'Analytics is on for this browser.':'Analytics is off for this browser.'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie choice');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='We\u2019d like to use Google Analytics cookies to count visits. No ads, nothing that names you. <a href="/privacy.html">Privacy policy</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">Allow</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">No thanks</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaving a startup: stock options and 90-day window | Vesting Math</title>
+  <meta name="description" content="What happens to your stock options when you leave a startup: the 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise first.">
+  <link rel="canonical" href="https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html">
+  <link rel="alternate" type="application/rss+xml" title="Vesting Math blog" href="https://vestingmath.com/blog/feed.xml">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vesting Math">
+  <meta property="og:title" content="Leaving a startup: stock options and 90-day window | Vesting Math">
+  <meta property="og:description" content="What happens to your stock options when you leave a startup: the 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise first.">
+  <meta property="og:url" content="https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html">
+  <meta property="og:image" content="https://vestingmath.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Leaving a startup: stock options and 90-day window | Vesting Math">
+  <meta name="twitter:description" content="What happens to your stock options when you leave a startup: the 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise first.">
+  <meta name="twitter:image" content="https://vestingmath.com/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vestingmath.com/#org","name":"Vesting Math","url":"https://vestingmath.com/","logo":"https://vestingmath.com/og-image.png"},{"@type":"WebSite","@id":"https://vestingmath.com/#website","name":"Vesting Math","url":"https://vestingmath.com/","publisher":{"@id":"https://vestingmath.com/#org"},"inLanguage":"en"},{"@type":"BlogPosting","@id":"https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html#article","headline":"Leaving a startup with stock options: the 90-day window explained","description":"What happens to your stock options when you leave a startup: the 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise first.","author":{"@type":"Person","name":"Michael Jordan","url":"https://vestingmath.com/about.html"},"publisher":{"@id":"https://vestingmath.com/#org"},"datePublished":"2026-12-23","dateModified":"2026-12-23","mainEntityOfPage":"https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html","inLanguage":"en","keywords":"what happens to stock options when you leave a startup, 90 day exercise window, post-termination exercise period, iso converts to nso after 90 days, exercise options after leaving job","image":"https://vestingmath.com/og-image.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Vesting Math","item":"https://vestingmath.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://vestingmath.com/blog/"},{"@type":"ListItem","position":3,"name":"Leaving a startup with stock options: the 90-day window explained","item":"https://vestingmath.com/blog/leaving-a-startup-stock-options-90-day-window.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What happens to my stock options when I leave a startup?","acceptedAnswer":{"@type":"Answer","text":"Unvested options usually go back to the company, and vested options can be bought only until your plan's post-termination exercise window closes, often 90 days. After that they expire, so price the exercise and the taxes before the deadline."}},{"@type":"Question","name":"Is the window always 90 days?","acceptedAnswer":{"@type":"Answer","text":"No. Ninety days is common, but your option agreement and plan set the real window, and some companies give longer. Check your grant documents or ask your equity administrator for the exact date."}},{"@type":"Question","name":"What happens to an ISO exercised after three months?","acceptedAnswer":{"@type":"Answer","text":"To get ISO tax treatment, you generally have to exercise within three months after your employment ends, or one year if you left because of permanent and total disability. An ISO exercised later is taxed like a nonqualified option."}},{"@type":"Question","name":"Do I have to exercise all my options?","acceptedAnswer":{"@type":"Answer","text":"No. Most plans let you exercise some vested options and let the rest expire, so you can match the cost to what you can afford."}},{"@type":"Question","name":"Will I owe tax when I exercise?","acceptedAnswer":{"@type":"Answer","text":"It depends on the option type. An NSO exercise usually creates ordinary income on the spread, and an ISO exercise can create an AMT adjustment even though no regular tax is due at exercise."}}]}]}</script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/index.html">Vesting Math</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/iso-amt.html">ISO AMT</a></li>
+          <li><a href="/rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="/espp-calculator.html">ESPP</a></li>
+          <li><a href="/exercise-cost.html">Exercise cost</a></li>
+          <li><a href="/offer-comparison.html">Offer comparison</a></li>
+          <li><a href="/dilution.html">Dilution</a></li>
+          <li><a href="/83b-deadline.html">83(b) deadline</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="prose">
+      <p class="post-tag"><a href="/blog/">Blog</a> &middot; Stock options</p>
+      <h1>Leaving a startup with stock options: the 90-day window explained</h1>
+      <p class="post-meta">By <a href="/about.html">Michael Jordan</a> &middot; <time datetime="2026-12-23">December 23, 2026</time></p>
+      
+      <p class="lede">When you leave a startup, your vested options usually expire a short time later unless you buy them. Here is how the window works, what changes for ISOs, and how to decide with real numbers.</p>
+      <p class="draft-note">Educational only, not tax advice. Figures follow 2026 federal rules and are pending review by a CPA.</p>
+      <div class="quick-answer"><p><strong>Quick answer: What happens to my stock options when I leave a startup?</strong></p><p>Unvested options usually go back to the company, and vested options can be bought only until your plan's post-termination exercise window closes, often 90 days. After that they expire, so price the exercise and the taxes before the deadline.</p></div>
+<p>Your last day at a startup starts a clock that a lot of people miss. Options you've vested are still yours to buy, but only for a limited time. Miss it, and they expire for nothing.</p>
+
+<h2>Vested and unvested options</h2>
+<p>Unvested options usually go back to the company on your last day. Some plans speed up vesting in an acquisition or a layoff, but that has to be written into your agreement.</p>
+<p>Vested options stay yours for a set period after you leave. Plans call this the post-termination exercise period. Ninety days is the most common length, which is why people call it the 90-day window. Some companies give longer, so the real date is in your option agreement or your equity platform.</p>
+
+<h2>Why ISOs care about the three-month mark</h2>
+<p>Incentive stock options (ISOs) get special tax treatment only if you meet an employment rule. The Treasury regulation for ISOs requires you to have been an employee until three months before you exercise. In practice, that means exercising within three months after you leave, or one year if you left because of permanent and total disability.</p>
+<p>If your company gives you a longer window and you exercise after the three months, the option still works, but it is taxed like a nonqualified stock option (NSO). That changes the bill a lot:</p>
+<ul>
+  <li><strong>ISO exercised in time:</strong> no regular income tax at exercise, but the spread counts toward the alternative minimum tax (AMT).</li>
+  <li><strong>NSO, or an ISO exercised late:</strong> the spread (the share value minus your strike price) is ordinary income in the year you exercise.</li>
+</ul>
+<p>The spread is set by the latest fair market value your company has, usually its 409A valuation. A strike price of $1 on a share now valued at $6 means $5 of spread per share.</p>
+
+<aside class="blog-cta" data-cta="mid_post"><p><strong>See the cash and tax cost of exercising before your window closes.</strong></p><p><a class="cta-btn" href="/exercise-cost.html">Price your exercise</a></p></aside>
+
+<h2>Run the numbers before the window closes</h2>
+<p>An exercise costs two things: the strike price you pay the company, and the tax that comes with the spread. Here is a simple case.</p>
+<table>
+  <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td>Vested options</td><td>10,000</td></tr>
+    <tr><td>Strike price</td><td>$1.00</td></tr>
+    <tr><td>Current fair market value (409A)</td><td>$6.00</td></tr>
+    <tr><td>Cash to exercise: 10,000 x $1</td><td>$10,000</td></tr>
+    <tr><td>Spread: 10,000 x ($6 - $1)</td><td>$50,000</td></tr>
+  </tbody>
+</table>
+<p>As NSOs, that $50,000 is ordinary income for the year. As ISOs exercised in time, it's a $50,000 AMT adjustment, which may or may not create AMT depending on the rest of your income. Our <a href="/exercise-cost.html">exercise cost calculator</a> totals the cash and tax for both cases, and the <a href="/iso-amt.html">ISO AMT estimator</a> shows how much of an ISO exercise you could make before AMT starts.</p>
+
+<h2>A checklist for your last month</h2>
+<ol>
+  <li><strong>Find your exact deadline.</strong> Look in your option agreement or equity platform for the post-termination exercise period, and put the date in your calendar.</li>
+  <li><strong>List what you hold.</strong> Vested shares by grant, option type (ISO or NSO), strike price and grant date.</li>
+  <li><strong>Get the current fair market value.</strong> Ask for the latest 409A price. It sets your spread and your tax.</li>
+  <li><strong>Price a few scenarios.</strong> All, half, and none. Compare the cash and tax with what you can afford to lose if the company never sells.</li>
+  <li><strong>Watch the ISO limit.</strong> Only $100,000 worth of ISOs (valued at grant) can first become exercisable in a year. Anything above that is treated as an NSO, so some of your "ISOs" may already be NSOs.</li>
+  <li><strong>Ask about extensions.</strong> Some companies will extend the window when asked, especially for long-time employees. Get any change in writing.</li>
+</ol>
+
+<h2>When letting options expire is reasonable</h2>
+<p>Buying options in a private company is a bet with your own cash. If the strike is high, the company's future is unclear, or the tax would strain your budget, letting some or all expire can be the right call. Partial exercises are common, and they let you keep a stake without risking more than you can spare.</p>
+<p>If you're also weighing a new offer, the <a href="/offer-comparison.html">job offer comparison calculator</a> puts both packages side by side.</p>
+<p>This is general education, not tax or legal advice. For a large exercise, a CPA who works with startup equity can check your plan's terms and your AMT before you buy.</p>
+      <aside class="blog-cta" data-cta="end_of_post"><p><strong>See the cash and tax cost of exercising before your window closes.</strong></p><p><a class="cta-btn" href="/exercise-cost.html">Price your exercise</a></p></aside>
+      <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Quick questions</h2><details><summary>Is the window always 90 days?</summary><p>No. Ninety days is common, but your option agreement and plan set the real window, and some companies give longer. Check your grant documents or ask your equity administrator for the exact date.</p></details><details><summary>What happens to an ISO exercised after three months?</summary><p>To get ISO tax treatment, you generally have to exercise within three months after your employment ends, or one year if you left because of permanent and total disability. An ISO exercised later is taxed like a nonqualified option.</p></details><details><summary>Do I have to exercise all my options?</summary><p>No. Most plans let you exercise some vested options and let the rest expire, so you can match the cost to what you can afford.</p></details><details><summary>Will I owe tax when I exercise?</summary><p>It depends on the option type. An NSO exercise usually creates ordinary income on the spread, and an ISO exercise can create an AMT adjustment even though no regular tax is due at exercise.</p></details></section>
+      <section aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><ol class="sources"><li><a href="https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFR2b7577e2af5412b/section-1.422-1" rel="nofollow">Treasury regulation 26 CFR 1.422-1 (ISO employment requirement)</a></li></ol></section>
+      <section aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul><li><a href="/blog/espp-cost-basis-1099-b-double-taxed.html">ESPP cost basis on your 1099-B: how to avoid paying tax twice</a></li></ul></section>
+      <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get tax-deadline reminders</h2>
+      <p>Vesting Math Pro is planned to save your scenarios and remind you before tax deadlines. Join the waitlist and we'll email you when it opens.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+        <label for="signup-email">Email address</label>
+        <div class="signup-row">
+          <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="signup-note">See the <a href="/privacy.html">privacy policy</a> for how we handle your email.</p>
+      </form>
+    </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="/index.html">All calculators</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/about.html">About</a> &middot; <a href="/disclaimer.html">Disclaimer</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+  <script src="/js/analytics.js" defer></script>
+</body>
+</html>
