@@ -301,3 +301,5 @@ h2.first { margin-top: .5rem; }
 .lang-switch li a:hover, .lang-switch li a:focus { background: #f1f4f8; }
 .lang-switch a[aria-current] { font-weight: 700; }
 [dir="rtl"] .lang-switch ul { right: auto; left: 0; }
+[dir="rtl"] .skip-link { left: auto; right: -999px; }
+[dir="rtl"] .skip-link:focus { right: .5rem; }
