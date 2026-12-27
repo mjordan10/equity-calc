@@ -25,7 +25,7 @@ const all = args.includes('--all');
 if (!all && !since) { console.error('usage: --all | --since <sha> [--dry-run]'); process.exit(2); }
 
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-const urlToFile = u => { const p = u.slice(ORIGIN.length + 1); return p === '' ? 'index.html' : p; };
+const urlToFile = u => { const p = u.slice(ORIGIN.length + 1); return p === '' || p.endsWith('/') ? p + 'index.html' : p; };
 const indexable = u => { try { return !/name="robots" content="[^"]*noindex/.test(fs.readFileSync(path.join(ROOT, urlToFile(u)), 'utf8')); } catch { return false; } };
 const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]).filter(indexable);
 

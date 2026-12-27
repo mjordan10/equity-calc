@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-NRLQQQL4',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name':'vesting_math','page_language':'zh-Hans','page_type':'blog_post','content_group':'blog'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'此浏览器已开启分析统计。':'此浏览器已关闭分析统计。'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie 设置');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='我们希望使用 Google Analytics Cookie 来统计访问量。不投放广告，也不会识别你的身份。 <a href="/zh/privacy.html">隐私政策</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">允许</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">不用了</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>什么是 RSU？RSU 如何征税？ | Vesting Math</title>
+  <meta name="description" content="什么是限制性股票单位、RSU 何时纳税、为什么 22% 的预扣可能不够，以及出售 RSU 股票时如何申报。">
+  <link rel="canonical" href="https://vestingmath.com/zh/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://vestingmath.com/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://vestingmath.com/zh/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="hi" href="https://vestingmath.com/hi/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="es" href="https://vestingmath.com/es/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="ar" href="https://vestingmath.com/ar/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="fr" href="https://vestingmath.com/fr/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="bn" href="https://vestingmath.com/bn/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="pt" href="https://vestingmath.com/pt/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="ru" href="https://vestingmath.com/ru/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="id" href="https://vestingmath.com/id/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="de" href="https://vestingmath.com/de/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <link rel="alternate" hreflang="x-default" href="https://vestingmath.com/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <!-- /i18n:alternates -->
+  <link rel="alternate" type="application/rss+xml" title="Vesting Math 博客" href="https://vestingmath.com/blog/feed.xml">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vesting Math">
+  <meta property="og:title" content="什么是 RSU？RSU 如何征税？ | Vesting Math">
+  <meta property="og:description" content="什么是限制性股票单位、RSU 何时纳税、为什么 22% 的预扣可能不够，以及出售 RSU 股票时如何申报。">
+  <meta property="og:url" content="https://vestingmath.com/zh/blog/what-is-an-rsu-how-is-it-taxed.html">
+  <meta property="og:image" content="https://vestingmath.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="什么是 RSU？RSU 如何征税？ | Vesting Math">
+  <meta name="twitter:description" content="什么是限制性股票单位、RSU 何时纳税、为什么 22% 的预扣可能不够，以及出售 RSU 股票时如何申报。">
+  <meta name="twitter:image" content="https://vestingmath.com/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vestingmath.com/#org","name":"Vesting Math","url":"https://vestingmath.com/","logo":"https://vestingmath.com/og-image.png"},{"@type":"WebSite","@id":"https://vestingmath.com/#website","name":"Vesting Math","url":"https://vestingmath.com/","publisher":{"@id":"https://vestingmath.com/#org"},"inLanguage":"en"},{"@type":"BlogPosting","@id":"https://vestingmath.com/zh/blog/what-is-an-rsu-how-is-it-taxed.html#article","headline":"什么是 RSU？RSU 如何征税？","description":"什么是限制性股票单位、RSU 何时纳税、为什么 22% 的预扣可能不够，以及出售 RSU 股票时如何申报。","author":{"@type":"Person","name":"Michael Jordan","url":"https://vestingmath.com/about.html"},"publisher":{"@id":"https://vestingmath.com/zh/#org"},"datePublished":"2026-12-25","dateModified":"2026-12-25","mainEntityOfPage":"https://vestingmath.com/zh/blog/what-is-an-rsu-how-is-it-taxed.html","inLanguage":"zh-Hans","keywords":"what is an rsu, rsu meaning, restricted stock units, how are rsus taxed, rsu vesting tax, rsu cost basis","image":"https://vestingmath.com/og-image.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Vesting Math","item":"https://vestingmath.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://vestingmath.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"什么是 RSU？RSU 如何征税？","item":"https://vestingmath.com/zh/blog/what-is-an-rsu-how-is-it-taxed.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什么是 RSU？RSU 如何征税？","acceptedAnswer":{"@type":"Answer","text":"RSU 是雇主承诺在你满足归属计划后给你公司股票，你无需为此付钱。股票归属并交付时，其市场价值按工资征税；此后的任何价值变动，在你出售时计为资本利得或损失。"}},{"@type":"Question","name":"RSU 需要我付钱吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。与股票期权不同，RSU 没有行权价。股票归属时你就会拿到，你要承担的成本是税款。"}},{"@type":"Question","name":"RSU 按 22% 预扣够吗？","acceptedAnswer":{"@type":"Answer","text":"往往不够。大多数雇主对 RSU 收入按固定 22% 预扣联邦所得税，一年内补充工资超过 $1 million 的部分按 37% 预扣，所以处于 24% 或更高税档的人，在报税时可能还要补缴。"}},{"@type":"Question","name":"RSU 可以做 83(b) 选择申报吗？","acceptedAnswer":{"@type":"Answer","text":"一般不可以。83(b) 选择申报适用于你提前获得的限制性股票，而 RSU 在归属之前不会交付任何股票。"}},{"@type":"Question","name":"卖出 RSU 股票时还要再缴一次税吗？","acceptedAnswer":{"@type":"Answer","text":"只就归属后的价值变动缴税。你的成本基础就是已经按工资缴过税的价值，所以归属后马上卖出，通常几乎没有额外利得。"}}],"inLanguage":"zh-Hans"}],"inLanguage":"zh-Hans"}</script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}</style>
+  <script>window.I18N_LANG="zh-Hans";window.I18N_STRINGS={"Total shares must be more than zero.":"总股数必须大于零。","Your shares cannot be more than total shares.":"你的股数不能超过总股数。","The purchase date can't be before the offering (grant) date.":"购买日不能早于认购起始日（授予日）。","The sale date can't be before the purchase date.":"出售日期不能早于购买日。","Box 2 (exercise date) can't be before box 1 (grant date).":"第 2 栏（行权日期）不能早于第 1 栏（授予日期）。","Option type must be \"nso\" or \"iso\".":"期权类型必须是“nso”或“iso”。","Today":"目前","New Year's Day (observed)":"元旦（补假）","Inauguration Day":"总统就职日","Sunday":"星期日","Monday":"星期一","Tuesday":"星期二","Wednesday":"星期三","Thursday":"星期四","Friday":"星期五","Saturday":"星期六","{name} (observed)":"{name}（补假）","\u003ctd>${esc(tName(h.name))}\u003c/td>":"\u003ctd>${esc(tName(h.name))}\u003c/td>","Legal holidays for {years}":"{years} 年的法定节假日"," and ":" 和 ","Date":"日期","Holiday":"节假日","Enter the transfer date.":"请输入转让日期。","The 30th day could not be used, so the deadline moved past:":"第 30 天无法使用，因此截止日顺延，跳过了：","The 30th day is a business day, so no adjustment is needed.":"第 30 天是工作日，因此无需调整。","Last day to file your 83(b) election":"提交 83(b) 选择申报的最后一天","Transfer date":"转让日期","30 days after transfer":"转让后第 30 天","File well before this date. The deadline cannot be extended.":"请务必提前提交。这个截止日不能延期。","Round {n}":"第 {n} 轮","n/a":"不适用","Your ownership after 1 round":"1 轮融资后你的持股比例","Your ownership after {n} rounds":"{n} 轮融资后你的持股比例","Ownership by stage":"各阶段持股比例","Stage":"阶段","Total shares":"总股数","Your ownership":"你的持股比例","Paper value of your stake":"你所持股份的账面价值","Long-term capital gain (or loss)":"长期资本利得（或损失）","Short-term capital gain (or loss)":"短期资本利得（或损失）","If you wait until {date} and sell at the same price":"如果你等到 {date} 再以相同价格卖出","Ordinary income":"普通收入","Estimated tax":"预估税款","Estimated tax saved by waiting":"等待可节省的预估税款","Estimated extra tax from waiting":"等待会多缴的预估税款","The share price can move while you wait, so this only holds if the price stays the same.":"等待期间股价可能变动，因此只有在股价保持不变时，这个结果才成立。","Qualifying sale: estimated tax":"合格出售：预估税款","Disqualifying sale: estimated tax":"不合格出售：预估税款","Your purchase price per share":"你的每股购买价","Paid for these shares":"这些股票的买入成本","Sale proceeds":"出售所得","Adjusted cost basis to report":"应申报的调整后成本基础","First qualifying sale day":"第一个合格出售日","Strike cost":"行权价成本","Spread (taxed as wages)":"价差（按工资征税）","Federal income tax withheld (flat rate)":"预扣的联邦所得税（固定税率）","Social Security withheld":"预扣的社会保障税","Medicare withheld":"预扣的医疗保险税","Extra federal income tax the spread causes":"价差额外带来的联邦所得税","Likely still owed when you file":"报税时可能仍需补缴","Likely refund when you file":"报税时可能获得的退税","Total cash, now and at filing":"所需现金总额（现在及报税时）","Spread (counts for AMT only)":"价差（仅计入 AMT）","Withheld at exercise":"行权时预扣","Estimated AMT due when you file":"报税时预计应缴的 AMT","Cash needed at exercise":"行权时所需现金","AMT adjustment for {year} (Form 6251, line 2i)":"{year} 年的 AMT 调整项（Form 6251 第 2i 行）","You paid (box 3 x box 5)":"你支付的金额（第 3 栏 x 第 5 栏）","Value at exercise (box 4 x box 5)":"行权时价值（第 4 栏 x 第 5 栏）","Cost basis for regular tax":"常规税下的成本基础","Cost basis for AMT":"AMT 下的成本基础","To see whether this adjustment causes AMT, enter the same numbers in the \u003ca href=\"iso-amt.html\">ISO AMT estimator\u003c/a>.":"想知道这项调整是否会产生 AMT，请在\u003ca href=\"iso-amt.html\">ISO AMT 估算器\u003c/a>中输入相同的数字。","Estimated 2026 federal AMT":"预估 2026 年联邦 AMT","Cash to exercise":"行权所需现金","Spread you could exercise before AMT":"触发 AMT 前可行使的价差","\u003ca href=\"iso-amt.html\">See the full breakdown\u003c/a>. Federal only, pending review by a CPA. Not tax advice.":"\u003ca href=\"iso-amt.html\">查看完整明细\u003c/a>。仅限联邦，尚待注册会计师审核。不构成税务建议。","Bargain element (spread)":"议价要素（价差）","Regular taxable income":"常规应税收入","Regular federal income tax":"常规联邦所得税","AMT income":"AMT 收入","AMT exemption after phase-out":"递减后的 AMT 豁免额","Taxable excess":"应税超额部分","Tentative minimum tax":"暂定最低税","Total federal income tax (regular + AMT)":"联邦所得税合计（常规税 + AMT）","With this income, you could exercise about {amount} of spread before any AMT is due, or about {shares} shares at this price.":"按这个收入水平，在产生任何 AMT 之前，你大约可以行使 {amount} 的价差，按当前价格约合 {shares} 股。","With this income, you could exercise about {amount} of spread before any AMT is due.":"按这个收入水平，在产生任何 AMT 之前，你大约可以行使 {amount} 的价差。","Offer {n}":"Offer {n}","Enter at least one offer.":"请至少输入一份 offer。","Year {n}":"第 {n} 年","4-year total":"4 年合计","{name}: year by year":"{name}：逐年明细","Year":"年度","Salary":"工资","Bonus":"奖金","Signing":"签约奖金","Equity vested":"已归属股权","Total":"合计","Total pay by year, before tax":"每年总薪酬（税前）","Salary, bonus, signing bonus and vested equity":"工资、奖金、签约奖金和已归属股权","Highest 4-year total: {name}.":"4 年合计最高：{name}。","Enter RSU or bonus income to see the gap.":"输入 RSU 或奖金收入，即可查看缺口。","Likely owed at filing":"报税时可能需补缴","Likely over-withheld (refund)":"可能多预扣（可退税）","Supplemental wages (RSUs + bonuses)":"补充工资（RSU + 奖金）","Federal income tax withheld at the flat rate":"按固定税率预扣的联邦所得税","Extra federal income tax these wages cause":"这些工资额外带来的联邦所得税","Effective rate on these wages":"这些工资的实际税率","Your top federal bracket":"你的最高联邦税档","Total taxable income":"应税收入总额","New Year's Day":"元旦","Dr. Martin Luther King, Jr.'s Birthday":"马丁·路德·金纪念日","Washington's Birthday":"华盛顿诞辰纪念日","District of Columbia Emancipation Day":"哥伦比亚特区解放日","Memorial Day":"阵亡将士纪念日","Juneteenth National Independence Day":"六月节（Juneteenth）国家独立日","Independence Day":"独立日","Labor Day":"劳动节","Columbus Day / Indigenous Peoples' Day":"哥伦布日 / 原住民日","Veterans Day":"退伍军人节","Thanksgiving Day":"感恩节","Christmas Day":"圣诞节","2026 ordinary income tax brackets (single, married filing jointly)":"2026 年普通收入所得税税档（单身、夫妻合并申报）","2026 standard deduction: $16,100 single, $32,200 married filing jointly":"2026 年标准扣除额：单身 $16,100，夫妻合并申报 $32,200","2026 AMT exemption: $90,100 single, $140,200 married filing jointly":"2026 年 AMT 豁免额：单身 $90,100，夫妻合并申报 $140,200","2026 AMT exemption phase-out starts at $500,000 single, $1,000,000 married filing jointly":"2026 年 AMT 豁免额递减起点：单身 $500,000，夫妻合并申报 $1,000,000","AMT exemption phase-out rate: 50% (from the draft 2026 Form 6251 instructions)":"AMT 豁免额递减比率：50%（取自 2026 年 Form 6251 填表说明草案）","2026 AMT 26%/28% breakpoint: $244,500 of taxable excess":"2026 年 AMT 26%/28% 分界点：应税超额部分 $244,500","Supplemental wage withholding: 22% flat rate, 37% above $1 million":"补充工资预扣：固定税率 22%，超过 $1 million 的部分为 37%","83(b) election: file no later than 30 days after the transfer":"83(b) 选择申报：须在转让后 30 天内提交","Deadline on a Saturday, Sunday or legal holiday moves to the next business day (26 U.S.C. 7503)":"截止日如逢星期六、星期日或法定节假日，顺延至下一个工作日（26 U.S.C. 7503）","Legal holiday means a D.C. legal holiday (26 CFR 301.7503-1(b))":"法定节假日指哥伦比亚特区的法定节假日（26 CFR 301.7503-1(b)）","D.C. legal holidays and Saturday/Sunday observance rules (D.C. Code 28-2701)":"哥伦比亚特区法定节假日及星期六、星期日补假规则（D.C. Code 28-2701）","Federal legal public holidays (5 U.S.C. 6103)":"联邦法定公共假日（5 U.S.C. 6103）","Social Security: 6.2% employee rate on wages up to the 2026 wage base of $184,500; Medicare: 1.45%":"社会保障税：员工税率 6.2%，适用于不超过 2026 年工资基数 $184,500 的工资；医疗保险税：1.45%","Additional Medicare Tax: 0.9%, withheld by the employer on wages over $200,000 in a year":"额外医疗保险税：0.9%，由雇主对一年内超过 $200,000 的工资预扣","ESPP holding period and how a qualifying or disqualifying sale is taxed":"ESPP 持有期，以及合格与不合格出售如何征税","Form 3921 boxes 1 to 6 (Instructions for Forms 3921 and 3922, Rev. 04/2025)":"Form 3921 第 1 至 6 栏（Form 3921 和 Form 3922 填表说明，Rev. 04/2025）","AMT adjustment for ISOs goes on Form 6251, line 2i (2025 instructions)":"ISO 的 AMT 调整项填入 Form 6251 第 2i 行（2025 年填表说明）","ISO holding period (2 years from grant, 1 year from exercise) and 3-month employment rule (26 CFR 1.422-1)":"ISO 持有期（授予后 2 年、行权后 1 年）及 3 个月雇佣规则（26 CFR 1.422-1）","Nonstatutory options: the spread at exercise is income; ISOs: no regular income at exercise, AMT may apply (IRS Topic 427)":"非法定期权：行权时的价差计为收入；ISO：行权时不计常规收入，可能适用 AMT（IRS Topic 427）","Inauguration Day assumed to be January 20 every fourth year starting 2029":"假设自 2029 年起，每四年的 1 月 20 日为总统就职日","English text":"英文原文","Source: {link} (read {date}).":"来源：{link}（读取于 {date}）。","We’d like to use Google Analytics cookies to count visits. No ads, nothing that names you.":"我们希望使用 Google Analytics Cookie 来统计访问量。不投放广告，也不会识别你的身份。","Privacy policy":"隐私政策","Allow":"允许","No thanks":"不用了","Analytics is on for this browser.":"此浏览器已开启分析统计。","Analytics is off for this browser.":"此浏览器已关闭分析统计。","Cookie choice":"Cookie 设置"};</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/zh/">Vesting Math</a>
+      <nav class="site-nav" aria-label="主导航">
+        <ul>
+          <li><a href="/zh/iso-amt.html">ISO AMT</a></li>
+          <li><a href="/zh/rsu-withholding.html">RSU 预扣税</a></li>
+          <li><a href="/zh/espp-calculator.html">ESPP</a></li>
+          <li><a href="/zh/exercise-cost.html">行权成本</a></li>
+          <li><a href="/zh/offer-comparison.html">Offer 对比</a></li>
+          <li><a href="/zh/dilution.html">股权稀释</a></li>
+          <li><a href="/zh/83b-deadline.html">83(b) 截止日</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:switch --><div class="lang-switch"><details><summary><span class="lang-switch-label">语言:</span> 中文</summary><ul><li><a href="/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="en" lang="en">English</a></li><li><a href="/zh/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></li><li><a href="/hi/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/es/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="es" lang="es">Español</a></li><li><a href="/ar/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/fr/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/bn/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="/pt/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/ru/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/id/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/blog/what-is-an-rsu-how-is-it-taxed.html" hreflang="de" lang="de">Deutsch</a></li></ul></details></div><!-- /i18n:switch -->
+    </div>
+  </header>
+  <main id="main">
+    <article class="prose">
+      <p class="post-tag"><a href="/zh/blog/">博客</a> &middot; RSU</p>
+      <h1>什么是 RSU？RSU 如何征税？</h1>
+      <p class="post-meta">作者：<a href="/zh/about.html">Michael Jordan</a> &middot; <time datetime="2026-12-25">2026 年 12 月 25 日</time></p>
+      
+      <p class="lede">限制性股票单位是科技公司用股票支付薪酬最常见的方式之一。下面讲解什么是 RSU、何时需要纳税，以及人们最常出错的两个地方。</p>
+      <p class="draft-note">仅供学习参考，不构成税务建议。数据依据 2026 年联邦规则，尚待注册会计师审核。</p>
+      <div class="quick-answer"><p><strong>快速解答：什么是 RSU？它如何征税？</strong></p><p>RSU 是雇主承诺在你满足归属计划后给你公司股票，你无需为此付钱。股票归属并交付时，其市场价值按工资征税；此后的任何价值变动，在你出售时计为资本利得或损失。</p></div>
+<p>RSU 是 restricted stock unit（限制性股票单位）的缩写。它是雇主的一项承诺：在你满足归属计划后，日后给你一定数量的公司股票。在此之前，你什么也不拥有。每一批归属后，股票会进入你的券商账户，你可以保留或出售。</p>
+<p>RSU 在一个重要方面比股票期权简单：你什么都不用买，不用支付行权价。问题在于，纳税的时间表不由你控制。</p>
+
+<h2>归属如何运作</h2>
+<p>典型的授予分四年归属，通常先有一年的等待期（cliff），之后按季度分批归属。如果你在某一批归属前离职，通常会失去尚未归属的单位。确切的时间表请查看你的录用通知书或股权管理平台。</p>
+<p>许多非上市公司采用“双重触发”RSU。这类 RSU 需要满足两个条件才会结算：服务满一定时间，以及发生 IPO 或被收购等流动性事件。在两者都发生之前，你没有股票，通常也不用纳税。如果你在非上市公司工作，请查看你的计划文件。</p>
+
+<h2>RSU 何时纳税</h2>
+<p>主要的纳税事件是归属，更准确地说，是股票交付给你的那一天。当天股票的市场价值计为工资，和现金奖金一样。</p>
+<ul>
+  <li><strong>所得税：</strong>全部价值都是普通收入，会列在你 W-2 的第 1 栏。</li>
+  <li><strong>社会保障税和医疗保险税：</strong>同样适用，和你的工资一样。</li>
+  <li><strong>州税：</strong>大多数征收所得税的州也将其视为工资。</li>
+</ul>
+<p>获得授予本身不是纳税事件。关键在于真正的股票交付。</p>
+
+<h2>预扣税：为什么 22% 可能不够</h2>
+<p>IRS 将 RSU 收入视为补充工资。IRS 的雇主指南 Publication 15 规定，补充工资的固定预扣税率为 22%，一年内补充工资超过 $1 million 的部分为 37%。大多数雇主在每次归属时都按固定的 22% 预扣。</p>
+<p>为了缴纳这笔预扣税，公司通常会替你卖出部分已归属股票（卖股缴税，sell to cover），或扣留部分股票（净额结算，net settlement）。无论哪种方式，你最终拿到的股票都会少于归属的股数。</p>
+<p>问题出在税率上。如果你的工资加上 RSU 让你进入 24%、32%、35% 或 37% 的税档，22% 就不够，差额会在报税时变成应补缴的税款。我们的<a href="/zh/rsu-withholding.html">RSU 预扣缺口计算器</a>可以根据你的工资和归属收入估算这个数字。</p>
+
+<aside class="blog-cta" data-cta="mid_post"><p><strong>输入你的工资和 RSU 收入，看看归属时按固定 22% 预扣的税款是否够缴。</strong></p><p><a class="cta-btn" href="/zh/rsu-withholding.html">查看你的 RSU 预扣缺口</a></p></aside>
+
+<h2>举个例子</h2>
+<ul>
+  <li>股价为 $50 时有 100 股归属。这就是你 W-2 上 $5,000 的工资。</li>
+  <li>雇主通过卖出 22 股，预扣 22% 的联邦所得税，即 $1,100。你保留 78 股。</li>
+  <li>这 78 股的成本基础为每股 $50，也就是已经缴过税的价值。</li>
+  <li>八个月后，你以每股 $60 卖出全部 78 股。你的利得为每股 $10，即 $780，属于短期利得，因为持有时间不超过一年。</li>
+</ul>
+<p>如果你在归属后持有超过一年，这 $780 就是长期利得，税率通常更低。持有期从归属日起算，而不是从授予日起算。</p>
+
+<h2>出售时：成本基础的陷阱</h2>
+<p>卖出 RSU 股票时，券商会寄给你 Form 1099-B。对于归属所得的股票，这份表格上的成本基础有时是空白或零。如果原样填写，你就要按全部售价纳税，尽管其中大部分已经作为工资缴过税了。</p>
+<p>解决办法是以归属日的价值作为成本基础。根据 IRS 的说明，当 1099-B 上的成本基础有误时，你可以在 Form 8949 上通过调整申报正确的成本基础。股权管理平台或券商通常会提供载有正确数字的补充说明。我们关于<a href="/zh/blog/espp-cost-basis-1099-b-double-taxed.html">1099-B 上的 ESPP 成本基础</a>的文章讲解了 ESPP 股票的同类更正方法。</p>
+
+<h2>RSU 与股票期权，一句话看区别</h2>
+<ul>
+  <li><strong>RSU：</strong>无需购买，股票交付时按工资征税，只要股价高于零就有价值。</li>
+  <li><strong>股票期权：</strong>你需要支付行权价购买，税务处理取决于期权类型，股价跌破行权价时就一文不值。</li>
+</ul>
+<p>如果你在考虑一个两者兼有的 offer，<a href="/zh/offer-comparison.html">工作 offer 对比计算器</a>可以把它们放在一起比较。</p>
+
+<h2>今年要做的三件事</h2>
+<ol>
+  <li>把今年预计的归属收入加总，然后用<a href="/zh/rsu-withholding.html">预扣缺口计算器</a>算一算。</li>
+  <li>如果存在缺口，可以考虑在 W-4 上提高预扣额，或者缴纳预估税，因为少缴税款可能会被 IRS 罚款。</li>
+  <li>保存好你的归属对账单。上面有你日后出售时需要的成本基础。</li>
+</ol>
+<p>以上仅为一般性知识，不构成税务建议。如果归属金额较大或各表格数据不一致，可以在报税前请注册会计师确认。</p>
+      <aside class="blog-cta" data-cta="end_of_post"><p><strong>输入你的工资和 RSU 收入，看看归属时按固定 22% 预扣的税款是否够缴。</strong></p><p><a class="cta-btn" href="/zh/rsu-withholding.html">查看你的 RSU 预扣缺口</a></p></aside>
+      <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">常见问题</h2><details><summary>RSU 需要我付钱吗？</summary><p>不需要。与股票期权不同，RSU 没有行权价。股票归属时你就会拿到，你要承担的成本是税款。</p></details><details><summary>RSU 按 22% 预扣够吗？</summary><p>往往不够。大多数雇主对 RSU 收入按固定 22% 预扣联邦所得税，一年内补充工资超过 $1 million 的部分按 37% 预扣，所以处于 24% 或更高税档的人，在报税时可能还要补缴。</p></details><details><summary>RSU 可以做 83(b) 选择申报吗？</summary><p>一般不可以。83(b) 选择申报适用于你提前获得的限制性股票，而 RSU 在归属之前不会交付任何股票。</p></details><details><summary>卖出 RSU 股票时还要再缴一次税吗？</summary><p>只就归属后的价值变动缴税。你的成本基础就是已经按工资缴过税的价值，所以归属后马上卖出，通常几乎没有额外利得。</p></details></section>
+      <section aria-labelledby="sources-h"><h2 id="sources-h">资料来源</h2><ol class="sources"><li><a href="https://www.irs.gov/publications/p15" rel="nofollow">IRS，Publication 15（Circular E）雇主税务指南：补充工资预扣</a></li><li><a href="https://www.irs.gov/instructions/i8949" rel="nofollow">IRS，Form 8949 填表说明</a></li><li><a href="https://www.irs.gov/taxtopics/tc409" rel="nofollow">IRS，第 409 号税务主题：资本利得与损失</a></li></ol></section>
+      <section aria-labelledby="related-h"><h2 id="related-h">延伸阅读</h2><ul><li><a href="/zh/blog/espp-cost-basis-1099-b-double-taxed.html">1099-B 上的 ESPP 成本基础：如何避免重复纳税</a></li><li><a href="/zh/blog/leaving-a-startup-stock-options-90-day-window.html">带着股票期权离开初创公司：90 天行权窗口详解</a></li><li><a href="/zh/blog/espp-tax-reporting-step-by-step.html">ESPP 报税：如何在纳税申报表上申报 ESPP 股票</a></li></ul></section>
+      <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">获取报税截止日提醒</h2>
+      <p>Vesting Math Pro 计划提供保存计算情景和报税截止日前提醒的功能。加入候补名单，开放时我们会发邮件通知你。</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+        <label for="signup-email">电子邮箱</label>
+        <div class="signup-row">
+          <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+          <button type="submit">加入候补名单</button>
+        </div>
+        <p class="signup-note">关于我们如何处理你的邮箱地址，请参阅<a href="/zh/privacy.html">隐私政策</a>。</p>
+      </form>
+    </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>仅供学习参考。不构成税务、法律或投资建议。仅适用美国联邦规则，未计入州税。</p>
+      <p><a href="/zh/">全部计算器</a> &middot; <a href="/zh/form-3921.html">Form 3921 指南</a> &middot; <a href="/zh/blog/">博客</a> &middot; <a href="/zh/about.html">关于</a> &middot; <a href="/zh/disclaimer.html">免责声明</a> &middot; <a href="/zh/privacy.html">隐私政策</a></p>
+    </div>
+  </footer>
+  <script src="/js/analytics.js" defer></script>
+</body>
+</html>

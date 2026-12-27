@@ -17,3 +17,20 @@
 - [About](https://vestingmath.com/about.html): Who writes Vesting Math, how AI was used to build it, and its review status.
 - [Disclaimer](https://vestingmath.com/disclaimer.html): Vesting Math is educational only and is not tax, legal or investment advice.
 - [Privacy policy](https://vestingmath.com/privacy.html): What Vesting Math collects and what it doesn't: no accounts, no analytics or ad cookies yet, and how affiliate links work.
+
+<!-- i18n:languages -->
+## Other languages
+
+The site is also published in these languages. Each page has the same path under the language folder (for example https://vestingmath.com/de/), and every page lists its versions in hreflang links.
+
+- [中文](https://vestingmath.com/zh/): zh-Hans
+- [हिन्दी](https://vestingmath.com/hi/): hi
+- [Español](https://vestingmath.com/es/): es
+- [العربية](https://vestingmath.com/ar/): ar
+- [Français](https://vestingmath.com/fr/): fr
+- [বাংলা](https://vestingmath.com/bn/): bn
+- [Português](https://vestingmath.com/pt/): pt
+- [Русский](https://vestingmath.com/ru/): ru
+- [Bahasa Indonesia](https://vestingmath.com/id/): id
+- [Deutsch](https://vestingmath.com/de/): de
+<!-- /i18n:languages -->

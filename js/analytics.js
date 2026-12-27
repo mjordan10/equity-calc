@@ -1,6 +1,6 @@
 /* Site activity tracking for Google Tag Manager -> GA4.
  * Shared by Vesting Math, STEM Gift Lab and AI Stack Review (same file in each repo; edit all three together).
- * The page head pushes the page facts (site_name, page_type, content_group, calculator_name) and loads GTM.
+ * The page head pushes the page facts (site_name, page_type, content_group, calculator_name, page_language) and loads GTM.
  * This file pushes events to window.dataLayer; GTM sends each one to GA4 with its parameters.
  * Nothing a visitor types goes out (calculator numbers and email addresses stay on the page): only event
  * names, labels, link addresses and page paths. Opted-out browsers (?notrack=1) and automated browsers send nothing.
@@ -34,6 +34,7 @@
 
   // Where on the page an element sits, as a short label.
   function area(el) {
+    if (el.closest('.lang-switch')) return 'language_switcher';
     if (el.closest('.site-header')) return el.closest('nav') ? 'top_nav' : 'header';
     if (el.closest('.site-footer')) return 'footer';
     if (el.closest('.signup')) return 'signup_box';

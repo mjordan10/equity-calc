@@ -69,7 +69,7 @@ The site is ready for GitHub Pages from the repository root (`index.html` is at 
 
 ## Analytics
 
-Every page's head pushes the page facts (`site_name`, `page_type`, `content_group`, and `calculator_name` on calculators) to the dataLayer and loads Google Tag Manager container GTM-NRLQQQL4 (GTM account "Whewbiks"). The container's Google tag sends to GA4 G-KTL1F5FL1K; consent defaults (ads off everywhere, analytics off in the EU/UK/CH until they agree) are set before GTM loads. Every custom event carries the page facts, so event reports can be split by `page_type`. GA4's automatic `page_view` arrives without them (tested Dec 22, 2026), so split page views by page path. `?notrack=1` turns tracking off for a browser (`?notrack=0` turns it back on), and automated browsers (`navigator.webdriver`) are never counted.
+Every page's head pushes the page facts (`site_name`, `page_type`, `content_group`, `page_language`, and `calculator_name` on calculators) to the dataLayer and loads Google Tag Manager container GTM-NRLQQQL4 (GTM account "Whewbiks"). The container's Google tag sends to GA4 G-KTL1F5FL1K; consent defaults (ads off everywhere, analytics off in the EU/UK/CH until they agree) are set before GTM loads. Every custom event carries the page facts, so event reports can be split by `page_type`. GA4's automatic `page_view` arrives without them (tested Dec 22, 2026), so split page views by page path. `?notrack=1` turns tracking off for a browser (`?notrack=0` turns it back on), and automated browsers (`navigator.webdriver`) are never counted.
 
 `js/analytics.js` (same file on Vesting Math, STEM Gift Lab and AI Stack Review; change all three together) pushes these events: `affiliate_click` (store or partner link: `affiliate_program`, `product_name`, `link_domain`, `link_location`), `outbound_click`, `internal_link_click`, `generate_lead` (Kit signup form sent), `sign_up` (confirmed page), `signup_view`, `product_view`, `calculator_start`, `calculator_result`, `scroll_depth` (25/50/75/90), `article_complete` and `faq_open`. It never sends what a visitor types.
 
@@ -92,3 +92,18 @@ New and changed pages are sent to IndexNow automatically. There is nothing to ru
 - Check a publish: Actions > IndexNow ping > the newest run should end with `IndexNow answered 200 OK` (202 is also fine). `0 indexable page(s)` means nothing in the sitemap changed.
 - Resend everything: Actions > IndexNow ping > Run workflow, tick "all". Or locally: `node tools/indexnow-ping.mjs --all` (add `--dry-run` to see the list without sending).
 - `tools/indexnow-ping.mjs` and the workflow are the same files on Vesting Math, STEM Gift Lab and AI Stack Review; edit all three together.
+
+## Languages
+
+The site is published in English plus 10 languages, the same list as whewbiks.com with German added: Chinese (`/zh/`, hreflang `zh-Hans`), Hindi (`/hi/`), Spanish (`/es/`), Arabic (`/ar/`, right to left), French (`/fr/`), Bengali (`/bn/`), Portuguese (`/pt/`, Brazilian), Russian (`/ru/`), Indonesian (`/id/`) and German (`/de/`). Each translated page has the English page's path under its language folder.
+
+English pages at the root are the source. `tools/i18n.mjs` (same file on all three sites) does the rest:
+
+- `node tools/i18n.mjs extract` writes `i18n/strings.json`, every piece of English on the pages and in the scripts, by id.
+- Translations live in `i18n/<lang>.json` as `{"<id>": {"en": "<English it was made from>", "t": "<translation>"}}`.
+- `node tools/i18n.mjs status` shows which pages are fully translated in each language.
+- `node tools/i18n.mjs build` writes the `/<lang>/` folders (never edit them by hand), the hreflang links and language switcher on every page, the language alternates in `sitemap.xml` and the "Other languages" block in `llms.txt`. `tools/build-blog.mjs` runs it at the end, so the daily post needs no extra step.
+
+A page is built in a language only when all of its text has a translation made from the current English, so editing an English page takes it out of the other languages (their links fall back to English) until its new text is translated: run extract, translate the new ids, then build. Blog pages are the exception: they're built when most of their text is translated, and a new post's entry stays in English and links to the English post.
+
+Analytics: every page pushes `page_language` (`en`, `de`, `zh-Hans`...) with the other page facts, so every GA4 event can be split by language (custom dimension "Page language"). Page views split by the `/<lang>/` path prefix. Clicks in the switcher report `internal_link_click` with `link_location` `language_switcher`. Affiliate links on translated pages carry `data-product` with the English product name, so `product_name` is the same in every language. Calculator and score text that scripts write goes through `t()` and `window.I18N_STRINGS`.

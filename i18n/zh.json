@@ -1,0 +1,3222 @@
+{
+ "00f40ac85a9d": {
+  "en": "Form 3922 from your employer gives the offering date price, the purchase date price and what you paid. Your W-2 or your broker's supplemental statement often shows the ESPP income already included in your wages.",
+  "t": "雇主提供的 Form 3922 列有认购起始日价格、购买日价格和你支付的价格。你的 W-2 或券商的补充说明通常会显示已计入工资的 ESPP 收入。"
+ },
+ "011af9856947": {
+  "en": "<strong>Quick answer: How do I report ESPP shares on my tax return?</strong>",
+  "t": "<strong>快速解答：如何在纳税申报表上申报 ESPP 股票？</strong>"
+ },
+ "016812c62628": {
+  "en": "Compare up to three offers over four years. Salary, bonus and signing bonus are added to the equity that actually vests each year, so a cliff or a short vesting schedule shows up in the numbers.",
+  "t": "按四年比较最多三份 offer。工资、奖金和签约奖金会与每年实际归属的股权相加，所以等待期或较短的归属计划都会体现在数字中。"
+ },
+ "019a84c4939e": {
+  "en": "Basis on the 1099-B (what you paid)",
+  "t": "1099-B 上的成本基础（你支付的金额）"
+ },
+ "01f4242c5c76": {
+  "en": "Form 3921 boxes 1 to 6 (Instructions for Forms 3921 and 3922, Rev. 04/2025)",
+  "t": "Form 3921 第 1 至 6 栏（Form 3921 和 Form 3922 填表说明，Rev. 04/2025）"
+ },
+ "01f602dcb803": {
+  "en": "<a href=\"https://www.irs.gov/instructions/i3921\" rel=\"nofollow\">IRS, Instructions for Forms 3921 and 3922</a>",
+  "t": "<a href=\"https://www.irs.gov/instructions/i3921\" rel=\"nofollow\">IRS，Form 3921 和 Form 3922 填表说明</a>"
+ },
+ "02231a88e85d": {
+  "en": "Vesting Math has no accounts and no comment forms. The calculators run in your browser and never send what you type to us. The only personal detail we collect is your email address, and only if you join the Vesting Math Pro waitlist.",
+  "t": "Vesting Math 没有用户账户，也没有评论表单。计算器在你的浏览器中运行，绝不会把你输入的内容发送给我们。我们唯一收集的个人信息是你的电子邮箱地址，而且仅在你加入 Vesting Math Pro 候补名单时才收集。"
+ },
+ "024b666da03b": {
+  "en": "The hard part is the equity value. For a public company, use the current share price times the shares granted. For a private company, the value is a guess. Stock options are worth the share value minus the strike price, not the full share value. Ask the company for the number of shares, the strike price, the latest 409A value, the latest preferred share price and the total shares outstanding.",
+  "t": "难点在于股权的价值。对于上市公司，用当前股价乘以授予的股数。对于非上市公司，这个价值只能靠估计。股票期权的价值是股票价值减去行权价，而不是股票的全部价值。请向公司询问股数、行权价、最新的 409A 估值、最新的优先股价格以及已发行总股数。"
+ },
+ "03e9d671cf87": {
+  "en": "Offering date Jan 2, 2025 at $40. Purchase on June 30, 2025 at $60, with a 15% discount and a lookback. You sell 100 shares at $70 on Mar 2, 2026. Ordinary rate 32%, long-term rate 15%.",
+  "t": "认购起始日为 2025 年 1 月 2 日，股价 $40。2025 年 6 月 30 日以 $60 的股价购买，折扣 15%，有回溯条款。你于 2026 年 3 月 2 日以每股 $70 卖出 100 股。普通收入税率 32%，长期税率 15%。"
+ },
+ "03f3ae062074": {
+  "en": "Three mistakes to avoid",
+  "t": "要避免的三个错误"
+ },
+ "048c1e2d128b": {
+  "en": "Selling shares from an employee stock purchase plan touches three or four tax forms. This guide walks through which ones matter, in the order you will use them, with a worked example.",
+  "t": "卖出员工股票购买计划的股票会涉及三到四份税表。本指南按使用顺序讲解哪些表格最重要，并附有计算示例。"
+ },
+ "058c9fb904be": {
+  "en": "If you're also weighing a new offer, the <a href=\"/offer-comparison.html\">job offer comparison calculator</a> puts both packages side by side.",
+  "t": "如果你同时在考虑一个新 offer，<a href=\"/offer-comparison.html\">工作 offer 对比计算器</a>可以把两份待遇放在一起比较。"
+ },
+ "05983210b012": {
+  "en": "<strong>Using the wrong holding period.</strong> Short or long term for the capital gain is measured from the purchase date, not the offering date.",
+  "t": "<strong>用错持有期。</strong>资本利得属于短期还是长期，从购买日起算，而不是从认购起始日起算。"
+ },
+ "05b64b966f23": {
+  "en": "<label for=\"r1-inv\">New investors get (% after the round)</label> <input type=\"number\" id=\"r1-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"20\">",
+  "t": "<label for=\"r1-inv\">新投资人所占比例（本轮后 %）</label> <input type=\"number\" id=\"r1-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"20\">"
+ },
+ "05f588737f7d": {
+  "en": "Sale proceeds",
+  "t": "出售所得"
+ },
+ "06212fca3663": {
+  "en": "State taxes are not modeled",
+  "t": "未计入州税"
+ },
+ "06c7f279aeef": {
+  "en": "Section 83(b) lets you choose to be taxed on restricted stock when you receive it, instead of as it vests. If the stock is worth little today, that can mean little or no tax now, and future growth taxed later as capital gain. The trade-off: if you leave before vesting or the stock becomes worthless, you generally cannot get back tax you paid.",
+  "t": "第 83(b) 条允许你选择在获得限制性股票时就对其纳税，而不是在归属时纳税。如果股票目前价值很低，这可能意味着现在只需缴很少的税甚至不用缴税，未来的增值则在以后按资本利得征税。代价是：如果你在归属前离职，或股票变得一文不值，已缴的税款通常无法拿回。"
+ },
+ "06fcc90eb96b": {
+  "en": "<strong>Watch your cost basis.</strong> Your broker's Form 1099-B often shows only what you paid. Add the ordinary income to it, or you'll pay tax on the same dollars twice. This calculator shows the adjusted basis to use.",
+  "t": "<strong>留意成本基础。</strong>券商的 Form 1099-B 往往只列出你支付的价格。要把普通收入加上去，否则同一笔钱你会缴两次税。本计算器会显示你应使用的调整后成本基础。"
+ },
+ "07df15e8ec7a": {
+  "en": "Extra federal income tax these wages cause",
+  "t": "这些工资额外带来的联邦所得税"
+ },
+ "082afa49d619": {
+  "en": "<a href=\"https://www.irs.gov/instructions/i8949\" rel=\"nofollow\">IRS, Instructions for Form 8949</a>",
+  "t": "<a href=\"https://www.irs.gov/instructions/i8949\" rel=\"nofollow\">IRS，Form 8949 填表说明</a>"
+ },
+ "082bc378cd60": {
+  "en": "Month",
+  "t": "月度"
+ },
+ "083ed17e6908": {
+  "en": "Your employer withholds 22% federal income tax, or $1,100, by selling 22 shares. You keep 78.",
+  "t": "雇主通过卖出 22 股，预扣 22% 的联邦所得税，即 $1,100。你保留 78 股。"
+ },
+ "09447fb695cd": {
+  "en": "<strong>Carry the totals to Schedule D.</strong> Tax software does this for you once each lot is entered with the right basis.",
+  "t": "<strong>把合计数转到 Schedule D。</strong>每批股票都以正确的成本基础录入后，报税软件会自动完成这一步。"
+ },
+ "09b304cf2801": {
+  "en": "Compare the 22% flat withholding on RSU vests with your likely tax rate and see what you may owe at filing.",
+  "t": "把 RSU 归属时 22% 的固定预扣与你可能适用的税率进行比较，看看报税时可能要补缴多少。"
+ },
+ "0a27a3b002bc": {
+  "en": "Round {n}",
+  "t": "第 {n} 轮"
+ },
+ "0a27cc467af9": {
+  "en": "You bought 200 shares for $5,100",
+  "t": "你花 $5,100 买入 200 股"
+ },
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "跳到主要内容"
+ },
+ "0a74d65b1430": {
+  "en": "Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.",
+  "t": "仅供学习参考。不构成税务、法律或投资建议。仅适用美国联邦规则，未计入州税。"
+ },
+ "0ae89b312b07": {
+  "en": "Single filer with $200,000 of wages exercises 10,000 ISOs with a $1 strike when the fair market value is $21.",
+  "t": "一位工资为 $200,000 的单身申报人，在公允市场价值为 $21 时，以 $1 的行权价行使 10,000 份 ISO。"
+ },
+ "0b9d2b2362bc": {
+  "en": "Blog",
+  "t": "博客"
+ },
+ "0bb21d83b11f": {
+  "en": "Find the cash you need to exercise NSOs or ISOs: strike cost, withholding on the spread, and tax or AMT due at filing.",
+  "t": "算出行使 NSO 或 ISO 所需的现金：行权价成本、价差的预扣税，以及报税时应缴的税款或 AMT。"
+ },
+ "0cefc3bc06b7": {
+  "en": "The spread is set by the latest fair market value your company has, usually its 409A valuation. A strike price of $1 on a share now valued at $6 means $5 of spread per share.",
+  "t": "价差以公司最新的公允市场价值为准，通常就是 409A 估值。行权价为 $1、而股票现值 $6，意味着每股价差为 $5。"
+ },
+ "0d3830748786": {
+  "en": "Quarter",
+  "t": "季度"
+ },
+ "0e10be54fe2f": {
+  "en": "Analytics and ads",
+  "t": "分析统计与广告"
+ },
+ "0e48af076d27": {
+  "en": "Do I enter Form 3922 on my return?",
+  "t": "Form 3922 需要填进纳税申报表吗？"
+ },
+ "0ed3e6e95bbe": {
+  "en": "This is general education, not tax or legal advice. For a large exercise, a CPA who works with startup equity can check your plan's terms and your AMT before you buy.",
+  "t": "以上仅为一般性知识，不构成税务或法律建议。如果行权金额较大，可以在购买前请熟悉初创公司股权的注册会计师核查你的计划条款和 AMT。"
+ },
+ "0f111556ac23": {
+  "en": "For each year, the calculator adds base salary, the annual bonus, the signing bonus in year 1, and the part of the equity grant that vests in that year. Nothing vests before the cliff. At the cliff, everything that would have vested up to then vests at once. After that, shares vest in equal pieces every month, quarter or year until the vesting period ends.",
+  "t": "计算器会把每年的基本工资、年度奖金、第 1 年的签约奖金，以及当年归属的那部分股权授予加在一起。等待期结束前不会有任何归属。等待期届满时，截至当时本应归属的部分一次性归属。此后，股票按每月、每季度或每年等额归属，直到归属期结束。"
+ },
+ "0fe6b8218cfb": {
+  "en": "Review status",
+  "t": "审核状态"
+ },
+ "1025f6e3246f": {
+  "en": "Estimated 2026 federal AMT",
+  "t": "预估 2026 年联邦 AMT"
+ },
+ "107177219cbe": {
+  "en": "The share price can move while you wait, so this only holds if the price stays the same.",
+  "t": "等待期间股价可能变动，因此只有在股价保持不变时，这个结果才成立。"
+ },
+ "1075e6d0ce3d": {
+  "en": "The same basis problem shows up with stock from exercised options. If you exercised ISOs, our <a href=\"/form-3921.html\">Form 3921 guide</a> walks through the boxes that set your basis, and the <a href=\"/rsu-withholding.html\">RSU withholding calculator</a> covers shares that vest as pay.",
+  "t": "行权所得的股票也会出现同样的成本基础问题。如果你行使过 ISO，我们的<a href=\"/form-3921.html\">Form 3921 指南</a>会逐一讲解决定成本基础的各个栏目，而<a href=\"/rsu-withholding.html\">RSU 预扣税计算器</a>则适用于作为薪酬归属的股票。"
+ },
+ "1149b5d22560": {
+  "en": "Federal tax only, tax year 2026, single or married filing jointly.",
+  "t": "仅计算联邦税，2026 税务年度，单身或夫妻合并申报。"
+ },
+ "11571d991d3b": {
+  "en": "English text",
+  "t": "英文原文"
+ },
+ "116ea7ce4edd": {
+  "en": "Step 5: report the sale on Form 8949 and Schedule D",
+  "t": "第 5 步：在 Form 8949 和 Schedule D 上申报出售"
+ },
+ "1239a6097a18": {
+  "en": "<label for=\"r4-pool\">Option pool top-up (% after the round)</label> <span class=\"hint\" id=\"r4-pool-hint\">New pool shares only, 0 if none</span> <input type=\"number\" id=\"r4-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"\" aria-describedby=\"r4-pool-hint\">",
+  "t": "<label for=\"r4-pool\">期权池扩充（本轮后 %）</label> <span class=\"hint\" id=\"r4-pool-hint\">仅新增的期权池股份，没有则填 0</span> <input type=\"number\" id=\"r4-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"\" aria-describedby=\"r4-pool-hint\">"
+ },
+ "1257dbb1f484": {
+  "en": "<a href=\"/dilution.html\">Dilution</a>",
+  "t": "<a href=\"/dilution.html\">股权稀释</a>"
+ },
+ "127018d321d3": {
+  "en": "All calculators",
+  "t": "全部计算器"
+ },
+ "1278936827a1": {
+  "en": "Often not. Most employers withhold a flat 22% federal income tax on RSU income, or 37% on supplemental wages over $1 million in a year, so anyone in the 24% bracket or higher can owe more when they file.",
+  "t": "往往不够。大多数雇主对 RSU 收入按固定 22% 预扣联邦所得税，一年内补充工资超过 $1 million 的部分按 37% 预扣，所以处于 24% 或更高税档的人，在报税时可能还要补缴。"
+ },
+ "1279cd3e1e32": {
+  "en": "Spread (counts for AMT only)",
+  "t": "价差（仅计入 AMT）"
+ },
+ "12873f8d22de": {
+  "en": "Correct capital gain: $6,000 - $5,000",
+  "t": "正确的资本利得：$6,000 - $5,000"
+ },
+ "137518925be8": {
+  "en": "<label for=\"sale-price\">Sale price per share</label> <input type=\"number\" id=\"sale-price\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"70\">",
+  "t": "<label for=\"sale-price\">每股售价</label> <input type=\"number\" id=\"sale-price\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"70\">"
+ },
+ "1379740ab115": {
+  "en": "<label for=\"rsu\">RSU income from vests in 2026</label> <span class=\"hint\" id=\"rsu-hint\">Share price at vest x shares vested, added up for the year</span> <input type=\"number\" id=\"rsu\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"150000\" aria-describedby=\"rsu-hint\">",
+  "t": "<label for=\"rsu\">2026 年 RSU 归属收入</label> <span class=\"hint\" id=\"rsu-hint\">归属时股价 x 归属股数，全年加总</span> <input type=\"number\" id=\"rsu\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"150000\" aria-describedby=\"rsu-hint\">"
+ },
+ "15097d2018e6": {
+  "en": "Vesting Math Pro is planned to save your scenarios and remind you before your exercise window closes. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景的功能，并在你的行权窗口关闭前提醒你。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "157c6d9c46cd": {
+  "en": "Withholding: why 22% can fall short",
+  "t": "预扣税：为什么 22% 可能不够"
+ },
+ "15ad36744c7f": {
+  "en": "<strong>Form 3922</strong> from your employer. It's issued for the year the shares first moved into your name, which for most plans is when they landed in your brokerage account after a purchase, so you may already have it from an earlier year. It shows the offering (grant) date, the purchase date, the stock price on both dates and the price you paid per share.",
+  "t": "<strong>Form 3922</strong>，由雇主提供。它针对股票首次转入你名下的那一年开具，对大多数计划而言，就是购买后股票进入你券商账户的时候，所以你可能在往年就已经收到了。表上列有认购起始日（授予日）、购买日、这两天的股价，以及你每股支付的价格。"
+ },
+ "15c4816bfede": {
+  "en": "The IRS treats RSU income as supplemental wages. Its employer guide, Publication 15, sets the flat withholding rate on supplemental wages at 22%, and 37% on the part of a year's supplemental wages over $1 million. Most employers use the flat 22% on every vest.",
+  "t": "IRS 将 RSU 收入视为补充工资。IRS 的雇主指南 Publication 15 规定，补充工资的固定预扣税率为 22%，一年内补充工资超过 $1 million 的部分为 37%。大多数雇主在每次归属时都按固定的 22% 预扣。"
+ },
+ "15c976868664": {
+  "en": "In the example, a qualifying sale at $60 would give ordinary income of $600 (15% of the $40 offering date price, times 100 shares), because that is less than the $2,600 total gain. Your basis becomes $3,400 + $600 = $4,000, and the rest, $2,000, is long-term capital gain.",
+  "t": "在本例中，如果以 $60 进行合格出售，普通收入为 $600（认购起始日价格 $40 的 15%，乘以 100 股），因为它低于 $2,600 的总收益。你的成本基础变为 $3,400 + $600 = $4,000，剩下的 $2,000 为长期资本利得。"
+ },
+ "160ee8282614": {
+  "en": "You hold the shares past the end of 2026.",
+  "t": "你持有股票至 2026 年底之后。"
+ },
+ "1697b30cd3c4": {
+  "en": "<label for=\"box5\">Box 5: number of shares transferred</label> <input type=\"number\" id=\"box5\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"100\">",
+  "t": "<label for=\"box5\">第 5 栏：转让股数</label> <input type=\"number\" id=\"box5\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"100\">"
+ },
+ "16b94bbae6c0": {
+  "en": "<a href=\"/blog/\">Blog</a> &middot; RSUs",
+  "t": "<a href=\"/blog/\">博客</a> &middot; RSU"
+ },
+ "17063c506b81": {
+  "en": "Saturday",
+  "t": "星期六"
+ },
+ "1744e1445cce": {
+  "en": "Vested options stay yours for a set period after you leave. Plans call this the post-termination exercise period. Ninety days is the most common length, which is why people call it the 90-day window. Some companies give longer, so the real date is in your option agreement or your equity platform.",
+  "t": "已归属的期权在你离职后的一段固定时间内仍归你所有。计划中称之为离职后行权期。最常见的期限是 90 天，所以人们称之为 90 天窗口。有些公司给的时间更长，确切日期请查看你的期权协议或股权管理平台。"
+ },
+ "17badcb2fe8f": {
+  "en": "In a priced round, investors buy newly issued shares. If they buy 20% of the company after the round, everyone who held shares before now owns 80% of what they had. Companies often also add shares to the employee option pool in the same round, which dilutes existing holders again.",
+  "t": "在定价融资轮中，投资人购买新发行的股票。如果他们在本轮后持有公司 20% 的股份，那么本轮之前的所有股东现在只拥有原来比例的 80%。公司往往还会在同一轮中向员工期权池增发股份，这会再次稀释现有股东。"
+ },
+ "17e15db3048b": {
+  "en": "Effective rate on these wages",
+  "t": "这些工资的实际税率"
+ },
+ "18e9d5a24683": {
+  "en": "<a href=\"/blog/what-is-an-rsu-how-is-it-taxed.html\">What is an RSU, and how are RSUs taxed?</a>",
+  "t": "<a href=\"/blog/what-is-an-rsu-how-is-it-taxed.html\">什么是 RSU？RSU 如何征税？</a>"
+ },
+ "1912ee6675da": {
+  "en": "<label for=\"income\">Wages and other ordinary income</label> <span class=\"hint\" id=\"income-hint\">Total for 2026, before deductions, in dollars</span> <input type=\"number\" id=\"income\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"200000\" aria-describedby=\"income-hint\">",
+  "t": "<label for=\"income\">工资及其他普通收入</label> <span class=\"hint\" id=\"income-hint\">2026 年扣除前的总额，以美元计</span> <input type=\"number\" id=\"income\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"200000\" aria-describedby=\"income-hint\">"
+ },
+ "194609442765": {
+  "en": "<strong>Box 1, date option granted:</strong> starts the 2-year clock for a qualifying sale.",
+  "t": "<strong>第 1 栏，期权授予日期：</strong>合格出售所需 2 年期限的起算点。"
+ },
+ "19837970265e": {
+  "en": "See whether the 22% federal withholding on your RSU vests covers your 2026 tax, and how much you may owe at filing.",
+  "t": "看看 RSU 归属时 22% 的联邦预扣是否足以覆盖你 2026 年的税款，以及报税时可能要补缴多少。"
+ },
+ "1a6051e57aa1": {
+  "en": "<label for=\"transfer\">Transfer date</label> <span class=\"hint\" id=\"transfer-hint\">The day the stock was issued or transferred to you (for an early exercise, the exercise date)</span> <input type=\"date\" id=\"transfer\" value=\"2026-06-03\" aria-describedby=\"transfer-hint\">",
+  "t": "<label for=\"transfer\">转让日期</label> <span class=\"hint\" id=\"transfer-hint\">股票发行或转让给你的日期（如为提前行权，则为行权日期）</span> <input type=\"date\" id=\"transfer\" value=\"2026-06-03\" aria-describedby=\"transfer-hint\">"
+ },
+ "1aaae6ed6af1": {
+  "en": "Federal income tax withheld (flat rate)",
+  "t": "预扣的联邦所得税（固定税率）"
+ },
+ "1b12a5e0b339": {
+  "en": "<a href=\"rsu-withholding.html\">RSU withholding</a>",
+  "t": "<a href=\"rsu-withholding.html\">RSU 预扣税</a>"
+ },
+ "1b36b0cf4e41": {
+  "en": "Form 3921 explained, box by box | Vesting Math",
+  "t": "Form 3921 逐栏详解 | Vesting Math"
+ },
+ "1b414a28b43c": {
+  "en": "Your ownership after 1 round",
+  "t": "1 轮融资后你的持股比例"
+ },
+ "1baac01abf8a": {
+  "en": "<a href=\"iso-amt.html\">ISO AMT</a>",
+  "t": "<a href=\"iso-amt.html\">ISO AMT</a>"
+ },
+ "1bcaac6c178e": {
+  "en": "You don't attach Form 3922 to your return. It's the source of the numbers you'll need in the next steps.",
+  "t": "Form 3922 不需要附在纳税申报表上。它是后续步骤所需数字的来源。"
+ },
+ "1c046d6dee6c": {
+  "en": "AMT adjustment for Form 6251, line 2i: $2,500 - $1,000 = <strong>$1,500</strong>.",
+  "t": "Form 6251 第 2i 行的 AMT 调整项：$2,500 - $1,000 = <strong>$1,500</strong>。"
+ },
+ "1c0b2900cc44": {
+  "en": "<a href=\"/rsu-withholding.html\">RSU withholding</a>",
+  "t": "<a href=\"/rsu-withholding.html\">RSU 预扣税</a>"
+ },
+ "1c19d3f1ccf8": {
+  "en": "Vesting Math is written and maintained by Michael Jordan. He is responsible for every page on this site, including the math and the wording.",
+  "t": "Vesting Math 由 Michael Jordan 撰写和维护。他对本站每个页面负责，包括其中的计算和措辞。"
+ },
+ "1c2cd844a20f": {
+  "en": "ISO: you keep the shares through December 31, and the AMT estimate uses the same simplified model as the <a href=\"iso-amt.html\">ISO AMT estimator</a>.",
+  "t": "ISO：你持有股票至 12 月 31 日之后，AMT 估算采用与<a href=\"iso-amt.html\">ISO AMT 估算器</a>相同的简化模型。"
+ },
+ "1d07ef58387f": {
+  "en": "Current fair market value (409A)",
+  "t": "当前公允市场价值（409A）"
+ },
+ "1d0c6d1e6209": {
+  "en": "Offer 2",
+  "t": "Offer 2"
+ },
+ "1d31dbfddcf7": {
+  "en": "Total federal income tax (regular + AMT)",
+  "t": "联邦所得税合计（常规税 + AMT）"
+ },
+ "1dc043bb8eb5": {
+  "en": "Money",
+  "t": "收入来源"
+ },
+ "1dd6a17cb403": {
+  "en": "How it works",
+  "t": "工作原理"
+ },
+ "1e4b884168a9": {
+  "en": "The calculators are free. The site may carry clearly labeled ads or referral links in the future. Those will never change the math.",
+  "t": "计算器免费使用。本站将来可能会投放明确标注的广告或推荐链接，但这些永远不会改变计算结果。"
+ },
+ "1e5b4856076b": {
+  "en": "Privacy policy | Vesting Math",
+  "t": "隐私政策 | Vesting Math"
+ },
+ "1e783628d5e0": {
+  "en": "Tax on salary plus RSUs: $333,900 taxable, which gives $85,634.25. Top bracket: 35%.",
+  "t": "工资加 RSU 的税款：应税收入 $333,900，对应税款 $85,634.25。最高税档：35%。"
+ },
+ "1e7adffb4719": {
+  "en": "Taxable excess",
+  "t": "应税超额部分"
+ },
+ "1eb2a3087c5e": {
+  "en": "<label for=\"r4-inv\">New investors get (% after the round)</label> <input type=\"number\" id=\"r4-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"\">",
+  "t": "<label for=\"r4-inv\">新投资人所占比例（本轮后 %）</label> <input type=\"number\" id=\"r4-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"\">"
+ },
+ "1ebd45fcbe28": {
+  "en": "Signing",
+  "t": "签约奖金"
+ },
+ "1ee09565190f": {
+  "en": "Short or long term, based on time held after purchase",
+  "t": "短期或长期，取决于购买后的持有时间"
+ },
+ "1f559c4517d7": {
+  "en": "The sale date can't be before the purchase date.",
+  "t": "出售日期不能早于购买日。"
+ },
+ "201f9f3bf904": {
+  "en": "July 4, 2026 is a Saturday, so Friday, July 3 is the observed Independence Day holiday. Saturday and Sunday follow.",
+  "t": "2026 年 7 月 4 日是星期六，因此 7 月 3 日（星期五）是独立日的补假日，之后是星期六和星期日。"
+ },
+ "207487ed9393": {
+  "en": "Unsubscribe anytime. See the <a href=\"privacy.html\">privacy policy</a>.",
+  "t": "可随时退订。请参阅<a href=\"privacy.html\">隐私政策</a>。"
+ },
+ "214509b7340f": {
+  "en": "<label for=\"o2-equity\">Equity grant value</label> <span class=\"hint\" id=\"o2-equity-hint\">Total value of the whole grant today</span> <input type=\"number\" id=\"o2-equity\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"160000\" aria-describedby=\"o2-equity-hint\">",
+  "t": "<label for=\"o2-equity\">股权授予价值</label> <span class=\"hint\" id=\"o2-equity-hint\">整笔授予目前的总价值</span> <input type=\"number\" id=\"o2-equity\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"160000\" aria-describedby=\"o2-equity-hint\">"
+ },
+ "218191244c2c": {
+  "en": "The calculation code has automated tests, including tests that check the bracket tables against the amounts printed by the IRS.",
+  "t": "计算代码配有自动化测试，其中包括核对税率表与 IRS 公布金额是否一致的测试。"
+ },
+ "22436e1abab3": {
+  "en": "<strong>Fix the basis.</strong> If the 1099-B basis is only what you paid, add code B in column (f) and the adjustment in column (g). Our post on <a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">ESPP cost basis on the 1099-B</a> walks through this line by line.",
+  "t": "<strong>更正成本基础。</strong>如果 1099-B 上的成本基础只是你支付的金额，就在 (f) 栏填写代码 B，在 (g) 栏填写调整金额。我们关于<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">1099-B 上的 ESPP 成本基础</a>的文章逐行讲解了这一步。"
+ },
+ "227ba5ffcd54": {
+  "en": "Form 3921 is the record your company sends after you exercise incentive stock options (ISOs). You don't file it, but boxes 3, 4 and 5 give you the AMT adjustment for the year: (box 4 - box 3) x box 5. Enter your boxes below to get that number, your cost basis for regular tax and AMT, and the first day a sale qualifies.",
+  "t": "Form 3921 是你行使激励性股票期权（ISO）后公司寄给你的记录。你不需要提交它，但第 3、4、5 栏给出了当年的 AMT 调整项：(第 4 栏 - 第 3 栏) x 第 5 栏。在下方输入各栏数字，即可得到这个数字、你在常规税和 AMT 下的成本基础，以及合格出售的第一天。"
+ },
+ "2393b6e56e21": {
+  "en": "<a href=\"/blog/leaving-a-startup-stock-options-90-day-window.html\">Leaving a startup: the 90-day exercise window</a>",
+  "t": "<a href=\"/blog/leaving-a-startup-stock-options-90-day-window.html\">离开初创公司：90 天行权窗口</a>"
+ },
+ "24345a14377f": {
+  "en": "Today",
+  "t": "目前"
+ },
+ "24dbf6077883": {
+  "en": "<label for=\"r3-inv\">New investors get (% after the round)</label> <input type=\"number\" id=\"r3-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"15\">",
+  "t": "<label for=\"r3-inv\">新投资人所占比例（本轮后 %）</label> <input type=\"number\" id=\"r3-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"15\">"
+ },
+ "2552cd5ed60d": {
+  "en": "Usually not. For shares from options granted after 2013, brokers report basis without the compensation income, so the adjustment is yours to make.",
+  "t": "通常不是。对于 2013 年之后授予的期权所得的股票，券商申报的成本基础不包括薪酬收入，所以这项调整需要你自己来做。"
+ },
+ "255713dfe8b4": {
+  "en": "To get ISO tax treatment, you generally have to exercise within three months after your employment ends, or one year if you left because of permanent and total disability. An ISO exercised later is taxed like a nonqualified option.",
+  "t": "要享受 ISO 税收待遇，你通常必须在雇佣关系结束后三个月内行权；如果是因永久完全残疾而离职，则为一年内。逾期行权的 ISO 按非法定期权征税。"
+ },
+ "25969760b8d7": {
+  "en": "What happens to an ISO exercised after three months?",
+  "t": "三个月后才行权的 ISO 会怎样？"
+ },
+ "25af438bd8d4": {
+  "en": "<strong>Add code B and the adjustment.</strong> Put code B in column (f) and the correction in column (g). In the example, the adjustment lowers the gain by $1,600.",
+  "t": "<strong>填写代码 B 和调整金额。</strong>在 (f) 栏填写代码 B，在 (g) 栏填写更正金额。在本例中，这项调整使利得减少 $1,600。"
+ },
+ "25c7d8553453": {
+  "en": "Price on the offering date: $30",
+  "t": "认购起始日价格：$30"
+ },
+ "273c2a1da975": {
+  "en": "<strong>Enter the sale from your 1099-B.</strong> Use the dates, sale price and basis exactly as the 1099-B shows them when the basis was reported to the IRS.",
+  "t": "<strong>按 1099-B 填写这笔出售。</strong>如果成本基础已申报给 IRS，日期、售价和成本基础都要完全按照 1099-B 上的数据填写。"
+ },
+ "27660ee83ea8": {
+  "en": "Social Security, Medicare and the net investment income tax are not included. State taxes are only in the rates you enter.",
+  "t": "未计入社会保障税、医疗保险税和净投资收入税。州税仅体现在你输入的税率中。"
+ },
+ "279ca379af7c": {
+  "en": "The site uses Google Analytics 4 to count visits and see which pages are useful. It is loaded through Google Tag Manager. Along with page views, it records how the site is used: which links and buttons are clicked (including store and partner links), how far you scroll, whether a signup form was sent and, on calculator pages, that a calculator was used. It never records what you type, so your numbers and your email address are not sent. It sets first-party cookies (named _ga) and sends Google the pages you view, how you arrived, your device and browser type, and your rough location (city or region). Google Analytics 4 does not store IP addresses, and we have turned off its ad features, so nothing is used to show you ads or to identify you. If you are in the EU, the UK or Switzerland, Analytics stays off until you agree. How Google uses this data is covered in <a href=\"https://policies.google.com/technologies/partner-sites\">Google’s explanation for sites that use its services</a>.",
+  "t": "本站使用 Google Analytics 4 统计访问量，了解哪些页面有用。它通过 Google Tag Manager 加载。除了页面浏览之外，它还会记录网站的使用情况：点击了哪些链接和按钮（包括商店和合作伙伴链接）、页面滚动了多远、是否提交了注册表单，以及在计算器页面上是否使用了计算器。它从不记录你输入的内容，所以你的数字和邮箱地址都不会被发送。它会设置第一方 Cookie（名为 _ga），并向 Google 发送你浏览的页面、你的来源、设备和浏览器类型，以及你的大致位置（城市或地区）。Google Analytics 4 不存储 IP 地址，而且我们已关闭其广告功能，因此不会有任何数据被用来向你展示广告或识别你的身份。如果你位于欧盟、英国或瑞士，在你同意之前，分析统计将保持关闭。Google 如何使用这些数据，请参阅<a href=\"https://policies.google.com/technologies/partner-sites\">Google 对使用其服务的网站的说明</a>。"
+ },
+ "27f9cc7056f9": {
+  "en": "Nonstatutory options: the spread at exercise is income; ISOs: no regular income at exercise, AMT may apply (IRS Topic 427)",
+  "t": "非法定期权：行权时的价差计为收入；ISO：行权时不计常规收入，可能适用 AMT（IRS Topic 427）"
+ },
+ "28096d09926e": {
+  "en": "<strong>NSOs.</strong> The spread, meaning the share value minus the strike price, times the shares, counts as wages on the day you exercise. Employers usually withhold federal income tax on it at the 22% flat rate for supplemental wages, plus 6.2% Social Security up to the yearly wage base and 1.45% Medicare, with another 0.9% once your wages pass $200,000. At a private company you often pay that withholding in cash along with the strike price. If 22% is below your real bracket, you owe the rest when you file.",
+  "t": "<strong>NSO。</strong>价差，即股票价值减去行权价再乘以股数，在你行权当天计为工资。雇主通常按补充工资 22% 的固定税率预扣联邦所得税，另加 6.2% 的社会保障税（以年度工资基数为上限）和 1.45% 的医疗保险税，工资超过 $200,000 后再加 0.9%。在非上市公司，你往往需要连同行权价一起用现金支付这笔预扣税。如果 22% 低于你实际所处的税档，差额要在报税时补缴。"
+ },
+ "283c003405fa": {
+  "en": "Gain if you use the 1099-B basis",
+  "t": "按 1099-B 成本基础计算的利得"
+ },
+ "28a698752b54": {
+  "en": "Federal US only",
+  "t": "仅限美国联邦"
+ },
+ "28d9a081cb72": {
+  "en": "<label for=\"o3-signing\">Signing bonus</label> <span class=\"hint\" id=\"o3-signing-hint\">Paid in year 1</span> <input type=\"number\" id=\"o3-signing\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\" aria-describedby=\"o3-signing-hint\">",
+  "t": "<label for=\"o3-signing\">签约奖金</label> <span class=\"hint\" id=\"o3-signing-hint\">第 1 年发放</span> <input type=\"number\" id=\"o3-signing\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\" aria-describedby=\"o3-signing-hint\">"
+ },
+ "290c68caa39c": {
+  "en": "Year {n}",
+  "t": "第 {n} 年"
+ },
+ "29442e62bcb6": {
+  "en": "<strong>Leaving out qualifying sale income.</strong> If your W-2 doesn't include it, it still has to be reported.",
+  "t": "<strong>漏报合格出售的收入。</strong>即使 W-2 上没有包含，这笔收入也必须申报。"
+ },
+ "29557b456af5": {
+  "en": "We’d like to use Google Analytics cookies to count visits. No ads, nothing that names you.",
+  "t": "我们希望使用 Google Analytics Cookie 来统计访问量。不投放广告，也不会识别你的身份。"
+ },
+ "29d357d6063f": {
+  "en": "<label for=\"r2-pool\">Option pool top-up (% after the round)</label> <span class=\"hint\" id=\"r2-pool-hint\">New pool shares only, 0 if none</span> <input type=\"number\" id=\"r2-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"5\" aria-describedby=\"r2-pool-hint\">",
+  "t": "<label for=\"r2-pool\">期权池扩充（本轮后 %）</label> <span class=\"hint\" id=\"r2-pool-hint\">仅新增的期权池股份，没有则填 0</span> <input type=\"number\" id=\"r2-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"5\" aria-describedby=\"r2-pool-hint\">"
+ },
+ "29d69f661883": {
+  "en": "See how an ESPP sale is taxed, qualifying or disqualifying, and what waiting for a qualifying sale could save.",
+  "t": "看看 ESPP 出售如何纳税（合格或不合格），以及等到合格出售可能省下多少税。"
+ },
+ "2a5a588e4f20": {
+  "en": "Why the 1099-B basis is usually too low",
+  "t": "为什么 1099-B 上的成本基础通常偏低"
+ },
+ "2ae657348ff1": {
+  "en": "AMT adjustment for ISOs goes on Form 6251, line 2i (2025 instructions)",
+  "t": "ISO 的 AMT 调整项填入 Form 6251 第 2i 行（2025 年填表说明）"
+ },
+ "2b2974b4c3d5": {
+  "en": "Tax year covered: 2026, federal only.",
+  "t": "涵盖税务年度：2026 年，仅限联邦。"
+ },
+ "2b74018a015f": {
+  "en": "Holding period ends Jan 2, 2027, so the first qualifying day is Jan 3, 2027.",
+  "t": "持有期于 2027 年 1 月 2 日结束，所以第一个合格出售日是 2027 年 1 月 3 日。"
+ },
+ "2bb010f08efb": {
+  "en": "The 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise before you go.",
+  "t": "90 天行权窗口、ISO 为什么会变成 NSO，以及离职前如何算好行权成本。"
+ },
+ "2cb87a4f76a8": {
+  "en": "Enter the transfer date.",
+  "t": "请输入转让日期。"
+ },
+ "2cec6efbece8": {
+  "en": "Numbers you type into calculators",
+  "t": "你在计算器中输入的数字"
+ },
+ "2cf2fbc4df11": {
+  "en": "Vesting Math is for education only. Nothing on this site is tax, legal, accounting or investment advice, and using it does not create a client relationship with anyone. Talk to a qualified tax professional before you exercise options, file an 83(b) election, accept an offer or make any other decision based on these results.",
+  "t": "Vesting Math 仅供学习参考。本站任何内容都不构成税务、法律、会计或投资建议，使用本站也不会与任何人建立客户关系。在行权、提交 83(b) 选择申报、接受 offer 或根据这些结果做出任何其他决定之前，请咨询合格的税务专业人士。"
+ },
+ "2cf700c40d85": {
+  "en": "If you'd held more than a year after vesting, that $780 would have been a long-term gain, usually taxed at a lower rate. The holding period starts on the vest date, not the grant date.",
+  "t": "如果你在归属后持有超过一年，这 $780 就是长期利得，税率通常更低。持有期从归属日起算，而不是从授予日起算。"
+ },
+ "2d26df28cb8a": {
+  "en": "Vested and unvested options",
+  "t": "已归属与未归属的期权"
+ },
+ "2d4a90f6a874": {
+  "en": "<a class=\"cta-btn\" href=\"/rsu-withholding.html\">Check your RSU withholding gap</a>",
+  "t": "<a class=\"cta-btn\" href=\"/rsu-withholding.html\">查看你的 RSU 预扣缺口</a>"
+ },
+ "2d66cc54b793": {
+  "en": "Total pay by year, before tax",
+  "t": "每年总薪酬（税前）"
+ },
+ "2d6d137674fe": {
+  "en": "If you're weighing an offer that mixes the two, the <a href=\"/offer-comparison.html\">job offer comparison calculator</a> puts them side by side.",
+  "t": "如果你在考虑一个两者兼有的 offer，<a href=\"/offer-comparison.html\">工作 offer 对比计算器</a>可以把它们放在一起比较。"
+ },
+ "2e7bf509e1c9": {
+  "en": "Withheld at exercise",
+  "t": "行权时预扣"
+ },
+ "2eb56be3c2d9": {
+  "en": "Sources",
+  "t": "资料来源"
+ },
+ "2f17e7ec9745": {
+  "en": "Leaving a startup: stock options and 90-day window | Vesting Math",
+  "t": "离开初创公司：股票期权与 90 天行权窗口 | Vesting Math"
+ },
+ "2f43d43dad96": {
+  "en": "<strong>Leaving your job?</strong> To keep ISO treatment you have to exercise within 3 months after your last day of employment. After that the options are taxed as NSOs. Your plan may give you even less time, so check your grant agreement.",
+  "t": "<strong>准备离职？</strong>要保留 ISO 待遇，你必须在最后工作日后 3 个月内行权。超过这个期限，期权将按 NSO 征税。你的计划给的时间可能更短，请查看你的授予协议。"
+ },
+ "2fb2578ab6aa": {
+  "en": "Only on the change in value after vesting. Your cost basis is the value that was already taxed as wages, so selling right away usually means little or no extra gain.",
+  "t": "只就归属后的价值变动缴税。你的成本基础就是已经按工资缴过税的价值，所以归属后马上卖出，通常几乎没有额外利得。"
+ },
+ "30914476b983": {
+  "en": "What restricted stock units are, when RSUs are taxed, why 22% withholding can fall short, and how to report RSU shares when you sell them.",
+  "t": "什么是限制性股票单位、RSU 何时纳税、为什么 22% 的预扣可能不够，以及出售 RSU 股票时如何申报。"
+ },
+ "30f617b4281b": {
+  "en": "<label for=\"mine\">Your shares</label> <span class=\"hint\" id=\"mine-hint\">Shares plus options you hold</span> <input type=\"number\" id=\"mine\" inputmode=\"numeric\" min=\"0\" step=\"1\" value=\"100000\" aria-describedby=\"mine-hint\">",
+  "t": "<label for=\"mine\">你的股数</label> <span class=\"hint\" id=\"mine-hint\">你持有的股票加期权</span> <input type=\"number\" id=\"mine\" inputmode=\"numeric\" min=\"0\" step=\"1\" value=\"100000\" aria-describedby=\"mine-hint\">"
+ },
+ "30fbc3a83c43": {
+  "en": "Short explainers for startup employees and founders. Each one links to the free calculator that runs your own numbers.",
+  "t": "写给初创公司员工和创始人的简明讲解。每篇都链接到一个免费计算器，可以用你自己的数字来算。"
+ },
+ "31069510a53b": {
+  "en": "Exercising stock options costs the strike price times your shares, plus tax on the spread. With nonstatutory options (NSOs) the spread is wages, withheld at 22% plus Social Security and Medicare when you exercise. With ISOs nothing is withheld, but the spread can trigger AMT when you file. See the total cash you need either way.",
+  "t": "行使股票期权的成本是行权价乘以股数，再加上价差带来的税款。对于非法定股票期权（NSO），价差计为工资，行权时按 22% 预扣，另加社会保障税和医疗保险税。对于 ISO，行权时不预扣任何税款，但价差可能在报税时触发 AMT。无论哪种情况，都能看到你需要的现金总额。"
+ },
+ "31a780cfa310": {
+  "en": "Legal holidays used",
+  "t": "计入的法定节假日"
+ },
+ "31bac1936b48": {
+  "en": "<a href=\"iso-amt.html\" aria-current=\"page\">ISO AMT</a>",
+  "t": "<a href=\"iso-amt.html\" aria-current=\"page\">ISO AMT</a>"
+ },
+ "31ff143bbf8b": {
+  "en": "An employee stock purchase plan (ESPP) lets you buy company stock at a discount, often 15%. The discount is the easy part. The hard part comes at tax time, when the sale shows up on several forms that don't agree with each other at first glance.",
+  "t": "员工股票购买计划（ESPP）让你以折扣价购买公司股票，折扣通常为 15%。折扣是容易的部分，难的是报税时：这笔出售会出现在好几份表格上，乍一看彼此对不上。"
+ },
+ "32477447f629": {
+  "en": "Social Security: 6.2% employee rate on wages up to the 2026 wage base of $184,500; Medicare: 1.45%",
+  "t": "社会保障税：员工税率 6.2%，适用于不超过 2026 年工资基数 $184,500 的工资；医疗保险税：1.45%"
+ },
+ "325b1dec0c8d": {
+  "en": "Cash to exercise: 10,000 x $1",
+  "t": "行权所需现金：10,000 x $1"
+ },
+ "32675143ce30": {
+  "en": "Your price: 85% of $40, so $34 a share",
+  "t": "你的购买价：$40 的 85%，即每股 $34"
+ },
+ "32763e8d78bc": {
+  "en": "Spread: 10,000 x ($6 - $1)",
+  "t": "价差：10,000 x ($6 - $1)"
+ },
+ "32c7ffcd8171": {
+  "en": "<a href=\"/blog/leaving-a-startup-stock-options-90-day-window.html\">Leaving a startup with stock options</a>",
+  "t": "<a href=\"/blog/leaving-a-startup-stock-options-90-day-window.html\">带着股票期权离开初创公司</a>"
+ },
+ "32d8cad8e55e": {
+  "en": "Estimated AMT due when you file",
+  "t": "报税时预计应缴的 AMT"
+ },
+ "32db4f909945": {
+  "en": "When you sell: the cost basis trap",
+  "t": "出售时：成本基础的陷阱"
+ },
+ "3334b768b1c0": {
+  "en": "State and local income taxes, including state AMT, are not included in any result. Your total tax will usually be higher than what these calculators show.",
+  "t": "所有结果都不包括州和地方所得税（包括州 AMT）。你的实际总税额通常会高于这些计算器显示的数字。"
+ },
+ "334c60050ca5": {
+  "en": "Plain-English calculators for startup employees and founders. Enter your numbers, see the math, and read the assumptions behind it.",
+  "t": "为初创公司员工和创始人打造的通俗易懂的计算器。输入你的数字，查看计算过程，并了解背后的假设条件。"
+ },
+ "335d028948f1": {
+  "en": "Want to save this cap table?",
+  "t": "想保存这份股权结构表吗？"
+ },
+ "3371d5b49d2f": {
+  "en": "The election is due no later than 30 days after the transfer. The calculator counts 30 days starting the day after the transfer. If the 30th day falls on a Saturday, Sunday or legal holiday, federal law (26 U.S.C. 7503) treats the election as timely if filed on the next day that is not a Saturday, Sunday or legal holiday. For this rule, a legal holiday means a legal holiday in the District of Columbia, including days observed when a holiday falls on a weekend.",
+  "t": "选择申报须在转让后 30 天内提交。本计算器从转让次日起算 30 天。如果第 30 天是星期六、星期日或法定节假日，根据联邦法律（26 U.S.C. 7503），在下一个不是星期六、星期日或法定节假日的日子提交，仍视为按时提交。就此规则而言，法定节假日指哥伦比亚特区的法定节假日，包括节日适逢周末时的补假日。"
+ },
+ "33cd37836dd7": {
+  "en": "Federal legal public holidays (5 U.S.C. 6103)",
+  "t": "联邦法定公共假日（5 U.S.C. 6103）"
+ },
+ "33d0f75ca274": {
+  "en": "By <a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-25\">December 25, 2026</time>",
+  "t": "作者：<a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-25\">2026 年 12 月 25 日</time>"
+ },
+ "3422ab1e1fc8": {
+  "en": "<a href=\"exercise-cost.html\">Option exercise cost</a>",
+  "t": "<a href=\"exercise-cost.html\">期权行权成本</a>"
+ },
+ "34441d6d1d2e": {
+  "en": "Eight months later you sell all 78 at $60. Your gain is $10 a share, or $780, and it's short term because you held them a year or less.",
+  "t": "八个月后，你以每股 $60 卖出全部 78 股。你的利得为每股 $10，即 $780，属于短期利得，因为持有时间不超过一年。"
+ },
+ "34644eca45a8": {
+  "en": "ESPP cost basis on your 1099-B: avoid double tax | Vesting Math",
+  "t": "1099-B 上的 ESPP 成本基础：避免重复纳税 | Vesting Math"
+ },
+ "346c95eef234": {
+  "en": "All amounts are before tax.",
+  "t": "所有金额均为税前。"
+ },
+ "348e4791edf0": {
+  "en": "<strong>Gather three forms.</strong> Form 3922 from your employer (it has the offering date price, purchase date price and price paid), your W-2, and the 1099-B with any supplemental statement from your broker.",
+  "t": "<strong>准备三份表格。</strong>雇主提供的 Form 3922（上面有认购起始日价格、购买日价格和实际支付价格）、你的 W-2，以及券商出具的 1099-B 和补充说明（如有）。"
+ },
+ "34cc477669d9": {
+  "en": "{name}: year by year",
+  "t": "{name}：逐年明细"
+ },
+ "34e0d97ac968": {
+  "en": "What happens to my stock options when I leave a startup?",
+  "t": "离开初创公司后，我的股票期权会怎样？"
+ },
+ "353f8677ce9f": {
+  "en": "Highest 4-year total: {name}.",
+  "t": "4 年合计最高：{name}。"
+ },
+ "359a5a4759f9": {
+  "en": "<label for=\"r3-post\">Post-money valuation (optional)</label> <span class=\"hint\" id=\"r3-post-hint\">Company value right after the round, in dollars</span> <input type=\"number\" id=\"r3-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"200000000\" aria-describedby=\"r3-post-hint\">",
+  "t": "<label for=\"r3-post\">投后估值（可选）</label> <span class=\"hint\" id=\"r3-post-hint\">本轮融资刚结束时的公司价值，以美元计</span> <input type=\"number\" id=\"r3-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"200000000\" aria-describedby=\"r3-post-hint\">"
+ },
+ "359b9e26d6b3": {
+  "en": "Vesting Math is educational only and is not tax, legal or investment advice.",
+  "t": "Vesting Math 仅供学习参考，不构成税务、法律或投资建议。"
+ },
+ "35c9a47a2488": {
+  "en": "Cash needed at exercise",
+  "t": "行权时所需现金"
+ },
+ "36318a844ec5": {
+  "en": "<label for=\"r3-pool\">Option pool top-up (% after the round)</label> <span class=\"hint\" id=\"r3-pool-hint\">New pool shares only, 0 if none</span> <input type=\"number\" id=\"r3-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"3\" aria-describedby=\"r3-pool-hint\">",
+  "t": "<label for=\"r3-pool\">期权池扩充（本轮后 %）</label> <span class=\"hint\" id=\"r3-pool-hint\">仅新增的期权池股份，没有则填 0</span> <input type=\"number\" id=\"r3-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"3\" aria-describedby=\"r3-pool-hint\">"
+ },
+ "367cd892ca84": {
+  "en": "What Vesting Math collects and what it doesn't: no accounts, Google Analytics and Microsoft Clarity, no ad cookies, and how affiliate links work.",
+  "t": "Vesting Math 收集和不收集哪些信息：无需账户，使用 Google Analytics 和 Microsoft Clarity，不使用广告 Cookie，以及推广链接如何运作。"
+ },
+ "368b77132ae9": {
+  "en": "<a href=\"/blog/\">Blog</a> &middot; Stock options",
+  "t": "<a href=\"/blog/\">博客</a> &middot; 股票期权"
+ },
+ "37783c7d4fcb": {
+  "en": "<a href=\"exercise-cost.html\" aria-current=\"page\">Exercise cost</a>",
+  "t": "<a href=\"exercise-cost.html\" aria-current=\"page\">行权成本</a>"
+ },
+ "37f554fc1619": {
+  "en": "Salary, bonus, signing bonus and vested equity",
+  "t": "工资、奖金、签约奖金和已归属股权"
+ },
+ "3873e4d1f3e4": {
+  "en": "Federal US rules only, for tax year 2026. State taxes are not modeled. Every tax figure links to the IRS page or statute it came from. Read the <a href=\"disclaimer.html\">disclaimer</a> before relying on any result, and see <a href=\"about.html\">about this site</a> for who writes it and how it was built.",
+  "t": "仅适用 2026 税务年度的美国联邦规则，未计入州税。每个税务数据都链接到其来源的 IRS 页面或法条。在依赖任何结果之前，请先阅读<a href=\"disclaimer.html\">免责声明</a>，并查看<a href=\"about.html\">关于本站</a>，了解作者以及网站的搭建方式。"
+ },
+ "38b6a70ba04a": {
+  "en": "<label for=\"o1-years\">Vesting period (years)</label> <input type=\"number\" id=\"o1-years\" inputmode=\"numeric\" min=\"1\" max=\"10\" step=\"1\" value=\"4\">",
+  "t": "<label for=\"o1-years\">归属期（年）</label> <input type=\"number\" id=\"o1-years\" inputmode=\"numeric\" min=\"1\" max=\"10\" step=\"1\" value=\"4\">"
+ },
+ "39151778c068": {
+  "en": "RSU withholding gap calculator (2026)",
+  "t": "RSU 预扣缺口计算器（2026）"
+ },
+ "3921dbf72b04": {
+  "en": "Usually on your W-2?",
+  "t": "通常列在 W-2 上吗？"
+ },
+ "39a7a8b7a216": {
+  "en": "Bargain element (spread)",
+  "t": "议价要素（价差）"
+ },
+ "39b845884bb4": {
+  "en": "RSUs are simpler than stock options in one big way: there's nothing to buy. You don't pay an exercise price. The catch is that the tax arrives on a schedule you don't control.",
+  "t": "RSU 在一个重要方面比股票期权简单：你什么都不用买，不用支付行权价。问题在于，纳税的时间表不由你控制。"
+ },
+ "3a9a89305c37": {
+  "en": "District of Columbia Emancipation Day",
+  "t": "哥伦比亚特区解放日"
+ },
+ "3aafee2bbbbc": {
+  "en": "<label for=\"o3-name\">Name</label> <input type=\"text\" id=\"o3-name\" value=\"\" autocomplete=\"off\">",
+  "t": "<label for=\"o3-name\">名称</label> <input type=\"text\" id=\"o3-name\" value=\"\" autocomplete=\"off\">"
+ },
+ "3ad0e3698278": {
+  "en": "Allow",
+  "t": "允许"
+ },
+ "3add57c6877f": {
+  "en": "Every tax figure lives in one file,",
+  "t": "所有税务数据都存放在同一个文件"
+ },
+ "3af3b3c291aa": {
+  "en": "<a href=\"index.html\">All calculators</a> &middot; <a href=\"form-3921.html\">Form 3921 guide</a> &middot; <a href=\"/blog/\">Blog</a> &middot; <a href=\"about.html\">About</a> &middot; <a href=\"disclaimer.html\">Disclaimer</a> &middot; <a href=\"privacy.html\">Privacy</a>",
+  "t": "<a href=\"index.html\">全部计算器</a> &middot; <a href=\"form-3921.html\">Form 3921 指南</a> &middot; <a href=\"/blog/\">博客</a> &middot; <a href=\"about.html\">关于</a> &middot; <a href=\"disclaimer.html\">免责声明</a> &middot; <a href=\"privacy.html\">隐私政策</a>"
+ },
+ "3beaa94eab75": {
+  "en": "You stay for all four years. Leaving early forfeits unvested equity and may claw back a signing bonus.",
+  "t": "你会做满四年。提前离职会失去未归属的股权，签约奖金也可能被追回。"
+ },
+ "3c3729af4ec2": {
+  "en": "Total shares must be more than zero.",
+  "t": "总股数必须大于零。"
+ },
+ "3c727d013721": {
+  "en": "<a href=\"espp-calculator.html\">ESPP sale tax</a>",
+  "t": "<a href=\"espp-calculator.html\">ESPP 出售税务</a>"
+ },
+ "3c8fff152426": {
+  "en": "No other AMT adjustments or preferences, and no tax credits.",
+  "t": "没有其他 AMT 调整项或优惠项目，也没有税收抵免。"
+ },
+ "3cb7aefe2d50": {
+  "en": "<label for=\"box4\">Box 4: fair market value per share on exercise date</label> <input type=\"number\" id=\"box4\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"25\">",
+  "t": "<label for=\"box4\">第 4 栏：行权日每股公允市场价值</label> <input type=\"number\" id=\"box4\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"25\">"
+ },
+ "3d5eca881ac7": {
+  "en": "No secondary sales, anti-dilution adjustments, or option exercises change the share count between rounds.",
+  "t": "两轮之间没有老股转让、反稀释调整或期权行权改变总股数。"
+ },
+ "3d808e39dbc9": {
+  "en": "Is my broker wrong?",
+  "t": "是我的券商搞错了吗？"
+ },
+ "3e0d22330328": {
+  "en": "Your 2026 income",
+  "t": "你的 2026 年收入"
+ },
+ "3e255dfca877": {
+  "en": "Dr. Martin Luther King, Jr.'s Birthday",
+  "t": "马丁·路德·金纪念日"
+ },
+ "3e36a6f2ee33": {
+  "en": "You take the standard deduction. The AMT does not allow it, so it is added back.",
+  "t": "你采用标准扣除额。AMT 不允许这项扣除，因此会加回。"
+ },
+ "3e5d1a555fd3": {
+  "en": "Your price: 85% of $30, or $25.50 a share",
+  "t": "你的购买价：$30 的 85%，即每股 $25.50"
+ },
+ "3e63baf0e7c8": {
+  "en": "Federal tax only, tax year 2026, single or married filing jointly, standard deduction, no other income or credits.",
+  "t": "仅计算联邦税，2026 税务年度，单身或夫妻合并申报，采用标准扣除额，无其他收入或抵免。"
+ },
+ "3f2d9ad3cf38": {
+  "en": "<label for=\"r2-name\">Round name</label> <input type=\"text\" id=\"r2-name\" value=\"Series A\" autocomplete=\"off\">",
+  "t": "<label for=\"r2-name\">轮次名称</label> <input type=\"text\" id=\"r2-name\" value=\"Series A\" autocomplete=\"off\">"
+ },
+ "3fee6d1e9532": {
+  "en": "Your purchase price per share",
+  "t": "你的每股购买价"
+ },
+ "4069d62711b3": {
+  "en": "Buying options in a private company is a bet with your own cash. If the strike is high, the company's future is unclear, or the tax would strain your budget, letting some or all expire can be the right call. Partial exercises are common, and they let you keep a stake without risking more than you can spare.",
+  "t": "购买非上市公司的期权，是拿自己的现金下注。如果行权价很高、公司前景不明朗，或税款会让你的预算吃紧，让部分或全部期权失效可能是正确的选择。部分行权很常见，这样既能保留一份股权，又不会冒超出你承受能力的风险。"
+ },
+ "40f25c0ecc8f": {
+  "en": "Your employer reports the purchase on Form 3922. Its boxes line up with the fields above. If you also hold incentive stock options, see <a href=\"form-3921.html\">Form 3921, box by box</a>, and use the <a href=\"exercise-cost.html\">exercise cost calculator</a> before you exercise.",
+  "t": "雇主会在 Form 3922 上申报这次购买，表上各栏与上面的字段一一对应。如果你还持有激励性股票期权，请参阅<a href=\"form-3921.html\">Form 3921 逐栏详解</a>，并在行权前使用<a href=\"exercise-cost.html\">行权成本计算器</a>。"
+ },
+ "41250dfe19e3": {
+  "en": "A section 423 ESPP lets you buy company stock at a discount of up to 15%. With a lookback, the price is the discount applied to the lower of the share price on the offering date and on the purchase date. You owe nothing when you buy. The tax comes when you sell, and how much of the gain counts as ordinary income depends on how long you held the shares.",
+  "t": "Section 423 ESPP 让你以最高 15% 的折扣购买公司股票。如果有回溯条款，购买价是对认购起始日和购买日两者中较低股价打折后的价格。购买时你无需缴税。纳税发生在出售时，而收益中有多少计为普通收入，取决于你持有股票的时间。"
+ },
+ "4127fc6b990a": {
+  "en": "<label for=\"box3\">Box 3: exercise price per share</label> <input type=\"number\" id=\"box3\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"10\">",
+  "t": "<label for=\"box3\">第 3 栏：每股行权价</label> <input type=\"number\" id=\"box3\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"10\">"
+ },
+ "4166caa18d0f": {
+  "en": "To pay that withholding, companies often sell some of the vested shares for you (sell to cover) or hold back shares (net settlement). Either way, you end up with fewer shares than vested.",
+  "t": "为了缴纳这笔预扣税，公司通常会替你卖出部分已归属股票（卖股缴税，sell to cover），或扣留部分股票（净额结算，net settlement）。无论哪种方式，你最终拿到的股票都会少于归属的股数。"
+ },
+ "41c6ba8229cd": {
+  "en": "Employers usually withhold a flat 22% federal income tax on RSU vests. If your real tax rate is higher, you owe the difference when you file. Estimate that gap here.",
+  "t": "雇主通常对 RSU 归属按固定 22% 预扣联邦所得税。如果你的实际税率更高，差额要在报税时补缴。在这里估算这个缺口。"
+ },
+ "41d42ad2ccd4": {
+  "en": "<strong>Disqualifying sale.</strong> You sell all 200 shares six months later at $45, for $9,000. Ordinary income is ($40 minus $25.50) times 200, or $2,900. Your adjusted basis is $5,100 plus $2,900, so $8,000. That leaves a $1,000 short-term capital gain.",
+  "t": "<strong>不合格出售。</strong>六个月后，你以每股 $45 卖出全部 200 股，得款 $9,000。普通收入为 ($40 减 $25.50) 乘以 200，即 $2,900。调整后的成本基础为 $5,100 加 $2,900，即 $8,000。剩下 $1,000 为短期资本利得。"
+ },
+ "42063b19df0c": {
+  "en": "Legal holidays are those in the District of Columbia (D.C. Code 28-2701), with the D.C. rules for holidays on a Saturday or Sunday.",
+  "t": "法定节假日指哥伦比亚特区的法定节假日（D.C. Code 28-2701），并采用哥伦比亚特区关于节日适逢星期六或星期日的规则。"
+ },
+ "42e43b612a5d": {
+  "en": "Tuesday",
+  "t": "星期二"
+ },
+ "42fdc8f3acba": {
+  "en": "<a href=\"iso-amt.html\">ISO exercise AMT estimator</a>",
+  "t": "<a href=\"iso-amt.html\">ISO 行权 AMT 估算器</a>"
+ },
+ "433c1c2ac2d8": {
+  "en": "<a href=\"dilution.html\">Dilution</a>",
+  "t": "<a href=\"dilution.html\">股权稀释</a>"
+ },
+ "435322574e57": {
+  "en": "ESPP holding period and how a qualifying or disqualifying sale is taxed",
+  "t": "ESPP 持有期，以及合格与不合格出售如何征税"
+ },
+ "43a9e4bfbe03": {
+  "en": "If you join the waitlist, we keep your email address in Kit (kit.com), the service we use to store the list and send email. We use it only to tell you when Pro opens and to send the occasional new calculator. We never sell it, and every email has an unsubscribe link. Kit's privacy policy covers how Kit handles your address.",
+  "t": "如果你加入候补名单，我们会把你的邮箱地址保存在 Kit（kit.com）中，这是我们用来存储名单和发送邮件的服务。我们只用它来通知你 Pro 何时开放，以及偶尔发送新上线的计算器。我们绝不会出售你的邮箱地址，每封邮件都附有退订链接。Kit 如何处理你的地址，请参阅 Kit 的隐私政策。"
+ },
+ "43dc8532f7e5": {
+  "en": "Amount",
+  "t": "金额"
+ },
+ "4468c3d21dba": {
+  "en": "Christmas Day",
+  "t": "圣诞节"
+ },
+ "44d38f09eebf": {
+  "en": "<a href=\"dilution.html\" aria-current=\"page\">Dilution</a>",
+  "t": "<a href=\"dilution.html\" aria-current=\"page\">股权稀释</a>"
+ },
+ "44fbc197783c": {
+  "en": "<strong>Box 2, date option exercised:</strong> starts the 1-year clock, and the tax year of any AMT adjustment.",
+  "t": "<strong>第 2 栏，期权行权日期：</strong>1 年期限的起算点，也决定任何 AMT 调整项所属的税务年度。"
+ },
+ "45283e075627": {
+  "en": "Save your vest statements. They hold the basis you'll need when you sell.",
+  "t": "保存好你的归属对账单。上面有你日后出售时需要的成本基础。"
+ },
+ "4585665b1ebd": {
+  "en": "Tax on salary alone: $183,900 taxable after the $16,100 standard deduction, which gives $36,734.",
+  "t": "仅工资部分的税款：扣除 $16,100 标准扣除额后应税收入 $183,900，对应税款 $36,734。"
+ },
+ "45f6a2aeb425": {
+  "en": "<a href=\"exercise-cost.html\">Stock option exercise cost calculator</a>",
+  "t": "<a href=\"exercise-cost.html\">股票期权行权成本计算器</a>"
+ },
+ "4678388e59b8": {
+  "en": "Tentative minimum tax",
+  "t": "暂定最低税"
+ },
+ "46f76c792c7f": {
+  "en": "ESPP tax reporting: how to report ESPP shares on your tax return",
+  "t": "ESPP 报税：如何在纳税申报表上申报 ESPP 股票"
+ },
+ "4781c7b6f314": {
+  "en": "<strong>Quick answer: What is an RSU and how is it taxed?</strong>",
+  "t": "<strong>快速解答：什么是 RSU？它如何征税？</strong>"
+ },
+ "49063a88ae5a": {
+  "en": "A capital loss is shown as a tax saving at the same rate. Loss limits and netting with other gains are not modeled.",
+  "t": "资本损失按相同税率显示为节税金额。未计入亏损抵扣上限以及与其他利得的相互抵消。"
+ },
+ "49343b0855b7": {
+  "en": "Inauguration Day",
+  "t": "总统就职日"
+ },
+ "493d2eaa55eb": {
+  "en": "Long term",
+  "t": "长期"
+ },
+ "49617d94fb64": {
+  "en": "Vesting Math blog",
+  "t": "Vesting Math 博客"
+ },
+ "49745977645e": {
+  "en": "<label for=\"salary\">Other wages in 2026 (household total if married)</label> <span class=\"hint\" id=\"salary-hint\">Salary and bonus, in dollars</span> <input type=\"number\" id=\"salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"180000\" aria-describedby=\"salary-hint\">",
+  "t": "<label for=\"salary\">2026 年其他工资（已婚则填家庭合计）</label> <span class=\"hint\" id=\"salary-hint\">工资和奖金，以美元计</span> <input type=\"number\" id=\"salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"180000\" aria-describedby=\"salary-hint\">"
+ },
+ "4983274e1ce7": {
+  "en": "Usually not, for a qualified (Section 423) plan. Buying the shares is not a taxable event; the tax comes in the year you sell or otherwise dispose of them.",
+  "t": "对于合格（Section 423）计划，通常不需要。购买股票不是应税事件；纳税发生在你出售或以其他方式处置股票的那一年。"
+ },
+ "49a734427d5e": {
+  "en": "What if the ESPP income is not on my W-2?",
+  "t": "如果 ESPP 收入不在我的 W-2 上怎么办？"
+ },
+ "49af83103892": {
+  "en": "Price on the offering date: $40",
+  "t": "认购起始日价格：$40"
+ },
+ "49c421079efe": {
+  "en": "Single filer with a $200,000 salary and $150,000 of RSUs vesting in 2026, no cash bonus.",
+  "t": "一位单身申报人，工资 $200,000，2026 年有 $150,000 的 RSU 归属，没有现金奖金。"
+ },
+ "49e1e4117b1d": {
+  "en": "If your 1099-B says basis was not reported to the IRS, the instructions work differently: you enter the correct basis in column (e) directly. Follow the instructions for the box your 1099-B shows.",
+  "t": "如果你的 1099-B 注明成本基础未申报给 IRS，填表方法就不同了：你直接在 (e) 栏填入正确的成本基础。请按照你的 1099-B 所勾选方框对应的说明填写。"
+ },
+ "49fdb4f56411": {
+  "en": "Here's an example. Your plan gives 15% off the lower of the offering date price and the purchase date price.",
+  "t": "举个例子。你的计划按认购起始日价格和购买日价格中较低者给予 15% 的折扣。"
+ },
+ "4a59d01da5b6": {
+  "en": "<strong>Income tax:</strong> the full value is ordinary income and shows up in box 1 of your W-2.",
+  "t": "<strong>所得税：</strong>全部价值都是普通收入，会列在你 W-2 的第 1 栏。"
+ },
+ "4ab7be9b288c": {
+  "en": "The 30th day is a business day, so no adjustment is needed.",
+  "t": "第 30 天是工作日，因此无需调整。"
+ },
+ "4ba988864e32": {
+  "en": "<time datetime=\"2026-12-24\">December 24, 2026</time>",
+  "t": "<time datetime=\"2026-12-24\">2026 年 12 月 24 日</time>"
+ },
+ "4bd4e4d83b5b": {
+  "en": "<strong>Adjusting twice.</strong> If your broker's 1099-B already includes the compensation in basis, a second adjustment would understate your gain.",
+  "t": "<strong>重复调整。</strong>如果券商的 1099-B 已把薪酬收入计入成本基础，再调整一次就会少报你的利得。"
+ },
+ "4c4a2e80cc87": {
+  "en": "Disclaimer",
+  "t": "免责声明"
+ },
+ "4c6252a78663": {
+  "en": "Round 4 (optional)",
+  "t": "第 4 轮（可选）"
+ },
+ "4c664ead70e2": {
+  "en": "<strong>Get the current fair market value.</strong> Ask for the latest 409A price. It sets your spread and your tax.",
+  "t": "<strong>获取当前公允市场价值。</strong>询问最新的 409A 价格。它决定了你的价差和税款。"
+ },
+ "4cae9492414a": {
+  "en": "ISO AMT calculator 2026: how much to exercise | Vesting Math",
+  "t": "2026 年 ISO AMT 计算器：该行权多少 | Vesting Math"
+ },
+ "4cb0748505fb": {
+  "en": "<a href=\"/blog/\">Blog</a> &middot; ESPP",
+  "t": "<a href=\"/blog/\">博客</a> &middot; ESPP"
+ },
+ "4d944a9d7e9d": {
+  "en": "Round 3",
+  "t": "第 3 轮"
+ },
+ "4d963cfab70d": {
+  "en": "Bonus",
+  "t": "奖金"
+ },
+ "4e3e5123c0c4": {
+  "en": "See the <a href=\"/privacy.html\">privacy policy</a> for how we handle your email.",
+  "t": "关于我们如何处理你的邮箱地址，请参阅<a href=\"/privacy.html\">隐私政策</a>。"
+ },
+ "4e6020f514fb": {
+  "en": "Will I owe tax when I exercise?",
+  "t": "行权时我要缴税吗？"
+ },
+ "4e933219be96": {
+  "en": "AMT income: $200,000 + $200,000 = $400,000. That is below the $500,000 phase-out threshold, so the full $90,100 exemption applies.",
+  "t": "AMT 收入：$200,000 + $200,000 = $400,000。低于 $500,000 的递减门槛，因此可享受全额 $90,100 豁免额。"
+ },
+ "4e9d84a07cb4": {
+  "en": "<a href=\"https://www.irs.gov/help-resources/tools-faqs/faqs-for-individuals/frequently-asked-tax-questions-answers/capital-gains-losses-and-sale-of-home/stocks-options-splits-traders/stocks-options-splits-traders-5\" rel=\"nofollow\">IRS FAQ: employee stock purchase plans and holding periods</a>",
+  "t": "<a href=\"https://www.irs.gov/help-resources/tools-faqs/faqs-for-individuals/frequently-asked-tax-questions-answers/capital-gains-losses-and-sale-of-home/stocks-options-splits-traders/stocks-options-splits-traders-5\" rel=\"nofollow\">IRS 常见问题：员工股票购买计划与持有期</a>"
+ },
+ "4eccfb820756": {
+  "en": "The Vesting Math blog",
+  "t": "Vesting Math 博客"
+ },
+ "4f2f09512a07": {
+  "en": "Series B: investors get 15% and the pool grows by 3%. You keep 82% of 0.525% = <strong>0.4305%</strong>, or $861,000 at $200 million.",
+  "t": "B 轮：投资人获得 15%，期权池扩充 3%。你保留 0.525% 的 82% = <strong>0.4305%</strong>，按 $200 million 计算为 $861,000。"
+ },
+ "4f3c64a09fe3": {
+  "en": "AMT: $81,882 - $36,734 = <strong>$45,148</strong>.",
+  "t": "AMT：$81,882 - $36,734 = <strong>$45,148</strong>。"
+ },
+ "4f62cdec390a": {
+  "en": "Each funding round issues new shares, so your slice of the company gets smaller even though your share count stays the same. Follow your ownership through up to four rounds.",
+  "t": "每一轮融资都会发行新股，所以即使你的股数不变，你在公司里所占的份额也会变小。跟踪你的持股比例在最多四轮融资中的变化。"
+ },
+ "505a8dc6fcd9": {
+  "en": "If your company gives you a longer window and you exercise after the three months, the option still works, but it is taxed like a nonqualified stock option (NSO). That changes the bill a lot:",
+  "t": "如果公司给你的窗口更长，而你在三个月之后才行权，期权仍然有效，但会按非法定股票期权（NSO）征税。这会让税单大不相同："
+ },
+ "50a505bc69d0": {
+  "en": "Analytics is on for this browser.",
+  "t": "此浏览器已开启分析统计。"
+ },
+ "50d5ebb70741": {
+  "en": "Strike cost: 10,000 x $2 = $20,000. Spread: 10,000 x ($12 - $2) = $100,000.",
+  "t": "行权价成本：10,000 x $2 = $20,000。价差：10,000 x ($12 - $2) = $100,000。"
+ },
+ "50e95e5a12af": {
+  "en": "Job offer calculator: compare startup equity | Vesting Math",
+  "t": "工作 offer 计算器：比较初创公司股权 | Vesting Math"
+ },
+ "50f013532a97": {
+  "en": "n/a",
+  "t": "不适用"
+ },
+ "525fe23cfe3e": {
+  "en": "<time datetime=\"2026-12-23\">December 23, 2026</time>",
+  "t": "<time datetime=\"2026-12-23\">2026 年 12 月 23 日</time>"
+ },
+ "5320612a36f8": {
+  "en": "Vesting Math Pro is planned to save your scenarios and remind you before deadlines like an option exercise window. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景的功能，并在期权行权窗口等截止日之前提醒你。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "537be83c2f9b": {
+  "en": "No: price is based on the purchase date only",
+  "t": "无：仅按购买日股价定价"
+ },
+ "53d35d8da82a": {
+  "en": "Payroll taxes and the net investment income tax are not included.",
+  "t": "未包括工资税和净投资收入税。"
+ },
+ "545b62695ca4": {
+  "en": "<strong>Mixing lots.</strong> Each purchase date is its own lot with its own prices. Work each one out separately.",
+  "t": "<strong>把不同批次混在一起。</strong>每个购买日都是独立的一批，有各自的价格。请逐批分别计算。"
+ },
+ "5466ba2dc736": {
+  "en": "Social Security withheld",
+  "t": "预扣的社会保障税"
+ },
+ "54889d122b41": {
+  "en": "<label for=\"o3-equity\">Equity grant value</label> <span class=\"hint\" id=\"o3-equity-hint\">Total value of the whole grant today</span> <input type=\"number\" id=\"o3-equity\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\" aria-describedby=\"o3-equity-hint\">",
+  "t": "<label for=\"o3-equity\">股权授予价值</label> <span class=\"hint\" id=\"o3-equity-hint\">整笔授予目前的总价值</span> <input type=\"number\" id=\"o3-equity\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\" aria-describedby=\"o3-equity-hint\">"
+ },
+ "549c1b0f2fa8": {
+  "en": "Add up your expected vests for the year and run the <a href=\"/rsu-withholding.html\">withholding gap calculator</a>.",
+  "t": "把今年预计的归属收入加总，然后用<a href=\"/rsu-withholding.html\">预扣缺口计算器</a>算一算。"
+ },
+ "54d840c52efa": {
+  "en": "Compare your ordinary income figure with what your employer reported. For a disqualifying sale, the amount is usually already inside box 1 of your W-2, so you don't add it again. For a qualifying sale, some employers leave it out. If it isn't on your W-2, the ordinary income still counts, and you report it yourself as wages on Form 1040.",
+  "t": "把你算出的普通收入与雇主申报的金额进行比较。对于不合格出售，这笔金额通常已包含在 W-2 第 1 栏中，不必再加一次。对于合格出售，有些雇主不会列入。如果 W-2 上没有，这笔普通收入仍然要计税，你需要自己在 Form 1040 上作为工资申报。"
+ },
+ "54da4ad1790b": {
+  "en": "An exercise costs two things: the strike price you pay the company, and the tax that comes with the spread. Here is a simple case.",
+  "t": "行权有两项成本：你付给公司的行权价，以及价差带来的税款。下面是一个简单的例子。"
+ },
+ "54e0da1ede0d": {
+  "en": "With this income, you could exercise about {amount} of spread before any AMT is due, or about {shares} shares at this price.",
+  "t": "按这个收入水平，在产生任何 AMT 之前，你大约可以行使 {amount} 的价差，按当前价格约合 {shares} 股。"
+ },
+ "550b6450a1c5": {
+  "en": "Free calculators for startup employees and founders: ISO exercise and AMT, RSU withholding, offer comparison, dilution and 83(b) deadlines.",
+  "t": "为初创公司员工和创始人提供的免费计算器：ISO 行权与 AMT、RSU 预扣税、offer 对比、股权稀释和 83(b) 截止日。"
+ },
+ "5512b5b38601": {
+  "en": "30 days after transfer",
+  "t": "转让后第 30 天"
+ },
+ "553601d1b20f": {
+  "en": "The site is provided as is, without any warranty. The author is not liable for any loss arising from use of the site.",
+  "t": "本站按“现状”提供，不附带任何保证。作者对因使用本站而产生的任何损失概不负责。"
+ },
+ "55463ba8dcc4": {
+  "en": "With the same wages, this person could exercise about $31,384 of spread before any AMT is due.",
+  "t": "在工资不变的情况下，此人在产生任何 AMT 之前，大约可以行使 $31,384 的价差。"
+ },
+ "556e7e801b64": {
+  "en": "ISO holding period (2 years from grant, 1 year from exercise) and 3-month employment rule (26 CFR 1.422-1)",
+  "t": "ISO 持有期（授予后 2 年、行权后 1 年）及 3 个月雇佣规则（26 CFR 1.422-1）"
+ },
+ "5580694ae1d6": {
+  "en": "When you leave a startup, your vested options usually expire a short time later unless you buy them. Here is how the window works, what changes for ISOs, and how to decide with real numbers.",
+  "t": "离开初创公司后，已归属的期权如果不买下，通常很快就会失效。下面讲解行权窗口如何运作、ISO 会有哪些变化，以及如何用真实数字做决定。"
+ },
+ "55a179eefd15": {
+  "en": "Spread (taxed as wages)",
+  "t": "价差（按工资征税）"
+ },
+ "55afbbf481fa": {
+  "en": "<a href=\"/blog/espp-tax-reporting-step-by-step.html\">ESPP tax reporting: how to report ESPP shares on your tax return</a>",
+  "t": "<a href=\"/blog/espp-tax-reporting-step-by-step.html\">ESPP 报税：如何在纳税申报表上申报 ESPP 股票</a>"
+ },
+ "55bdfc401a35": {
+  "en": "<strong>Qualifying sale.</strong> You hold long enough and sell at $45. The discount figured on the offering date price is 15% of $30 times 200, or $900. Your actual gain is $9,000 minus $5,100, or $3,900. Ordinary income is the lesser amount, $900. Your basis becomes $6,000, and the remaining $3,000 is long-term capital gain.",
+  "t": "<strong>合格出售。</strong>你持有足够长的时间后以每股 $45 卖出。按认购起始日价格计算的折扣为 $30 的 15% 乘以 200，即 $900。你的实际收益为 $9,000 减 $5,100，即 $3,900。普通收入取较低者，即 $900。你的成本基础变为 $6,000，剩下的 $3,000 为长期资本利得。"
+ },
+ "5656b9b79b03": {
+  "en": "Wednesday",
+  "t": "星期三"
+ },
+ "57626a8b2aeb": {
+  "en": "<strong>ISOs.</strong> Nothing is withheld and there's no regular income tax at exercise if you keep the shares past year end. The spread counts for the alternative minimum tax, though, so a large exercise can mean a tax bill the next April. The full math is in the <a href=\"iso-amt.html\">ISO AMT estimator</a>, and <a href=\"form-3921.html\">Form 3921, box by box</a> explains the form you'll get afterwards.",
+  "t": "<strong>ISO。</strong>如果你持有股票跨过年底，行权时不预扣任何税款，也不缴常规所得税。但价差要计入替代性最低税，所以大额行权可能意味着第二年 4 月要缴一笔税。完整的计算请见<a href=\"iso-amt.html\">ISO AMT 估算器</a>，<a href=\"form-3921.html\">Form 3921 逐栏详解</a>则讲解你事后会收到的这份表格。"
+ },
+ "576dfff6f486": {
+  "en": "<label for=\"o2-years\">Vesting period (years)</label> <input type=\"number\" id=\"o2-years\" inputmode=\"numeric\" min=\"1\" max=\"10\" step=\"1\" value=\"4\">",
+  "t": "<label for=\"o2-years\">归属期（年）</label> <input type=\"number\" id=\"o2-years\" inputmode=\"numeric\" min=\"1\" max=\"10\" step=\"1\" value=\"4\">"
+ },
+ "5779004ab8ea": {
+  "en": "By <a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-24\">December 24, 2026</time>",
+  "t": "作者：<a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-24\">2026 年 12 月 24 日</time>"
+ },
+ "578ff176981b": {
+  "en": "What these tools cover",
+  "t": "这些工具的适用范围"
+ },
+ "5790562d6b2f": {
+  "en": "Your actual tax depends on your bracket. If your RSUs push you into the 24%, 32%, 35% or 37% bracket, 22% is not enough and the gap shows up as a balance due when you file. This calculator works out the extra federal income tax your bonuses and RSUs cause, then compares it to what the flat rate withholds.",
+  "t": "你的实际税款取决于你所处的税档。如果 RSU 把你推入 24%、32%、35% 或 37% 的税档，22% 就不够，缺口会在报税时变成应补缴的税款。本计算器会算出奖金和 RSU 额外带来的联邦所得税，再与按固定税率预扣的金额进行比较。"
+ },
+ "57a1a7b49096": {
+  "en": "What each box means",
+  "t": "各栏含义"
+ },
+ "57b6bf7f17f1": {
+  "en": "Do I pay anything for RSUs?",
+  "t": "RSU 需要我付钱吗？"
+ },
+ "57c359a36485": {
+  "en": "This site was drafted with the help of Claude, an AI model made by Anthropic. Claude wrote the first version of the code, the calculator logic, the automated tests and the explanatory text, and looked up the 2026 tax figures on IRS pages and in the U.S. Code.",
+  "t": "本站在 Claude 的协助下起草完成，Claude 是 Anthropic 开发的 AI 模型。Claude 编写了代码、计算器逻辑、自动化测试和说明文字的初版，并在 IRS 网页和《美国法典》（U.S. Code）中查阅了 2026 年的税务数据。"
+ },
+ "57f0daef5ccb": {
+  "en": "RSUs",
+  "t": "RSU"
+ },
+ "57f125b641f5": {
+  "en": "<label for=\"r4-post\">Post-money valuation (optional)</label> <span class=\"hint\" id=\"r4-post-hint\">Company value right after the round, in dollars</span> <input type=\"number\" id=\"r4-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"\" aria-describedby=\"r4-post-hint\">",
+  "t": "<label for=\"r4-post\">投后估值（可选）</label> <span class=\"hint\" id=\"r4-post-hint\">本轮融资刚结束时的公司价值，以美元计</span> <input type=\"number\" id=\"r4-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"\" aria-describedby=\"r4-post-hint\">"
+ },
+ "57f80a0b2cd5": {
+  "en": "2026 ordinary income tax brackets (single, married filing jointly)",
+  "t": "2026 年普通收入所得税税档（单身、夫妻合并申报）"
+ },
+ "58681b8ee309": {
+  "en": "Who writes it",
+  "t": "作者"
+ },
+ "5919d09f97d8": {
+  "en": "Last day to file your 83(b) election",
+  "t": "提交 83(b) 选择申报的最后一天"
+ },
+ "595a803cf39d": {
+  "en": "Salary",
+  "t": "工资"
+ },
+ "598935049329": {
+  "en": "Figures can change",
+  "t": "数据可能变化"
+ },
+ "59dd1e1ab992": {
+  "en": "<strong>Enter the sale as the 1099-B shows it.</strong> When the 1099-B says basis was reported to the IRS, the Form 8949 instructions say to enter that basis in column (e), even though it's incorrect.",
+  "t": "<strong>按 1099-B 上的数据填写这笔出售。</strong>如果 1099-B 注明成本基础已申报给 IRS，Form 8949 填表说明要求你在 (e) 栏填入该成本基础，即便它是错误的。"
+ },
+ "5a013bcfce40": {
+  "en": "NSO: Social Security and Medicare are figured on your wages alone, even if married. The Additional Medicare Tax you actually owe can differ from what's withheld.",
+  "t": "NSO：社会保障税和医疗保险税仅按你本人的工资计算，即使已婚也是如此。你实际应缴的额外医疗保险税可能与预扣金额不同。"
+ },
+ "5a5181ad6260": {
+  "en": "<label for=\"r4-name\">Round name</label> <input type=\"text\" id=\"r4-name\" value=\"\" autocomplete=\"off\">",
+  "t": "<label for=\"r4-name\">轮次名称</label> <input type=\"text\" id=\"r4-name\" value=\"\" autocomplete=\"off\">"
+ },
+ "5af3e0847e80": {
+  "en": ", with the source URL and the date it was read.",
+  "t": "中，并注明来源网址和读取日期。"
+ },
+ "5afef7b42fbc": {
+  "en": "Inauguration Day assumed to be January 20 every fourth year starting 2029",
+  "t": "假设自 2029 年起，每四年的 1 月 20 日为总统就职日"
+ },
+ "5b24611f40ee": {
+  "en": "Transfer date",
+  "t": "转让日期"
+ },
+ "5b5c8eda2c6e": {
+  "en": "Free startup equity calculators",
+  "t": "免费的初创公司股权计算器"
+ },
+ "5b601d6f3719": {
+  "en": "<label for=\"box2\">Box 2: date option exercised</label> <input type=\"date\" id=\"box2\" value=\"2026-02-01\">",
+  "t": "<label for=\"box2\">第 2 栏：期权行权日期</label> <input type=\"date\" id=\"box2\" value=\"2026-02-01\">"
+ },
+ "5b71b3b30ee7": {
+  "en": "Exercising an ISO isn't income for regular tax if you keep the shares past year end. For the alternative minimum tax it is: the spread between box 4 and box 3, times box 5, goes on Form 6251, line 2i. Whether it causes AMT depends on the rest of your income. The <a href=\"iso-amt.html\">ISO AMT estimator</a> works that out, and the <a href=\"exercise-cost.html\">exercise cost calculator</a> shows the cash you need before you exercise.",
+  "t": "如果你持有股票跨过年底，行使 ISO 在常规税下不算收入。但在替代性最低税下算收入：第 4 栏与第 3 栏之间的价差乘以第 5 栏，填入 Form 6251 第 2i 行。是否会产生 AMT 取决于你的其他收入。<a href=\"iso-amt.html\">ISO AMT 估算器</a>可以帮你算出来，<a href=\"exercise-cost.html\">行权成本计算器</a>则显示行权前你需要准备的现金。"
+ },
+ "5bac8a484362": {
+  "en": "What each box on your ISO exercise form means, and how boxes 3 to 5 give your AMT adjustment.",
+  "t": "ISO 行权表格上每一栏的含义，以及如何用第 3 到 5 栏算出你的 AMT 调整项。"
+ },
+ "5bf9b9c1823d": {
+  "en": "<a href=\"offer-comparison.html\" aria-current=\"page\">Offer comparison</a>",
+  "t": "<a href=\"offer-comparison.html\" aria-current=\"page\">Offer 对比</a>"
+ },
+ "5c539fa56bf3": {
+  "en": "<strong>Ask about extensions.</strong> Some companies will extend the window when asked, especially for long-time employees. Get any change in writing.",
+  "t": "<strong>询问能否延期。</strong>有些公司在员工提出要求时会延长行权窗口，对老员工尤其如此。任何变更都要拿到书面确认。"
+ },
+ "5c79694690f2": {
+  "en": "For 2026 the exemption phases out faster than before: 50 cents for every dollar of AMT income above the threshold, up from 25 cents. AMT paid because of ISOs often comes back later as a credit (the minimum tax credit) in years when your regular tax is higher than your tentative minimum tax. If you sell the shares in the same calendar year you exercise, the spread is taxed as ordinary income instead and this AMT estimate does not apply.",
+  "t": "2026 年豁免额的递减速度比以前更快：AMT 收入每超过门槛 1 美元，豁免额减少 50 美分，此前为 25 美分。因 ISO 而缴纳的 AMT，往往会在以后常规税高于暂定最低税的年度作为抵免（最低税抵免）返还。如果你在行权的同一日历年内卖出股票，价差就改按普通收入征税，本 AMT 估算不再适用。"
+ },
+ "5cbc673953da": {
+  "en": "Report the sale on Form 8949 and Schedule D using your broker's Form 1099-B, and make sure the discount income is counted as wages, usually through your W-2. Then add that same income to your cost basis so the discount is not taxed twice.",
+  "t": "根据券商的 Form 1099-B，在 Form 8949 和 Schedule D 上申报这笔出售，并确保折扣收入已作为工资计入，通常是通过 W-2。然后把同一笔收入加到成本基础中，避免折扣被征两次税。"
+ },
+ "5d22721cb210": {
+  "en": "Stock option, RSU and ESPP tax calculators | Vesting Math",
+  "t": "股票期权、RSU 和 ESPP 税务计算器 | Vesting Math"
+ },
+ "5d2bc05d9ea4": {
+  "en": "Supplemental wage withholding: 22% flat rate, 37% above $1 million",
+  "t": "补充工资预扣：固定税率 22%，超过 $1 million 的部分为 37%"
+ },
+ "5d5a5d724c84": {
+  "en": "Using the broker's number would add $1,600 of gain that you've already paid tax on through your W-2.",
+  "t": "如果采用券商的数字，就会多出 $1,600 的利得，而这部分你已经通过 W-2 缴过税了。"
+ },
+ "5d740b753aba": {
+  "en": "Why it exists",
+  "t": "为什么做这个网站"
+ },
+ "5db5e7534da9": {
+  "en": "Stock option exercise cost calculator (2026)",
+  "t": "股票期权行权成本计算器（2026）"
+ },
+ "5df9ed5e479f": {
+  "en": "<label for=\"r2-inv\">New investors get (% after the round)</label> <input type=\"number\" id=\"r2-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"20\">",
+  "t": "<label for=\"r2-inv\">新投资人所占比例（本轮后 %）</label> <input type=\"number\" id=\"r2-inv\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"20\">"
+ },
+ "5e142dbb6fcb": {
+  "en": "Your cost basis in the 78 shares is $50 each, the value already taxed.",
+  "t": "这 78 股的成本基础为每股 $50，也就是已经缴过税的价值。"
+ },
+ "5e781b9347a6": {
+  "en": "See how your ESPP sale is taxed: ordinary income vs capital gain, qualifying vs disqualifying, and what waiting for a qualifying sale could save.",
+  "t": "看看你的 ESPP 出售如何纳税：普通收入与资本利得、合格与不合格出售，以及等到合格出售可能省下多少税。"
+ },
+ "5e8dfa2246d7": {
+  "en": "The holding period ends on the later anniversary; a sale the next day or after qualifies. Feb 29 dates roll to Mar 1.",
+  "t": "持有期在较晚的周年日结束；在此后一天或更晚卖出即为合格出售。2 月 29 日顺延至 3 月 1 日。"
+ },
+ "5f41f5d37cd5": {
+  "en": "What is an RSU and how is it taxed?",
+  "t": "什么是 RSU？RSU 如何征税？"
+ },
+ "5f564d5cd164": {
+  "en": "Your top federal bracket",
+  "t": "你的最高联邦税档"
+ },
+ "5fad6c248a1d": {
+  "en": "<a href=\"/iso-amt.html\">ISO AMT</a>",
+  "t": "<a href=\"/iso-amt.html\">ISO AMT</a>"
+ },
+ "5fb3071f5239": {
+  "en": "<strong>Box 4, fair market value per share on exercise date:</strong> box 4 x box 5 is your cost basis for AMT.",
+  "t": "<strong>第 4 栏，行权日每股公允市场价值：</strong>第 4 栏 x 第 5 栏就是你在 AMT 下的成本基础。"
+ },
+ "5fd837a951d0": {
+  "en": "Many tax programs have an ESPP or \"incorrect basis\" option that asks for Form 3922 numbers and does the adjustment. If yours does, check its result against your own math for at least one lot.",
+  "t": "许多报税软件都有 ESPP 或“成本基础有误”选项，会要求你填写 Form 3922 上的数字，并自动完成调整。如果你的软件有这个功能，至少挑一批股票，用自己的计算核对它的结果。"
+ },
+ "5fe857f616f2": {
+  "en": "<a href=\"/exercise-cost.html\">Exercise cost</a>",
+  "t": "<a href=\"/exercise-cost.html\">行权成本</a>"
+ },
+ "601a3dfefb39": {
+  "en": "Vesting Math Pro is planned to save your scenarios and remind you to set money aside before you file. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景的功能，并在报税前提醒你预留资金。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "6118851c42a6": {
+  "en": "When RSUs are taxed, why 22% withholding can fall short, and how to report RSU shares when you sell them.",
+  "t": "RSU 何时纳税、为什么 22% 的预扣可能不够，以及出售 RSU 股票时如何申报。"
+ },
+ "61712b814886": {
+  "en": "Paid for these shares",
+  "t": "这些股票的买入成本"
+ },
+ "61eec65b5be8": {
+  "en": "Enter RSU or bonus income to see the gap.",
+  "t": "输入 RSU 或奖金收入，即可查看缺口。"
+ },
+ "61f1ba5a8588": {
+  "en": "Price on the purchase date: $40",
+  "t": "购买日价格：$40"
+ },
+ "62264fc11aa6": {
+  "en": "Common mistakes",
+  "t": "常见错误"
+ },
+ "6241b90a8295": {
+  "en": "See the <a href=\"privacy.html\">privacy policy</a> for how we handle your email.",
+  "t": "关于我们如何处理你的邮箱地址，请参阅<a href=\"privacy.html\">隐私政策</a>。"
+ },
+ "62bce9422ff2": {
+  "en": "Main",
+  "t": "主导航"
+ },
+ "62ee71c2f657": {
+  "en": "<label for=\"shares\">Options to exercise</label> <input type=\"number\" id=\"shares\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"10000\">",
+  "t": "<label for=\"shares\">拟行权的期权数</label> <input type=\"number\" id=\"shares\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"10000\">"
+ },
+ "63349ea0f777": {
+  "en": "83(b) election: file no later than 30 days after the transfer",
+  "t": "83(b) 选择申报：须在转让后 30 天内提交"
+ },
+ "63ac0cf89590": {
+  "en": "Many private companies use \"double trigger\" RSUs. These need two things before they settle: time served, and a liquidity event such as an IPO or acquisition. Until both happen, there are no shares and usually no tax. Check your plan documents if you're at a private company.",
+  "t": "许多非上市公司采用“双重触发”RSU。这类 RSU 需要满足两个条件才会结算：服务满一定时间，以及发生 IPO 或被收购等流动性事件。在两者都发生之前，你没有股票，通常也不用纳税。如果你在非上市公司工作，请查看你的计划文件。"
+ },
+ "63fc068c9628": {
+  "en": "The lesser of the discount figured on the offering date price, or your actual gain over what you paid",
+  "t": "按认购起始日价格计算的折扣，与你相对买入价的实际收益，两者取较低者"
+ },
+ "6509df439a81": {
+  "en": "<a href=\"https://www.irs.gov/taxtopics/tc409\" rel=\"nofollow\">IRS, Topic no. 409, Capital gains and losses</a>",
+  "t": "<a href=\"https://www.irs.gov/taxtopics/tc409\" rel=\"nofollow\">IRS，第 409 号税务主题：资本利得与损失</a>"
+ },
+ "65541e97beb2": {
+  "en": "<strong>Check the result.</strong> Your capital gain should now be the sale price minus the corrected basis, $1,000 in the example. Tax software does this when you choose the option for an ESPP sale or an incorrect basis.",
+  "t": "<strong>核对结果。</strong>此时你的资本利得应等于售价减去更正后的成本基础，本例中为 $1,000。在报税软件中选择 ESPP 出售或成本基础有误的选项后，软件会自动完成这一步。"
+ },
+ "65eebdc64072": {
+  "en": "<label for=\"ord-rate\">Your ordinary income tax rate (%)</label> <span class=\"hint\" id=\"ord-rate-hint\">Your top federal bracket; add your state rate if you like</span> <input type=\"number\" id=\"ord-rate\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"32\" aria-describedby=\"ord-rate-hint\">",
+  "t": "<label for=\"ord-rate\">你的普通收入税率（%）</label> <span class=\"hint\" id=\"ord-rate-hint\">你所处的最高联邦税档；如有需要可加上州税率</span> <input type=\"number\" id=\"ord-rate\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"32\" aria-describedby=\"ord-rate-hint\">"
+ },
+ "66dc260e8976": {
+  "en": "The problem is the rate. If your salary plus RSUs put you in the 24%, 32%, 35% or 37% bracket, 22% doesn't cover it, and the difference shows up as a balance due when you file. Our <a href=\"/rsu-withholding.html\">RSU withholding gap calculator</a> estimates that number from your salary and vest income.",
+  "t": "问题出在税率上。如果你的工资加上 RSU 让你进入 24%、32%、35% 或 37% 的税档，22% 就不够，差额会在报税时变成应补缴的税款。我们的<a href=\"/rsu-withholding.html\">RSU 预扣缺口计算器</a>可以根据你的工资和归属收入估算这个数字。"
+ },
+ "673c8fcebb40": {
+  "en": "<strong>Box 3, exercise price per share:</strong> your strike price. Box 3 x box 5 is what you paid, and your cost basis for regular tax.",
+  "t": "<strong>第 3 栏，每股行权价：</strong>即你的行权价。第 3 栏 x 第 5 栏就是你支付的金额，也是你在常规税下的成本基础。"
+ },
+ "67d38831f6d4": {
+  "en": "All other income is ordinary income. No long-term capital gains or qualified dividends.",
+  "t": "其他所有收入均为普通收入，没有长期资本利得或合格股息。"
+ },
+ "685b20e091df": {
+  "en": "Incentive (ISO)",
+  "t": "激励性期权（ISO）"
+ },
+ "688633384a62": {
+  "en": "Unvested options usually go back to the company on your last day. Some plans speed up vesting in an acquisition or a layoff, but that has to be written into your agreement.",
+  "t": "未归属的期权通常在你离职当天归还公司。有些计划在公司被收购或裁员时会加速归属，但这必须写在你的协议中。"
+ },
+ "689ae7ac831a": {
+  "en": "A checklist for your last month",
+  "t": "离职前最后一个月的清单"
+ },
+ "691632adc9e6": {
+  "en": "Tax figures come from IRS publications and the law as read on the dates shown in each page's sources. Laws and IRS guidance change. Check the official sources before relying on any figure.",
+  "t": "税务数据取自 IRS 出版物和法律条文，读取日期见各页面的资料来源。法律和 IRS 指引会发生变化。在依赖任何数据之前，请先核对官方来源。"
+ },
+ "69721278b498": {
+  "en": "Figures and sources",
+  "t": "数据与来源"
+ },
+ "69921d633f18": {
+  "en": "<strong>Form W-2.</strong> Your employer may have added the ESPP income to box 1. Some employers also list it in box 14 or on a pay stub note.",
+  "t": "<strong>Form W-2。</strong>雇主可能已把 ESPP 收入计入第 1 栏。有些雇主还会在第 14 栏或工资单备注中列出。"
+ },
+ "69b8debf3427": {
+  "en": "<label for=\"o3-years\">Vesting period (years)</label> <input type=\"number\" id=\"o3-years\" inputmode=\"numeric\" min=\"1\" max=\"10\" step=\"1\" value=\"4\">",
+  "t": "<label for=\"o3-years\">归属期（年）</label> <input type=\"number\" id=\"o3-years\" inputmode=\"numeric\" min=\"1\" max=\"10\" step=\"1\" value=\"4\">"
+ },
+ "69c6e42d632f": {
+  "en": "We also use Microsoft Clarity, loaded through Google Tag Manager, to see how pages are used: heatmaps of where people click and scroll, and replays of visits. What you type, including the numbers you enter in calculators, is hidden and never sent to Microsoft. Clarity sets first-party cookies (named _clck and _clsk) and sends Microsoft your clicks, scrolling, the pages you view, your device and browser type, and your rough location. It follows the same choice as Analytics: it stays off in the EU, the UK and Switzerland until you agree, and turning analytics off above turns it off for later pages too. How Microsoft uses this data is covered in the <a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft Privacy Statement</a>.",
+  "t": "我们还使用通过 Google Tag Manager 加载的 Microsoft Clarity，来了解页面的使用情况：人们点击和滚动位置的热图，以及访问过程的回放。你输入的内容（包括在计算器中输入的数字）都会被隐藏，绝不会发送给 Microsoft。Clarity 会设置第一方 Cookie（名为 _clck 和 _clsk），并向 Microsoft 发送你的点击、滚动、浏览的页面、设备和浏览器类型，以及你的大致位置。它遵循与 Analytics 相同的选择：在欧盟、英国和瑞士，在你同意之前保持关闭；在上方关闭分析统计后，之后浏览的页面也会一并关闭 Clarity。Microsoft 如何使用这些数据，请参阅<a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft 隐私声明</a>。"
+ },
+ "6a0ab3af29f9": {
+  "en": "If you type that number in as is, the discount is taxed once as wages and again as capital gain.",
+  "t": "如果你原样填入这个数字，折扣部分就会先作为工资被征一次税，再作为资本利得被征一次税。"
+ },
+ "6a2404f165e0": {
+  "en": "Estimate 2026 federal alternative minimum tax (AMT) from exercising incentive stock options (ISOs).",
+  "t": "估算行使激励性股票期权（ISO）带来的 2026 年联邦替代性最低税（AMT）。"
+ },
+ "6aa0df413489": {
+  "en": "<strong>Quick answer: Why does my ESPP sale look double taxed?</strong>",
+  "t": "<strong>快速解答：为什么我的 ESPP 出售看起来被重复征税了？</strong>"
+ },
+ "6ab7b11c898b": {
+  "en": "Vesting Math blog: stock options, RSUs and ESPP taxes, explained",
+  "t": "Vesting Math 博客：股票期权、RSU 和 ESPP 税务详解"
+ },
+ "6ae1c4f164bf": {
+  "en": "The holidays this calculator skips for the year you pick appear below. The list includes New Year's Day, Martin Luther King Jr.'s Birthday, Washington's Birthday, D.C. Emancipation Day (April 16), Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day (Indigenous Peoples' Day in D.C.), Veterans Day, Thanksgiving, Christmas, and Inauguration Day every fourth year.",
+  "t": "下方列出本计算器在你所选年份跳过的节假日，包括：元旦、马丁·路德·金纪念日、华盛顿诞辰纪念日、哥伦比亚特区解放日（4 月 16 日）、阵亡将士纪念日、六月节（Juneteenth）、独立日、劳动节、哥伦布日（在哥伦比亚特区称原住民日）、退伍军人节、感恩节、圣诞节，以及每四年一次的总统就职日。"
+ },
+ "6af02c3cd14b": {
+  "en": "Offer {n}",
+  "t": "Offer {n}"
+ },
+ "6b1042a787b5": {
+  "en": "2026 AMT 26%/28% breakpoint: $244,500 of taxable excess",
+  "t": "2026 年 AMT 26%/28% 分界点：应税超额部分 $244,500"
+ },
+ "6b4a0616bab5": {
+  "en": "The site is hosted on GitHub Pages. Like any web host, GitHub may log basic technical data such as your IP address when your browser loads a page. GitHub's privacy statement covers those logs.",
+  "t": "本站托管在 GitHub Pages 上。和所有网站托管服务一样，GitHub 可能会在你的浏览器加载页面时记录 IP 地址等基本技术数据。这些日志适用 GitHub 的隐私声明。"
+ },
+ "6bb0934097d8": {
+  "en": "<label for=\"fmv\">409A value now</label> <input type=\"number\" id=\"fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"21\">",
+  "t": "<label for=\"fmv\">当前 409A 估值</label> <input type=\"number\" id=\"fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"21\">"
+ },
+ "6c2ba632f854": {
+  "en": "About Vesting Math",
+  "t": "关于 Vesting Math"
+ },
+ "6c6f1cec7fdf": {
+  "en": "Equity vested",
+  "t": "已归属股权"
+ },
+ "6c9bc5c81da7": {
+  "en": "Price on the purchase date minus what you paid",
+  "t": "购买日价格减去你支付的价格"
+ },
+ "6ca4a8cc551f": {
+  "en": "The 30th day could not be used, so the deadline moved past:",
+  "t": "第 30 天无法使用，因此截止日顺延，跳过了："
+ },
+ "6cd1c92a8933": {
+  "en": "Leaving a startup with stock options: the 90-day window explained",
+  "t": "带着股票期权离开初创公司：90 天行权窗口详解"
+ },
+ "6d29857186ac": {
+  "en": "Deadline on a Saturday, Sunday or legal holiday moves to the next business day (26 U.S.C. 7503)",
+  "t": "截止日如逢星期六、星期日或法定节假日，顺延至下一个工作日（26 U.S.C. 7503）"
+ },
+ "6d3558461a4c": {
+  "en": "If there's a gap, consider raising withholding on your W-4 or making estimated payments, since the IRS can charge a penalty for underpaying.",
+  "t": "如果存在缺口，可以考虑在 W-4 上提高预扣额，或者缴纳预估税，因为少缴税款可能会被 IRS 罚款。"
+ },
+ "6d745b302e3d": {
+  "en": "No thanks",
+  "t": "不用了"
+ },
+ "6df1d1de429f": {
+  "en": "No. Unlike stock options, there is no exercise price. You receive the shares when they vest, and the tax is the cost.",
+  "t": "不需要。与股票期权不同，RSU 没有行权价。股票归属时你就会拿到，你要承担的成本是税款。"
+ },
+ "6e100fabccfe": {
+  "en": "Find the last day to file an 83(b) election, with weekend and legal holiday rules applied.",
+  "t": "查出提交 83(b) 选择申报的最后一天，已应用周末和法定节假日规则。"
+ },
+ "6e56f326fa84": {
+  "en": "When you exercise ISOs and keep the shares past December 31, you owe no regular income tax at exercise. But the spread between the fair market value and your strike price, called the bargain element, counts as income for the AMT.",
+  "t": "如果你行使 ISO 并持有股票跨过 12 月 31 日，行权时无需缴纳常规所得税。但公允市场价值与行权价之间的价差（称为“议价要素”，bargain element）要计入 AMT 收入。"
+ },
+ "6e7a95688fc9": {
+  "en": "Vesting Math",
+  "t": "Vesting Math"
+ },
+ "6fd80105def4": {
+  "en": "Before you open your tax software, collect these:",
+  "t": "打开报税软件之前，先准备好以下材料："
+ },
+ "7046e374cfac": {
+  "en": "Extra tax caused by the RSUs: $85,634.25 - $36,734 = $48,900 (about 32.6% of the RSU income).",
+  "t": "RSU 额外带来的税款：$85,634.25 - $36,734 = $48,900（约为 RSU 收入的 32.6%）。"
+ },
+ "70b0d780a74c": {
+  "en": "New Year's Day",
+  "t": "元旦"
+ },
+ "70f4aa8a7593": {
+  "en": "<strong>Form 1099-B</strong> from your broker, plus any supplemental statement. This reports the sale price and a cost basis that is often too low.",
+  "t": "<strong>Form 1099-B</strong>，由券商提供，另加补充说明（如有）。它列出售价和成本基础，而这个成本基础往往偏低。"
+ },
+ "70fef60f65de": {
+  "en": "Step 1: gather the right forms",
+  "t": "第 1 步：准备好所需表格"
+ },
+ "71ef83114517": {
+  "en": "Where do I find the numbers I need?",
+  "t": "我需要的数字在哪里找？"
+ },
+ "725a576ef670": {
+  "en": "Because the AMT basis (box 4) is higher than the regular basis (box 3), the gain on a later sale is smaller for AMT. That difference is how some of the AMT you paid can come back as a credit in later years.",
+  "t": "由于 AMT 成本基础（第 4 栏）高于常规成本基础（第 3 栏），日后出售时在 AMT 下的收益较小。正是这个差额，让你已缴的部分 AMT 可以在以后年度作为抵免返还。"
+ },
+ "72affacb1a3d": {
+  "en": "Purchase price: 85% x $40 (the lower price) = $34 a share, so you paid $3,400.",
+  "t": "购买价：85% x $40（较低的价格）= 每股 $34，所以你支付了 $3,400。"
+ },
+ "72b5f97bedd0": {
+  "en": "Run the numbers before the window closes",
+  "t": "在窗口关闭前算一算"
+ },
+ "72f267aff30b": {
+  "en": "Estimated extra tax from waiting",
+  "t": "等待会多缴的预估税款"
+ },
+ "73a73c2370cf": {
+  "en": "Want to save these offers?",
+  "t": "想保存这些 offer 吗？"
+ },
+ "73cddb5cb5e5": {
+  "en": "Unvested options usually go back to the company, and vested options can be bought only until your plan's post-termination exercise window closes, often 90 days. After that they expire, so price the exercise and the taxes before the deadline.",
+  "t": "未归属的期权通常归还公司；已归属的期权只能在计划规定的离职后行权窗口关闭前购买，这个窗口通常是 90 天。过期后期权即失效，所以要在截止日前算好行权成本和税款。"
+ },
+ "7404007f6722": {
+  "en": "<strong>Box 6:</strong> filled in only when the stock is another corporation's, such as a parent company.",
+  "t": "<strong>第 6 栏：</strong>仅在股票属于另一家公司（例如母公司）时填写。"
+ },
+ "741e644176f7": {
+  "en": "<a href=\"form-3921.html\">Form 3921 explained, box by box</a>",
+  "t": "<a href=\"form-3921.html\">Form 3921 逐栏详解</a>"
+ },
+ "74a5ff65606e": {
+  "en": "<a class=\"cta-btn\" href=\"/exercise-cost.html\">Price your exercise</a>",
+  "t": "<a class=\"cta-btn\" href=\"/exercise-cost.html\">计算行权成本</a>"
+ },
+ "74e3db97d616": {
+  "en": "Startup: $170,000 + $60,000 of equity = $230,000 each year, $920,000 over 4 years.",
+  "t": "Startup：每年 $170,000 + $60,000 股权 = $230,000，4 年共 $920,000。"
+ },
+ "74edc0451c7a": {
+  "en": "That can happen, most often with a qualifying sale. You still report the ordinary income as wages on your return, and you still add it to your basis.",
+  "t": "这种情况可能发生，最常见于合格出售。你仍然要在纳税申报表上把普通收入作为工资申报，也仍然要把它加到成本基础中。"
+ },
+ "75018841cfcc": {
+  "en": "When you buy through an ESPP, you pay less than the stock is worth. Part of that discount is treated as pay, so it shows up as ordinary income. For a sale that doesn't meet the holding periods (a disqualifying sale), your employer normally adds it to your wages on your W-2.",
+  "t": "通过 ESPP 购股时，你支付的价格低于股票的价值。其中一部分折扣被视为薪酬，因此按普通收入计税。对于不满足持有期要求的出售（不合格出售），雇主通常会把这部分计入你 W-2 上的工资。"
+ },
+ "75432204659a": {
+  "en": "Want to save this scenario?",
+  "t": "想保存这个计算情景吗？"
+ },
+ "754a064cab4a": {
+  "en": "Am I taxed again when I sell RSU shares?",
+  "t": "卖出 RSU 股票时还要再缴一次税吗？"
+ },
+ "75d10864241a": {
+  "en": "Does this apply to a qualifying sale too?",
+  "t": "合格出售也适用吗？"
+ },
+ "75f6f6f031ca": {
+  "en": "For each round, your new ownership is your old ownership times (1 - investor % - new pool %). If you enter a post-money valuation, the calculator shows your percentage times that valuation. That is a paper value. What you would receive in a sale can be much lower because investors usually get their money back first.",
+  "t": "每一轮之后，你的新持股比例等于原持股比例乘以 (1 - 投资人 % - 新增期权池 %)。如果你输入了投后估值，计算器会显示你的持股比例乘以该估值的结果。这只是账面价值。公司出售时你实际能拿到的钱可能低得多，因为投资人通常会优先收回投资。"
+ },
+ "76031ddf9245": {
+  "en": "Thursday",
+  "t": "星期四"
+ },
+ "7635311f6b63": {
+  "en": "Every figure links to its IRS source",
+  "t": "每个数据都链接到 IRS 来源"
+ },
+ "76625070dfd2": {
+  "en": "<label for=\"box1\">Box 1: date option granted</label> <input type=\"date\" id=\"box1\" value=\"2024-01-10\">",
+  "t": "<label for=\"box1\">第 1 栏：期权授予日期</label> <input type=\"date\" id=\"box1\" value=\"2024-01-10\">"
+ },
+ "76b90f647259": {
+  "en": "AMT exemption phase-out rate: 50% (from the draft 2026 Form 6251 instructions)",
+  "t": "AMT 豁免额递减比率：50%（取自 2026 年 Form 6251 填表说明草案）"
+ },
+ "7796e043ae3c": {
+  "en": "4-year total",
+  "t": "4 年合计"
+ },
+ "779e3e4e2358": {
+  "en": "<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">ESPP cost basis on your 1099-B</a>",
+  "t": "<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">1099-B 上的 ESPP 成本基础</a>"
+ },
+ "77d07333ebba": {
+  "en": "Estimate the cash you need to exercise NSOs or ISOs in 2026: strike cost, withholding on the spread, and tax or AMT due at filing.",
+  "t": "估算 2026 年行使 NSO 或 ISO 所需的现金：行权价成本、价差的预扣税，以及报税时应缴的税款或 AMT。"
+ },
+ "785ca4c4df02": {
+  "en": "Seed: investors get 20% and the pool grows by 10%. You keep 70% of 1% = 0.70%. At a $12 million post-money valuation, that is $84,000 on paper.",
+  "t": "种子轮：投资人获得 20%，期权池扩充 10%。你保留 1% 的 70% = 0.70%。按 $12 million 的投后估值计算，账面价值为 $84,000。"
+ },
+ "7863babd4138": {
+  "en": "<a href=\"rsu-withholding.html\">RSU withholding gap calculator</a>",
+  "t": "<a href=\"rsu-withholding.html\">RSU 预扣缺口计算器</a>"
+ },
+ "789497c5e722": {
+  "en": "Yes. A qualifying sale still has some ordinary income, usually the discount figured at the offering date, and that amount also belongs in your basis if the 1099-B leaves it out.",
+  "t": "适用。合格出售仍有一部分普通收入，通常是按认购起始日计算的折扣；如果 1099-B 没有包含这部分，它同样要计入你的成本基础。"
+ },
+ "789813e19103": {
+  "en": "Inauguration Day is assumed to be January 20 every fourth year from 2029 (TODO-VERIFY).",
+  "t": "假设自 2029 年起，每四年的 1 月 20 日为总统就职日（TODO-VERIFY）。"
+ },
+ "78a5b3adc4e9": {
+  "en": "<a href=\"https://www.irs.gov/instructions/i8949\" rel=\"nofollow\">IRS, Instructions for Form 8949 (2025)</a>",
+  "t": "<a href=\"https://www.irs.gov/instructions/i8949\" rel=\"nofollow\">IRS，Form 8949 填表说明（2025）</a>"
+ },
+ "792f3d25e643": {
+  "en": "Get tax-deadline reminders",
+  "t": "获取报税截止日提醒"
+ },
+ "7956c33b9c84": {
+  "en": "Any figure marked TODO-VERIFY has not yet been confirmed on an official page. All figures live in",
+  "t": "凡标有 TODO-VERIFY 的数据，均尚未在官方页面上得到确认。所有数据都存放在"
+ },
+ "79ac53676e57": {
+  "en": "Yes: price is based on the lower of the two dates",
+  "t": "有：按两个日期中较低的股价定价"
+ },
+ "79b943926b84": {
+  "en": "Startup dilution calculator: your stake later | Vesting Math",
+  "t": "初创公司股权稀释计算器：你未来的持股比例 | Vesting Math"
+ },
+ "79bdea8d8062": {
+  "en": "Follow your ownership through up to four funding rounds, including option pool top-ups.",
+  "t": "跟踪你的持股比例在最多四轮融资中的变化，包括期权池扩充。"
+ },
+ "7abe8256d7ab": {
+  "en": "Extra federal income tax the spread causes",
+  "t": "价差额外带来的联邦所得税"
+ },
+ "7af18e98f19b": {
+  "en": "Regular taxable income",
+  "t": "常规应税收入"
+ },
+ "7b3e9e93fa7e": {
+  "en": "AMT exemption after phase-out",
+  "t": "递减后的 AMT 豁免额"
+ },
+ "7b9e7407996f": {
+  "en": "If you sold ESPP shares, the cost basis on your broker's Form 1099-B is often too low. Here is why that happens, how to work out the right number, and where the fix goes on your return.",
+  "t": "如果你卖出了 ESPP 股票，券商 Form 1099-B 上的成本基础往往偏低。下面说明原因、如何算出正确的数字，以及在报税表的哪里更正。"
+ },
+ "7baca60009a7": {
+  "en": "Bargain element: 10,000 x ($21 - $1) = $200,000. Cash to exercise: $10,000.",
+  "t": "议价要素：10,000 x ($21 - $1) = $200,000。行权所需现金：$10,000。"
+ },
+ "7c5e9a952d1f": {
+  "en": "<strong>Run your own sale: the ESPP calculator splits it into ordinary income and capital gain.</strong>",
+  "t": "<strong>算算你自己的出售：ESPP 计算器会把它拆分为普通收入和资本利得。</strong>"
+ },
+ "7c63de71a28d": {
+  "en": "<label for=\"total\">Total fully diluted shares</label> <span class=\"hint\" id=\"total-hint\">All shares, options and the unissued pool</span> <input type=\"number\" id=\"total\" inputmode=\"numeric\" min=\"1\" step=\"1\" value=\"10000000\" aria-describedby=\"total-hint\">",
+  "t": "<label for=\"total\">完全稀释后总股数</label> <span class=\"hint\" id=\"total-hint\">所有股票、期权以及未发行的期权池</span> <input type=\"number\" id=\"total\" inputmode=\"numeric\" min=\"1\" step=\"1\" value=\"10000000\" aria-describedby=\"total-hint\">"
+ },
+ "7cd65e33b918": {
+  "en": "Plain-English explainers that walk through the rules behind the calculators.",
+  "t": "用通俗易懂的语言讲解计算器背后的规则。"
+ },
+ "7ce8403c77c4": {
+  "en": "Cost basis for AMT",
+  "t": "AMT 下的成本基础"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "隐私政策"
+ },
+ "7cedcadc5104": {
+  "en": "<label for=\"strike\">Strike price</label> <input type=\"number\" id=\"strike\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"1\">",
+  "t": "<label for=\"strike\">行权价</label> <input type=\"number\" id=\"strike\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"1\">"
+ },
+ "7d38b03e8c2e": {
+  "en": "Free, no sign-up",
+  "t": "免费，无需注册"
+ },
+ "7d6af35c0738": {
+  "en": "Selling ESPP shares within 2 years of the offering date or 1 year of the purchase is a disqualifying sale, and the whole discount you got at purchase is taxed as ordinary income. Wait past both dates and only the smaller of your actual gain or the grant-date discount is ordinary income. Enter your dates and prices to see the split and what waiting could save.",
+  "t": "在认购起始日后 2 年内或购买后 1 年内卖出 ESPP 股票属于不合格出售，你在购买时获得的全部折扣都按普通收入征税。等过了这两个日期再卖，只有实际收益与授予日折扣中较小的那个计为普通收入。输入你的日期和价格，看看收入如何拆分，以及等待能省下多少。"
+ },
+ "7da47601d09d": {
+  "en": "Equity is valued at today's value. Share prices can go up or down, and private company shares may never be sellable.",
+  "t": "股权按今天的价值计算。股价可能上涨也可能下跌，非上市公司的股票可能永远无法出售。"
+ },
+ "7dcacfb8e136": {
+  "en": "<label for=\"shares\">Shares exercised</label> <input type=\"number\" id=\"shares\" inputmode=\"numeric\" min=\"0\" step=\"1\" value=\"10000\">",
+  "t": "<label for=\"shares\">行权股数</label> <input type=\"number\" id=\"shares\" inputmode=\"numeric\" min=\"0\" step=\"1\" value=\"10000\">"
+ },
+ "7dd285473c81": {
+  "en": "<time datetime=\"2026-12-25\">December 25, 2026</time>",
+  "t": "<time datetime=\"2026-12-25\">2026 年 12 月 25 日</time>"
+ },
+ "7de37c8aef90": {
+  "en": "Only standard vesting (equal pieces after a cliff). Back-loaded schedules are not modeled.",
+  "t": "仅支持标准归属（等待期后等额归属）。不支持前少后多的归属计划。"
+ },
+ "7e27c9d2c77f": {
+  "en": "Quick questions",
+  "t": "常见问题"
+ },
+ "7e97c235d5f8": {
+  "en": "2026 AMT exemption: $90,100 single, $140,200 married filing jointly",
+  "t": "2026 年 AMT 豁免额：单身 $90,100，夫妻合并申报 $140,200"
+ },
+ "7eb5986cf3f6": {
+  "en": "<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">ESPP cost basis on your 1099-B: avoid paying tax twice</a>",
+  "t": "<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">1099-B 上的 ESPP 成本基础：避免重复纳税</a>"
+ },
+ "801f67faf612": {
+  "en": "<label for=\"salary\">Regular salary (household total if married)</label> <span class=\"hint\" id=\"salary-hint\">Base pay for 2026, in dollars</span> <input type=\"number\" id=\"salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"200000\" aria-describedby=\"salary-hint\">",
+  "t": "<label for=\"salary\">常规工资（已婚则填家庭合计）</label> <span class=\"hint\" id=\"salary-hint\">2026 年的基本工资，以美元计</span> <input type=\"number\" id=\"salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"200000\" aria-describedby=\"salary-hint\">"
+ },
+ "805aa5b7d27e": {
+  "en": "Juneteenth National Independence Day",
+  "t": "六月节（Juneteenth）国家独立日"
+ },
+ "8122d3308569": {
+  "en": "Step 2: decide if the sale was qualifying",
+  "t": "第 2 步：判断是否为合格出售"
+ },
+ "8137ece63e7c": {
+  "en": "Capital gain or loss",
+  "t": "资本利得或损失"
+ },
+ "81b773a74542": {
+  "en": "Legal holiday means a D.C. legal holiday (26 CFR 301.7503-1(b))",
+  "t": "法定节假日指哥伦比亚特区的法定节假日（26 CFR 301.7503-1(b)）"
+ },
+ "8220a61efe6a": {
+  "en": "Vesting Math Pro is planned to save your scenarios so you can come back to them. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景的功能，方便你随时回来查看。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "827cc9cafd4e": {
+  "en": "No. Most plans let you exercise some vested options and let the rest expire, so you can match the cost to what you can afford.",
+  "t": "不必。大多数计划允许你只行使部分已归属期权，其余的任其失效，这样你可以根据自己的承受能力控制成本。"
+ },
+ "829645016a11": {
+  "en": "Likely refund when you file",
+  "t": "报税时可能获得的退税"
+ },
+ "82fbd0864d5d": {
+  "en": "Your broker's 1099-B often shows ESPP shares at the price you paid, so the discount gets taxed twice. How to find the right basis and fix it on Form 8949.",
+  "t": "券商开具的 1099-B 往往按你的买入价列示 ESPP 股票，导致折扣部分被征两次税。本文讲解如何找到正确的成本基础，并在 Form 8949 上更正。"
+ },
+ "83029ab36b09": {
+  "en": "What Vesting Math collects and what it doesn&#x27;t: no accounts, Google Analytics and Microsoft Clarity, no ad cookies, and how affiliate links work.",
+  "t": "Vesting Math 收集和不收集哪些信息：无需账户，使用 Google Analytics 和 Microsoft Clarity，不使用广告 Cookie，以及推广链接如何运作。"
+ },
+ "830b43037527": {
+  "en": "<strong>Counting the discount twice.</strong> Using the 1099-B basis as is, when the income is already on your W-2.",
+  "t": "<strong>把折扣算了两次。</strong>收入已经列在 W-2 上，却仍原样使用 1099-B 上的成本基础。"
+ },
+ "831fb80c3a41": {
+  "en": "<label for=\"discount\">Plan discount (%)</label> <span class=\"hint\" id=\"discount-hint\">Most plans use 15%, the most a section 423 plan allows</span> <input type=\"number\" id=\"discount\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"15\" aria-describedby=\"discount-hint\">",
+  "t": "<label for=\"discount\">计划折扣（%）</label> <span class=\"hint\" id=\"discount-hint\">大多数计划为 15%，这是 Section 423 计划允许的上限</span> <input type=\"number\" id=\"discount\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"15\" aria-describedby=\"discount-hint\">"
+ },
+ "836c02f23f8c": {
+  "en": "When RSUs are taxed",
+  "t": "RSU 何时纳税"
+ },
+ "83e0ed5eaabb": {
+  "en": "With this income, you could exercise about {amount} of spread before any AMT is due.",
+  "t": "按这个收入水平，在产生任何 AMT 之前，你大约可以行使 {amount} 的价差。"
+ },
+ "84ab5c5f43e4": {
+  "en": "No. Ninety days is common, but your option agreement and plan set the real window, and some companies give longer. Check your grant documents or ask your equity administrator for the exact date.",
+  "t": "不一定。90 天很常见，但实际窗口由你的期权协议和计划决定，有些公司给的时间更长。请查看你的授予文件，或向公司的股权管理员询问确切日期。"
+ },
+ "856dc16f0254": {
+  "en": "Washington's Birthday",
+  "t": "华盛顿诞辰纪念日"
+ },
+ "857843bd2b11": {
+  "en": "You do not buy shares in any round.",
+  "t": "你在任何一轮中都不购买股票。"
+ },
+ "85b3a5c4dcfb": {
+  "en": "Affiliate links",
+  "t": "推广链接"
+ },
+ "863a2ac22c67": {
+  "en": "State taxes are not modeled.",
+  "t": "未计入州税。"
+ },
+ "865d4c53d688": {
+  "en": "Nonstatutory (NSO / NQSO)",
+  "t": "非法定期权（NSO / NQSO）"
+ },
+ "86848b1b8117": {
+  "en": "Your ESPP purchase and sale",
+  "t": "你的 ESPP 购买与出售"
+ },
+ "870dccbaa792": {
+  "en": "<strong>List what you hold.</strong> Vested shares by grant, option type (ISO or NSO), strike price and grant date.",
+  "t": "<strong>列出你持有的期权。</strong>按授予批次列出已归属股数、期权类型（ISO 或 NSO）、行权价和授予日期。"
+ },
+ "8766cde61214": {
+  "en": "Hosting",
+  "t": "网站托管"
+ },
+ "879e32326c52": {
+  "en": "Year",
+  "t": "年度"
+ },
+ "87b24ba315f0": {
+  "en": "This calculator needs JavaScript. The worked example below shows the math step by step.",
+  "t": "此计算器需要 JavaScript。下面的计算示例会逐步展示计算过程。"
+ },
+ "88035d01ae58": {
+  "en": "There are no display ads yet. This page will be updated before any are added.",
+  "t": "目前还没有展示广告。在加入任何广告之前，我们会先更新本页面。"
+ },
+ "883e9afd3223": {
+  "en": "The calculators run in your browser. The numbers you enter are not sent to us or stored on a server.",
+  "t": "计算器在你的浏览器中运行。你输入的数字不会发送给我们，也不会存储在服务器上。"
+ },
+ "88614b34656c": {
+  "en": "You can change your choice for this browser at any time:",
+  "t": "你可以随时更改此浏览器的设置："
+ },
+ "89e739d08275": {
+  "en": "Estimate 2026 federal alternative minimum tax from exercising incentive stock options, and how much you can exercise before AMT starts.",
+  "t": "估算行使激励性股票期权带来的 2026 年联邦替代性最低税，以及在触发 AMT 之前你最多可以行权多少。"
+ },
+ "8a15ad8f0c85": {
+  "en": "Startup equity comes with tax rules that are easy to get wrong and expensive to learn the hard way: the AMT on ISO exercises, under-withholding on RSUs, dilution you did not plan for, and an 83(b) deadline that cannot be extended. These calculators show the math in plain English so you can ask better questions of your tax adviser.",
+  "t": "初创公司股权附带的税务规则很容易弄错，吃一次亏代价不菲：ISO 行权引发的 AMT、RSU 预扣不足、事先没想到的股权稀释，以及无法延期的 83(b) 截止日。这些计算器用通俗易懂的语言把计算过程摆出来，帮你向税务顾问提出更好的问题。"
+ },
+ "8a2000554d4e": {
+  "en": "30 days later is Friday, July 3, 2026.",
+  "t": "30 天后是 2026 年 7 月 3 日（星期五）。"
+ },
+ "8a2dc23f3084": {
+  "en": "Legal holidays for {years}",
+  "t": "{years} 年的法定节假日"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "政策变更"
+ },
+ "8ab5995e3da2": {
+  "en": "<a href=\"exercise-cost.html\">Exercise cost</a>",
+  "t": "<a href=\"exercise-cost.html\">行权成本</a>"
+ },
+ "8b54faf45b17": {
+  "en": "<a href=\"offer-comparison.html\">Job offer comparison calculator</a>",
+  "t": "<a href=\"offer-comparison.html\">工作 offer 对比计算器</a>"
+ },
+ "8b593995c88f": {
+  "en": "Assumptions",
+  "t": "假设条件"
+ },
+ "8beaf600a35c": {
+  "en": "This is the example in the IRS instructions for Form 6251, line 2i: 100 shares in box 5, $10 in box 3 and $25 in box 4.",
+  "t": "这是 IRS Form 6251 填表说明第 2i 行中的示例：第 5 栏 100 股，第 3 栏 $10，第 4 栏 $25。"
+ },
+ "8bfba5c6bf0a": {
+  "en": "Educational only, not tax advice. Figures follow 2026 federal rules and are pending review by a CPA.",
+  "t": "仅供学习参考，不构成税务建议。数据依据 2026 年联邦规则，尚待注册会计师审核。"
+ },
+ "8c1b3cd642ef": {
+  "en": "Use code B in column (f) when the basis shown on Form 1099-B is incorrect, then enter the adjustment in column (g) as the IRS instructions describe.",
+  "t": "当 Form 1099-B 上的成本基础有误时，在 (f) 栏填写代码 B，然后按照 IRS 说明在 (g) 栏填写调整金额。"
+ },
+ "8c93f344c780": {
+  "en": "A typical grant vests over four years, often with a one-year cliff and then quarterly batches. If you leave before a batch vests, you usually lose the unvested units. Your offer letter or equity portal shows the exact schedule.",
+  "t": "典型的授予分四年归属，通常先有一年的等待期（cliff），之后按季度分批归属。如果你在某一批归属前离职，通常会失去尚未归属的单位。确切的时间表请查看你的录用通知书或股权管理平台。"
+ },
+ "8cbe8aef5ba2": {
+  "en": "Every spring, people who sold shares from an employee stock purchase plan (ESPP) open their tax software and see a capital gain that looks far too big. Most of the time nothing is wrong with the sale. The cost basis on the broker's form is just missing a piece.",
+  "t": "每年春天，卖出过员工股票购买计划（ESPP）股票的人打开报税软件，都会看到一笔大得离谱的资本利得。大多数时候，这笔交易本身没有问题，只是券商表格上的成本基础少算了一块。"
+ },
+ "8cd81cc4b6fa": {
+  "en": "Generally no. An 83(b) election applies to restricted stock you receive up front, while RSUs deliver no shares until they vest.",
+  "t": "一般不可以。83(b) 选择申报适用于你提前获得的限制性股票，而 RSU 在归属之前不会交付任何股票。"
+ },
+ "8d105cf44d39": {
+  "en": "Compare",
+  "t": "比较"
+ },
+ "8d24eeefc7e0": {
+  "en": "Which forms you need, qualifying vs disqualifying sales, the W-2 income, and Form 8949.",
+  "t": "需要哪些表格、合格与不合格出售的区别、W-2 上的收入，以及 Form 8949 的填写。"
+ },
+ "8d2c06e087f5": {
+  "en": "About | Vesting Math",
+  "t": "关于 | Vesting Math"
+ },
+ "8d62f038101d": {
+  "en": "Your last day at a startup starts a clock that a lot of people miss. Options you've vested are still yours to buy, but only for a limited time. Miss it, and they expire for nothing.",
+  "t": "你在初创公司的最后一天会启动一个倒计时，很多人都没注意到。已归属的期权仍然可以由你购买，但只在有限的时间内。错过了，它们就会白白失效。"
+ },
+ "8dd0d1ef7b1f": {
+  "en": "Turn analytics on",
+  "t": "开启分析统计"
+ },
+ "8e5903a8e4db": {
+  "en": "Calculate",
+  "t": "计算"
+ },
+ "8eabed395f0b": {
+  "en": "Your broker's Form 1099-B usually shows only the price you paid for ESPP shares, while the discount is already in your wages on your W-2. Add that compensation income to your cost basis on Form 8949, and the double count goes away.",
+  "t": "券商的 Form 1099-B 通常只列出你购买 ESPP 股票时支付的价格，而折扣部分已经计入你 W-2 上的工资。在 Form 8949 上把这部分薪酬收入加到成本基础里，重复计算就消除了。"
+ },
+ "8f0188e968dd": {
+  "en": "For a qualifying sale at a loss, there is usually no ordinary income and the loss is a capital loss. For a disqualifying sale, you still have ordinary income equal to the discount at purchase, and the loss is figured from your adjusted basis.",
+  "t": "合格出售如果亏损，通常没有普通收入，亏损属于资本损失。不合格出售则仍有普通收入，金额等于购买时的折扣，亏损按调整后的成本基础计算。"
+ },
+ "9015842cc7d9": {
+  "en": "Last day to file: <strong>Monday, July 6, 2026</strong>. Filing by July 2 avoids relying on the holiday rule at all.",
+  "t": "最后提交日：<strong>2026 年 7 月 6 日（星期一）</strong>。在 7 月 2 日前提交，就完全不必依赖节假日规则。"
+ },
+ "9061f46639c4": {
+  "en": "See how your ownership changes through up to four funding rounds with option pool top-ups.",
+  "t": "看看在最多四轮融资以及期权池扩充之后，你的持股比例会如何变化。"
+ },
+ "917df91e1730": {
+  "en": "Related",
+  "t": "相关内容"
+ },
+ "9279e2e07587": {
+  "en": "First qualifying sale day",
+  "t": "第一个合格出售日"
+ },
+ "92887a929421": {
+  "en": "Some pages may later include labeled referral links to finance services. If you use one, the company may know you came from this site, and we may earn a fee.",
+  "t": "部分页面日后可能会加入有明确标注的金融服务推荐链接。如果你使用这些链接，对方公司可能会知道你来自本站，我们也可能因此获得佣金。"
+ },
+ "92891c040d2d": {
+  "en": "<label for=\"o2-bonus\">Annual bonus</label> <span class=\"hint\" id=\"o2-bonus-hint\">Expected cash bonus per year, in dollars</span> <input type=\"number\" id=\"o2-bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"19000\" aria-describedby=\"o2-bonus-hint\">",
+  "t": "<label for=\"o2-bonus\">年度奖金</label> <span class=\"hint\" id=\"o2-bonus-hint\">每年预计的现金奖金，以美元计</span> <input type=\"number\" id=\"o2-bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"19000\" aria-describedby=\"o2-bonus-hint\">"
+ },
+ "929a28d26142": {
+  "en": "Guides",
+  "t": "指南"
+ },
+ "929eab132dbd": {
+  "en": "Paid: $10 x 100 = $1,000. Value at exercise: $25 x 100 = $2,500.",
+  "t": "支付金额：$10 x 100 = $1,000。行权时价值：$25 x 100 = $2,500。"
+ },
+ "93137fd5d69d": {
+  "en": "D.C. legal holidays and Saturday/Sunday observance rules (D.C. Code 28-2701)",
+  "t": "哥伦比亚特区法定节假日及星期六、星期日补假规则（D.C. Code 28-2701）"
+ },
+ "932eeb1076c8": {
+  "en": "Monday",
+  "t": "星期一"
+ },
+ "939951e55734": {
+  "en": "Join the waitlist",
+  "t": "加入候补名单"
+ },
+ "939d60d94b21": {
+  "en": "Why your broker's basis can make you pay tax twice on the discount, and how to fix it on Form 8949.",
+  "t": "为什么券商的成本基础可能让你为折扣缴两次税，以及如何在 Form 8949 上更正。"
+ },
+ "93cd153f95f5": {
+  "en": "With a grant date of Jan 10, 2024 and exercise on Feb 1, 2026, the first qualifying sale day is Feb 2, 2027.",
+  "t": "授予日为 2024 年 1 月 10 日、于 2026 年 2 月 1 日行权，第一个合格出售日为 2027 年 2 月 2 日。"
+ },
+ "94004f98e7a1": {
+  "en": "This calculator uses no tax rates or IRS figures. It adds and divides the numbers you enter. Results are before tax.",
+  "t": "本计算器不使用任何税率或 IRS 数据，只对你输入的数字做加法和除法。结果为税前金额。"
+ },
+ "945b376f47ce": {
+  "en": "<label for=\"shares\">Shares sold</label> <input type=\"number\" id=\"shares\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"100\">",
+  "t": "<label for=\"shares\">卖出股数</label> <input type=\"number\" id=\"shares\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"100\">"
+ },
+ "94a9927ff078": {
+  "en": "This is general education, not tax advice. If your vests are large or your forms disagree, a CPA can confirm the numbers before you file.",
+  "t": "以上仅为一般性知识，不构成税务建议。如果归属金额较大或各表格数据不一致，可以在报税前请注册会计师确认。"
+ },
+ "956d24378155": {
+  "en": "Big Co year 1: $190,000 + $19,000 + $20,000 + $40,000 = $269,000. Years 2 to 4: $249,000 each.",
+  "t": "Big Co 第 1 年：$190,000 + $19,000 + $20,000 + $40,000 = $269,000。第 2 到 4 年：每年 $249,000。"
+ },
+ "95985ac90835": {
+  "en": "Labor Day",
+  "t": "劳动节"
+ },
+ "959b3dac956f": {
+  "en": "RSU tax calculator: is 22% withholding enough? | Vesting Math",
+  "t": "RSU 税务计算器：22% 的预扣够吗？ | Vesting Math"
+ },
+ "95e95619c895": {
+  "en": "Likely still owed when you file",
+  "t": "报税时可能仍需补缴"
+ },
+ "9624a0ab70f8": {
+  "en": "Short-term capital gain (or loss)",
+  "t": "短期资本利得（或损失）"
+ },
+ "962f0353bac8": {
+  "en": "You get one Form 3921 for each exercise, so two exercises in a year means two forms. Add up the adjustments from every form for the same tax year.",
+  "t": "每次行权你都会收到一份 Form 3921，所以一年内行权两次就会有两份表格。请把同一税务年度所有表格上的调整项加总。"
+ },
+ "96483355c89f": {
+  "en": "Some employers don't put qualifying sale income on your W-2. In that case you report it as wages yourself, and it still belongs in your basis.",
+  "t": "有些雇主不会把合格出售产生的收入列在你的 W-2 上。这种情况下，你需要自己将其作为工资申报，而且它同样要计入你的成本基础。"
+ },
+ "964d2c487b26": {
+  "en": "Value at exercise (box 4 x box 5)",
+  "t": "行权时价值（第 4 栏 x 第 5 栏）"
+ },
+ "9753f5654b86": {
+  "en": "Keep reading",
+  "t": "延伸阅读"
+ },
+ "97d72ca69f1c": {
+  "en": "You hold 100,000 of 10,000,000 fully diluted shares, so you own 1%.",
+  "t": "你在完全稀释后的 10,000,000 股中持有 100,000 股，即持股 1%。"
+ },
+ "97f6e31b5a17": {
+  "en": "New Year's Day (observed)",
+  "t": "元旦（补假）"
+ },
+ "9855bd1cbd7d": {
+  "en": "Independence Day",
+  "t": "独立日"
+ },
+ "985fb799a334": {
+  "en": "<a href=\"/blog/\">All guides on the blog</a>",
+  "t": "<a href=\"/blog/\">博客上的全部指南</a>"
+ },
+ "989d36235f10": {
+  "en": "When this policy changes, the date at the top changes with it.",
+  "t": "本政策如有变更，页面顶部的日期也会随之更新。"
+ },
+ "991856f2e488": {
+  "en": "Spread you could exercise before AMT",
+  "t": "触发 AMT 前可行使的价差"
+ },
+ "992cd0edc7d6": {
+  "en": "Exercising incentive stock options (ISOs) and holding the shares can trigger the alternative minimum tax (AMT). Estimate your 2026 federal AMT here.",
+  "t": "行使激励性股票期权（ISO）并持有股票，可能触发替代性最低税（AMT）。在这里估算你 2026 年的联邦 AMT。"
+ },
+ "99be1987e982": {
+  "en": "<a href=\"/blog/espp-tax-reporting-step-by-step.html\">ESPP tax reporting, step by step</a>",
+  "t": "<a href=\"/blog/espp-tax-reporting-step-by-step.html\">ESPP 报税分步指南</a>"
+ },
+ "99d3fd39a5e7": {
+  "en": "<strong>State tax:</strong> most states with an income tax treat it as wages as well.",
+  "t": "<strong>州税：</strong>大多数征收所得税的州也将其视为工资。"
+ },
+ "99e0ff0d3862": {
+  "en": "RSUs vs stock options in one line each",
+  "t": "RSU 与股票期权，一句话看区别"
+ },
+ "9a33c8e3e2e4": {
+  "en": "Federal income tax withheld at the flat rate",
+  "t": "按固定税率预扣的联邦所得税"
+ },
+ "9a6198c0b5d7": {
+  "en": "<a href=\"https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFR2b7577e2af5412b/section-1.422-1\" rel=\"nofollow\">Treasury regulation 26 CFR 1.422-1 (ISO employment requirement)</a>",
+  "t": "<a href=\"https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFR2b7577e2af5412b/section-1.422-1\" rel=\"nofollow\">美国财政部法规 26 CFR 1.422-1（ISO 雇佣要求）</a>"
+ },
+ "9ab3895883b5": {
+  "en": "Federal income tax only, tax year 2026, single or married filing jointly.",
+  "t": "仅计算联邦所得税，2026 税务年度，单身或夫妻合并申报。"
+ },
+ "9ac7ec930763": {
+  "en": "<strong>Qualifying sale.</strong> If you sell after both 2 years from the offering date and 1 year from the purchase date, the ordinary income is the lesser of the discount figured on the offering-date price and your actual gain. The rest is long-term capital gain. If you sell for less than you paid, there's no ordinary income at all.",
+  "t": "<strong>合格出售。</strong>如果你在认购起始日满 2 年且购买日满 1 年之后卖出，普通收入取按认购起始日股价计算的折扣与实际收益中较低者，其余为长期资本利得。如果售价低于你的买入价，则完全没有普通收入。"
+ },
+ "9adb73c47122": {
+  "en": "<a href=\"espp-calculator.html\" aria-current=\"page\">ESPP</a>",
+  "t": "<a href=\"espp-calculator.html\" aria-current=\"page\">ESPP</a>"
+ },
+ "9b4c21892f7c": {
+  "en": "You enter your own tax rates. The estimate is a simple rate times income, not a full return.",
+  "t": "税率由你自己输入。估算只是用税率乘以收入，不是完整的纳税申报。"
+ },
+ "9b82f3253f8a": {
+  "en": "<a href=\"/blog/\">Blog</a>",
+  "t": "<a href=\"/blog/\">博客</a>"
+ },
+ "9b954deea6d8": {
+  "en": "RSU stands for restricted stock unit. It's a promise from your employer to give you a set number of company shares later, once you meet the vesting schedule. Until then, you own nothing. Once a batch vests, the shares land in your brokerage account and they're yours to keep or sell.",
+  "t": "RSU 是 restricted stock unit（限制性股票单位）的缩写。它是雇主的一项承诺：在你满足归属计划后，日后给你一定数量的公司股票。在此之前，你什么也不拥有。每一批归属后，股票会进入你的券商账户，你可以保留或出售。"
+ },
+ "9bf0c7fd787d": {
+  "en": "Getting the grant isn't a tax event. What counts is the delivery of real shares.",
+  "t": "获得授予本身不是纳税事件。关键在于真正的股票交付。"
+ },
+ "9c414f5490f5": {
+  "en": "Stake value ignores liquidation preferences and the strike price of any options you hold.",
+  "t": "持股价值未考虑清算优先权以及你所持期权的行权价。"
+ },
+ "9c88ca38668d": {
+  "en": "What happens to your stock options when you leave a startup: the 90-day exercise window, why ISOs turn into NSOs, and how to price an exercise first.",
+  "t": "离开初创公司时你的股票期权会怎样：90 天行权窗口、ISO 为什么会变成 NSO，以及如何事先算好行权成本。"
+ },
+ "9d44b4a06c9f": {
+  "en": "Source: {link} (read {date}).",
+  "t": "来源：{link}（读取于 {date}）。"
+ },
+ "9d7b9dacff3b": {
+  "en": "It depends on the option type. An NSO exercise usually creates ordinary income on the spread, and an ISO exercise can create an AMT adjustment even though no regular tax is due at exercise.",
+  "t": "这取决于期权类型。NSO 行权通常会就价差产生普通收入；ISO 行权虽然当时不缴常规税，但可能产生 AMT 调整项。"
+ },
+ "9d7dce91b20c": {
+  "en": "{name} (observed)",
+  "t": "{name}（补假）"
+ },
+ "9d984158f22c": {
+  "en": "100 shares vest when the stock trades at $50. That's $5,000 of wages on your W-2.",
+  "t": "股价为 $50 时有 100 股归属。这就是你 W-2 上 $5,000 的工资。"
+ },
+ "9e2c1d50f982": {
+  "en": "<strong>ISO exercised in time:</strong> no regular income tax at exercise, but the spread counts toward the alternative minimum tax (AMT).",
+  "t": "<strong>按时行权的 ISO：</strong>行权时不缴常规所得税，但价差要计入替代性最低税（AMT）。"
+ },
+ "9f9813437193": {
+  "en": "2026 standard deduction: $16,100 single, $32,200 married filing jointly",
+  "t": "2026 年标准扣除额：单身 $16,100，夫妻合并申报 $32,200"
+ },
+ "9fbdc599176d": {
+  "en": "Total shares",
+  "t": "总股数"
+ },
+ "a039d0f64798": {
+  "en": "<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">ESPP cost basis on your 1099-B: how to avoid paying tax twice</a>",
+  "t": "<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">1099-B 上的 ESPP 成本基础：如何避免重复纳税</a>"
+ },
+ "a0522e439c04": {
+  "en": "<label for=\"strike\">Strike price per share</label> <input type=\"number\" id=\"strike\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"2\">",
+  "t": "<label for=\"strike\">每股行权价</label> <input type=\"number\" id=\"strike\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"2\">"
+ },
+ "a0981915992c": {
+  "en": "Vests every",
+  "t": "归属频率"
+ },
+ "a09dee846f45": {
+  "en": "<a href=\"83b-deadline.html\">83(b) deadline</a>",
+  "t": "<a href=\"83b-deadline.html\">83(b) 截止日</a>"
+ },
+ "a0a022ff0dcb": {
+  "en": "No raises, no refresh grants, and the bonus is paid in full every year.",
+  "t": "不考虑加薪和追加授予，且每年都足额发放奖金。"
+ },
+ "a0e4c691b334": {
+  "en": "<label for=\"income\">2026 wages</label> <input type=\"number\" id=\"income\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"200000\">",
+  "t": "<label for=\"income\">2026 年工资</label> <input type=\"number\" id=\"income\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"200000\">"
+ },
+ "a10bad840ed1": {
+  "en": "By <a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-23\">December 23, 2026</time>",
+  "t": "作者：<a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-23\">2026 年 12 月 23 日</time>"
+ },
+ "a113afc6662b": {
+  "en": "What each box on Form 3921 means after you exercise ISOs, and how boxes 3, 4 and 5 give your AMT adjustment and cost basis.",
+  "t": "行使 ISO 后 Form 3921 上每一栏的含义，以及如何用第 3、4、5 栏算出你的 AMT 调整项和成本基础。"
+ },
+ "a15e435c9663": {
+  "en": "Holiday",
+  "t": "节假日"
+ },
+ "a183267d32c6": {
+  "en": "What will exercising my stock options cost?",
+  "t": "行使我的股票期权要花多少钱？"
+ },
+ "a2f4cd355b54": {
+  "en": "When letting options expire is reasonable",
+  "t": "什么情况下让期权失效是合理的"
+ },
+ "a3014254198b": {
+  "en": "Sold then at $70: ordinary income ($40 - $34) x 100 = $600, long-term gain $3,000. Estimated tax $600 x 32% + $3,000 x 15% = <strong>$642</strong>, about $510 less, if the price holds.",
+  "t": "如果届时以 $70 卖出：普通收入 ($40 - $34) x 100 = $600，长期利得 $3,000。预估税款 $600 x 32% + $3,000 x 15% = <strong>$642</strong>，在股价不变的前提下约少缴 $510。"
+ },
+ "a3f92ec3ce0e": {
+  "en": "<a href=\"/offer-comparison.html\">Offer comparison</a>",
+  "t": "<a href=\"/offer-comparison.html\">Offer 对比</a>"
+ },
+ "a49d3b8e7d05": {
+  "en": "Disqualifying sale: estimated tax",
+  "t": "不合格出售：预估税款"
+ },
+ "a4d268992573": {
+  "en": "Estimated tax saved by waiting",
+  "t": "等待可节省的预估税款"
+ },
+ "a534abcf1b29": {
+  "en": "Is 22% withholding on RSUs enough?",
+  "t": "RSU 按 22% 预扣够吗？"
+ },
+ "a5c8dd7e5022": {
+  "en": "Your 2026 pay",
+  "t": "你的 2026 年薪酬"
+ },
+ "a5f168d8fbbc": {
+  "en": "<a href=\"rsu-withholding.html\" aria-current=\"page\">RSU withholding</a>",
+  "t": "<a href=\"rsu-withholding.html\" aria-current=\"page\">RSU 预扣税</a>"
+ },
+ "a70b0604f269": {
+  "en": "<a href=\"espp-calculator.html\">ESPP</a>",
+  "t": "<a href=\"espp-calculator.html\">ESPP</a>"
+ },
+ "a83a45cce267": {
+  "en": "Likely owed at filing",
+  "t": "报税时可能需补缴"
+ },
+ "a83ccb9e9fdc": {
+  "en": "Get Vesting Math Pro early",
+  "t": "抢先体验 Vesting Math Pro"
+ },
+ "a856039bad27": {
+  "en": "<strong>Enter your offering price, purchase price and sale price to see the ordinary income and capital gain for your sale.</strong>",
+  "t": "<strong>输入你的认购起始日价格、购买价和售价，即可看到这笔出售的普通收入和资本利得。</strong>"
+ },
+ "a89bfddeee7a": {
+  "en": "<a href=\"/index.html\">All calculators</a> &middot; <a href=\"/form-3921.html\">Form 3921 guide</a> &middot; <a href=\"/blog/\">Blog</a> &middot; <a href=\"/about.html\">About</a> &middot; <a href=\"/disclaimer.html\">Disclaimer</a> &middot; <a href=\"/privacy.html\">Privacy</a>",
+  "t": "<a href=\"/index.html\">全部计算器</a> &middot; <a href=\"/form-3921.html\">Form 3921 指南</a> &middot; <a href=\"/blog/\">博客</a> &middot; <a href=\"/about.html\">关于</a> &middot; <a href=\"/disclaimer.html\">免责声明</a> &middot; <a href=\"/privacy.html\">隐私政策</a>"
+ },
+ "a8aac187d56b": {
+  "en": "Stock options",
+  "t": "股票期权"
+ },
+ "a8c9d3a3b942": {
+  "en": "NSO: your employer uses the 22% flat rate and you have no other bonuses or RSU vests this year. Withholding on your salary covers the tax on your salary.",
+  "t": "NSO：雇主采用 22% 的固定税率，且你今年没有其他奖金或 RSU 归属。工资的预扣税足以覆盖工资部分的税款。"
+ },
+ "a92ee4d0da58": {
+  "en": "Strike price",
+  "t": "行权价"
+ },
+ "a96f88f6c2c9": {
+  "en": "The fix is to use the value on the vest date as your basis. On Form 8949, the IRS instructions let you report the correct basis with an adjustment when the 1099-B basis is wrong. Your equity portal or broker usually has a supplemental statement with the right figure. Our post on <a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">ESPP cost basis on the 1099-B</a> walks through the same kind of fix for ESPP shares.",
+  "t": "解决办法是以归属日的价值作为成本基础。根据 IRS 的说明，当 1099-B 上的成本基础有误时，你可以在 Form 8949 上通过调整申报正确的成本基础。股权管理平台或券商通常会提供载有正确数字的补充说明。我们关于<a href=\"/blog/espp-cost-basis-1099-b-double-taxed.html\">1099-B 上的 ESPP 成本基础</a>的文章讲解了 ESPP 股票的同类更正方法。"
+ },
+ "a97bc032f779": {
+  "en": "You paid (box 3 x box 5)",
+  "t": "你支付的金额（第 3 栏 x 第 5 栏）"
+ },
+ "a9a24e534f07": {
+  "en": "What changes for a qualifying sale",
+  "t": "合格出售有哪些不同"
+ },
+ "a9b8433f90ac": {
+  "en": "How do I report ESPP shares on my tax return?",
+  "t": "如何在纳税申报表上申报 ESPP 股票？"
+ },
+ "aa2b8e041be5": {
+  "en": "State taxes are not modeled. Some states, such as California, have their own AMT.",
+  "t": "未计入州税。有些州（例如加利福尼亚州）有自己的 AMT。"
+ },
+ "aab90db6bd76": {
+  "en": "<a class=\"chip\" href=\"index.html#calc-form\" aria-current=\"true\">I have ISOs</a> <a class=\"chip\" href=\"exercise-cost.html\">NSOs</a> <a class=\"chip\" href=\"rsu-withholding.html\">RSUs</a> <a class=\"chip\" href=\"espp-calculator.html\">ESPP</a> <a class=\"chip\" href=\"offer-comparison.html\">Comparing offers</a>",
+  "t": "<a class=\"chip\" href=\"index.html#calc-form\" aria-current=\"true\">我有 ISO</a> <a class=\"chip\" href=\"exercise-cost.html\">NSO</a> <a class=\"chip\" href=\"rsu-withholding.html\">RSU</a> <a class=\"chip\" href=\"espp-calculator.html\">ESPP</a> <a class=\"chip\" href=\"offer-comparison.html\">比较 offer</a>"
+ },
+ "ab809b02e719": {
+  "en": "Analytics is off for this browser.",
+  "t": "此浏览器已关闭分析统计。"
+ },
+ "ab81220b1d52": {
+  "en": "<label for=\"purchase-fmv\">Share price on the purchase date</label> <span class=\"hint\" id=\"purchase-fmv-hint\">Form 3922, box 4</span> <input type=\"number\" id=\"purchase-fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"60\" aria-describedby=\"purchase-fmv-hint\">",
+  "t": "<label for=\"purchase-fmv\">购买日股价</label> <span class=\"hint\" id=\"purchase-fmv-hint\">Form 3922 第 4 栏</span> <input type=\"number\" id=\"purchase-fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"60\" aria-describedby=\"purchase-fmv-hint\">"
+ },
+ "abb55560fc55": {
+  "en": "Pick your situation",
+  "t": "选择你的情况"
+ },
+ "abe68c804954": {
+  "en": "Yes, in most cases",
+  "t": "是，大多数情况下"
+ },
+ "ac1a6ada89ed": {
+  "en": "<label for=\"shares\">Shares to exercise</label> <input type=\"number\" id=\"shares\" inputmode=\"numeric\" min=\"0\" step=\"1\" value=\"10000\">",
+  "t": "<label for=\"shares\">拟行权股数</label> <input type=\"number\" id=\"shares\" inputmode=\"numeric\" min=\"0\" step=\"1\" value=\"10000\">"
+ },
+ "ac3ecb18b175": {
+  "en": "Stock option exercise cost calculator (2026) | Vesting Math",
+  "t": "股票期权行权成本计算器（2026） | Vesting Math"
+ },
+ "ac69efbca3e5": {
+  "en": "<label for=\"o2-name\">Name</label> <input type=\"text\" id=\"o2-name\" value=\"Big Co\" autocomplete=\"off\">",
+  "t": "<label for=\"o2-name\">名称</label> <input type=\"text\" id=\"o2-name\" value=\"Big Co\" autocomplete=\"off\">"
+ },
+ "acc31f784845": {
+  "en": "<strong>See the cash and tax cost of exercising before your window closes.</strong>",
+  "t": "<strong>在行权窗口关闭前，看看行权需要的现金和税款。</strong>"
+ },
+ "ad04f64d099a": {
+  "en": "<strong>Quick answer: What happens to my stock options when I leave a startup?</strong>",
+  "t": "<strong>快速解答：离开初创公司后，我的股票期权会怎样？</strong>"
+ },
+ "ad650a4ce01d": {
+  "en": "Pro is planned for people who want to save their scenarios and get a reminder before deadlines like an 83(b) filing or an option exercise window. Join the waitlist and we'll email you when it opens, plus the occasional new calculator. Unsubscribe anytime.",
+  "t": "Pro 面向希望保存计算情景、并在 83(b) 申报或期权行权窗口等截止日之前收到提醒的用户。加入候补名单，开放时我们会发邮件通知你，偶尔也会告诉你新上线的计算器。可随时退订。"
+ },
+ "ad8f93a18aa3": {
+  "en": "Vesting Math Pro is planned to save your scenarios and remind you before tax deadlines. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景和报税截止日前提醒的功能。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "adda0ccc386f": {
+  "en": "No guarantee",
+  "t": "不作任何保证"
+ },
+ "af9e20752ad1": {
+  "en": "The transfer date you enter is correct. Ask the company if you are unsure.",
+  "t": "你输入的转让日期准确无误。如不确定，请向公司确认。"
+ },
+ "afcfa66b88e6": {
+  "en": "Each calculator lists its assumptions. Real tax returns include items these calculators leave out, such as other deductions, credits, capital gains and prior-year AMT credits. Results are estimates and can be wrong for your situation.",
+  "t": "每个计算器都列出了各自的假设条件。真实的纳税申报还包括这些计算器未涵盖的项目，例如其他扣除项、抵免额、资本利得和以前年度的 AMT 抵免。结果仅为估算，可能并不适合你的具体情况。"
+ },
+ "b0150e8d105d": {
+  "en": "<label for=\"bonus\">Cash bonuses</label> <span class=\"hint\" id=\"bonus-hint\">Also withheld at the flat rate</span> <input type=\"number\" id=\"bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"0\" aria-describedby=\"bonus-hint\">",
+  "t": "<label for=\"bonus\">现金奖金</label> <span class=\"hint\" id=\"bonus-hint\">同样按固定税率预扣</span> <input type=\"number\" id=\"bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"0\" aria-describedby=\"bonus-hint\">"
+ },
+ "b035b8bb0cb3": {
+  "en": "Your options",
+  "t": "你的期权"
+ },
+ "b0bb158437c7": {
+  "en": "<strong>NSO, or an ISO exercised late:</strong> the spread (the share value minus your strike price) is ordinary income in the year you exercise.",
+  "t": "<strong>NSO，或逾期行权的 ISO：</strong>价差（股票价值减去行权价）在行权当年计为普通收入。"
+ },
+ "b0d53d6f1ef7": {
+  "en": "Step 4: check the W-2",
+  "t": "第 4 步：核对 W-2"
+ },
+ "b0f172d24bce": {
+  "en": "<a href=\"83b-deadline.html\" aria-current=\"page\">83(b) deadline</a>",
+  "t": "<a href=\"83b-deadline.html\" aria-current=\"page\">83(b) 截止日</a>"
+ },
+ "b10a21f20a97": {
+  "en": "Veterans Day",
+  "t": "退伍军人节"
+ },
+ "b11c31a2705f": {
+  "en": "Thanksgiving Day",
+  "t": "感恩节"
+ },
+ "b190f5445963": {
+  "en": "<a href=\"iso-amt.html\">ISO AMT estimator</a>",
+  "t": "<a href=\"iso-amt.html\">ISO AMT 估算器</a>"
+ },
+ "b1c24e20a402": {
+  "en": "Michael Jordan reviews the content before it is published.",
+  "t": "Michael Jordan 会在内容发布前进行审阅。"
+ },
+ "b1d0fbcc9193": {
+  "en": "Do I report anything in the year I buy ESPP shares?",
+  "t": "购买 ESPP 股票的那一年需要申报什么吗？"
+ },
+ "b1f0e6485340": {
+  "en": "Ordinary income: ($50 - $34) x 100",
+  "t": "普通收入：($50 - $34) x 100"
+ },
+ "b21c791ce0e0": {
+  "en": "ESPP tax reporting: a step-by-step filing guide | Vesting Math",
+  "t": "ESPP 报税：分步申报指南 | Vesting Math"
+ },
+ "b25928c69902": {
+  "en": "Total",
+  "t": "合计"
+ },
+ "b2964f7120bc": {
+  "en": "<strong>Stock options:</strong> you pay a strike price to buy, the tax depends on the option type, and they're worth nothing if the stock falls below the strike.",
+  "t": "<strong>股票期权：</strong>你需要支付行权价购买，税务处理取决于期权类型，股价跌破行权价时就一文不值。"
+ },
+ "b2a1d59c39b1": {
+  "en": "This calculator needs JavaScript. The <a href=\"iso-amt.html\">ISO AMT page</a> shows the math step by step.",
+  "t": "此计算器需要 JavaScript。<a href=\"iso-amt.html\">ISO AMT 页面</a>会逐步展示计算过程。"
+ },
+ "b2a464a48403": {
+  "en": "<label for=\"cg-rate\">Your long-term capital gains rate (%)</label> <span class=\"hint\" id=\"cg-rate-hint\">Federal rate on gains held over a year, plus state if you like</span> <input type=\"number\" id=\"cg-rate\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"15\" aria-describedby=\"cg-rate-hint\">",
+  "t": "<label for=\"cg-rate\">你的长期资本利得税率（%）</label> <span class=\"hint\" id=\"cg-rate-hint\">持有超过一年的利得适用的联邦税率；如有需要可加上州税率</span> <input type=\"number\" id=\"cg-rate\" inputmode=\"decimal\" min=\"0\" step=\"1\" value=\"15\" aria-describedby=\"cg-rate-hint\">"
+ },
+ "b2c5af803b55": {
+  "en": "If you hold the shares at least two years after the offering date and one year after purchase, the sale is qualifying. The IRS describes the ordinary income as the lesser of two amounts: the discount figured on the offering date price, or your actual gain over what you paid.",
+  "t": "如果你在认购起始日后持有股票至少两年、在购买后持有至少一年，这笔出售就属于合格出售。IRS 规定，此时的普通收入取以下两者中较低者：按认购起始日价格计算的折扣，或你相对于买入价的实际收益。"
+ },
+ "b463463ebab2": {
+  "en": "Restricted stock units are one of the most common ways tech companies pay people in stock. Here is what an RSU is, when the tax hits, and the two places people most often get it wrong.",
+  "t": "限制性股票单位是科技公司用股票支付薪酬最常见的方式之一。下面讲解什么是 RSU、何时需要纳税，以及人们最常出错的两个地方。"
+ },
+ "b543437ef7e1": {
+  "en": "An 83(b) election must reach the IRS no later than 30 days after you receive restricted stock or early-exercise options. Miss it and you cannot fix it. Find your last day here.",
+  "t": "83(b) 选择申报必须在你获得限制性股票或提前行权的期权后 30 天内送达 IRS。一旦错过，无法补救。在这里查出你的最后期限。"
+ },
+ "b545861f07d5": {
+  "en": "Adjusted cost basis to report",
+  "t": "应申报的调整后成本基础"
+ },
+ "b57ac39438c7": {
+  "en": "<label for=\"o3-bonus\">Annual bonus</label> <span class=\"hint\" id=\"o3-bonus-hint\">Expected cash bonus per year, in dollars</span> <input type=\"number\" id=\"o3-bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\" aria-describedby=\"o3-bonus-hint\">",
+  "t": "<label for=\"o3-bonus\">年度奖金</label> <span class=\"hint\" id=\"o3-bonus-hint\">每年预计的现金奖金，以美元计</span> <input type=\"number\" id=\"o3-bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\" aria-describedby=\"o3-bonus-hint\">"
+ },
+ "b61c822787d8": {
+  "en": "<a href=\"/blog/leaving-a-startup-stock-options-90-day-window.html\">Leaving a startup with stock options: the 90-day window explained</a>",
+  "t": "<a href=\"/blog/leaving-a-startup-stock-options-90-day-window.html\">带着股票期权离开初创公司：90 天行权窗口详解</a>"
+ },
+ "b68c4ebfa173": {
+  "en": "The site is written for adults and does not knowingly collect personal information from children.",
+  "t": "本站面向成年人，不会在知情的情况下收集儿童的个人信息。"
+ },
+ "b719fbca042a": {
+  "en": "<label for=\"r2-post\">Post-money valuation (optional)</label> <span class=\"hint\" id=\"r2-post-hint\">Company value right after the round, in dollars</span> <input type=\"number\" id=\"r2-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"50000000\" aria-describedby=\"r2-post-hint\">",
+  "t": "<label for=\"r2-post\">投后估值（可选）</label> <span class=\"hint\" id=\"r2-post-hint\">本轮融资刚结束时的公司价值，以美元计</span> <input type=\"number\" id=\"r2-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"50000000\" aria-describedby=\"r2-post-hint\">"
+ },
+ "b730ccd14feb": {
+  "en": "Memorial Day",
+  "t": "阵亡将士纪念日"
+ },
+ "b7a7e46124ca": {
+  "en": "<a href=\"https://www.irs.gov/publications/p15\" rel=\"nofollow\">IRS, Publication 15 (Circular E), Employer's Tax Guide: supplemental wage withholding</a>",
+  "t": "<a href=\"https://www.irs.gov/publications/p15\" rel=\"nofollow\">IRS，Publication 15（Circular E）雇主税务指南：补充工资预扣</a>"
+ },
+ "b7bba9fd0f38": {
+  "en": "Option type must be \"nso\" or \"iso\".",
+  "t": "期权类型必须是“nso”或“iso”。"
+ },
+ "b7efc14e5132": {
+  "en": "What is an RSU, and how are RSUs taxed?",
+  "t": "什么是 RSU？RSU 如何征税？"
+ },
+ "b827f77528c0": {
+  "en": "83(b) election deadline calculator | Vesting Math",
+  "t": "83(b) 选择申报截止日计算器 | Vesting Math"
+ },
+ "b8a36101c1c9": {
+  "en": "As ISOs: $20,000 at exercise, nothing withheld, and an estimated $17,440 of AMT due when you file.",
+  "t": "如果是 ISO：行权时支付 $20,000，不预扣任何税款，报税时预计需缴 $17,440 的 AMT。"
+ },
+ "b99aec4228c3": {
+  "en": "This is general education, not tax advice. If your numbers are large or your forms disagree, a CPA can confirm the right basis before you file.",
+  "t": "以上仅为一般性知识，不构成税务建议。如果涉及金额较大或各表格数据不一致，可以在报税前请注册会计师确认正确的成本基础。"
+ },
+ "ba31f84e5532": {
+  "en": "A worked example",
+  "t": "举个例子"
+ },
+ "bb7dcc5f861e": {
+  "en": "Option type",
+  "t": "期权类型"
+ },
+ "bba4bd58e93c": {
+  "en": "You mail the signed election (IRS Form 15620 or your own statement) to the IRS office where you file your return, and give a copy to your employer or the company. Do not wait for the last day. Many advisers suggest sending it by USPS certified mail with a dated receipt and keeping a copy.",
+  "t": "你需要把签好字的选择申报书（IRS Form 15620 或你自己写的声明）寄到你报税所对应的 IRS 办公室，并将一份副本交给你的雇主或公司。不要拖到最后一天。许多顾问建议通过 USPS 挂号信（certified mail）寄出，取得带日期的回执，并自留一份副本。"
+ },
+ "bc5dd045b862": {
+  "en": "Sunday",
+  "t": "星期日"
+ },
+ "bce10f51ea80": {
+  "en": "<label for=\"grant-date\">Offering (grant) date</label> <span class=\"hint\" id=\"grant-date-hint\">First day of the offering period</span> <input type=\"date\" id=\"grant-date\" value=\"2025-01-02\" aria-describedby=\"grant-date-hint\">",
+  "t": "<label for=\"grant-date\">认购起始日（授予日）</label> <span class=\"hint\" id=\"grant-date-hint\">认购期的第一天</span> <input type=\"date\" id=\"grant-date\" value=\"2025-01-02\" aria-describedby=\"grant-date-hint\">"
+ },
+ "bce3113d3236": {
+  "en": "<strong>Adding the full discount on a qualifying sale.</strong> Only the ordinary income amount goes into basis, which can be smaller than the discount you saw at purchase.",
+  "t": "<strong>合格出售时加上全部折扣。</strong>只有普通收入金额才计入成本基础，它可能小于你购买时看到的折扣。"
+ },
+ "bd135b9ae3e0": {
+  "en": "<a href=\"offer-comparison.html\">Offer comparison</a>",
+  "t": "<a href=\"offer-comparison.html\">Offer 对比</a>"
+ },
+ "bd2d76e3d3a0": {
+  "en": "As NSOs, that $50,000 is ordinary income for the year. As ISOs exercised in time, it's a $50,000 AMT adjustment, which may or may not create AMT depending on the rest of your income. Our <a href=\"/exercise-cost.html\">exercise cost calculator</a> totals the cash and tax for both cases, and the <a href=\"/iso-amt.html\">ISO AMT estimator</a> shows how much of an ISO exercise you could make before AMT starts.",
+  "t": "如果是 NSO，这 $50,000 就是当年的普通收入。如果是按时行权的 ISO，它就是一笔 $50,000 的 AMT 调整项，是否会产生 AMT 取决于你的其他收入。我们的<a href=\"/exercise-cost.html\">行权成本计算器</a>会汇总两种情况下的现金和税款，<a href=\"/iso-amt.html\">ISO AMT 估算器</a>则显示你在触发 AMT 之前最多可以行权多少 ISO。"
+ },
+ "be2dc1790989": {
+  "en": "Each year you pay the higher of two numbers: your regular income tax, or your tentative minimum tax. The tentative minimum tax is 26% (then 28% above a breakpoint) of your AMT income minus an exemption. The exemption shrinks as AMT income rises. The difference, if any, is your AMT.",
+  "t": "每年你要缴纳两个数字中较高的那个：常规所得税，或暂定最低税。暂定最低税等于 AMT 收入减去豁免额后的 26%（超过某个分界点的部分为 28%）。豁免额会随 AMT 收入增加而减少。两者的差额（如有）就是你的 AMT。"
+ },
+ "be4fb9b23849": {
+  "en": "Box 2 (exercise date) can't be before box 1 (grant date).",
+  "t": "第 2 栏（行权日期）不能早于第 1 栏（授予日期）。"
+ },
+ "be549d9b231a": {
+  "en": "Lookback",
+  "t": "回溯条款（lookback）"
+ },
+ "be5f4e50d878": {
+  "en": "What if I sold at a loss?",
+  "t": "如果我是亏本卖出的呢？"
+ },
+ "be997e653767": {
+  "en": "If the gap is large, you may want to raise withholding on your W-4 or make estimated tax payments during the year, since the IRS can charge a penalty for underpaying. IRS Publication 505 explains the rules.",
+  "t": "如果缺口较大，你可以考虑在 W-4 上提高预扣额，或在年内缴纳预估税，因为少缴税款可能会被 IRS 罚款。IRS Publication 505 对相关规则有详细说明。"
+ },
+ "beb68961d42c": {
+  "en": "Vesting Math Pro is planned to save your scenarios and remind you when a qualifying sale date comes up. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景的功能，并在合格出售日临近时提醒你。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "befb3fe9143e": {
+  "en": "83(b) election deadline calculator",
+  "t": "83(b) 选择申报截止日计算器"
+ },
+ "bf1ba2fe0b77": {
+  "en": "<label for=\"r1-post\">Post-money valuation (optional)</label> <span class=\"hint\" id=\"r1-post-hint\">Company value right after the round, in dollars</span> <input type=\"number\" id=\"r1-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"12000000\" aria-describedby=\"r1-post-hint\">",
+  "t": "<label for=\"r1-post\">投后估值（可选）</label> <span class=\"hint\" id=\"r1-post-hint\">本轮融资刚结束时的公司价值，以美元计</span> <input type=\"number\" id=\"r1-post\" inputmode=\"decimal\" min=\"0\" step=\"100000\" value=\"12000000\" aria-describedby=\"r1-post-hint\">"
+ },
+ "bf3234d27816": {
+  "en": "Your shares cannot be more than total shares.",
+  "t": "你的股数不能超过总股数。"
+ },
+ "bf3471c966c6": {
+  "en": "Not always",
+  "t": "不一定"
+ },
+ "bf5d30ab7551": {
+  "en": "Correct basis: $3,400 + $1,600",
+  "t": "正确的成本基础：$3,400 + $1,600"
+ },
+ "c02265f0df9f": {
+  "en": "You take the standard deduction and have no other income, deductions or credits.",
+  "t": "你采用标准扣除额，没有其他收入、扣除项或抵免。"
+ },
+ "c0feeb33d4c7": {
+  "en": "Sold ESPP shares? How to report the sale on your tax return: which forms you need, qualifying vs disqualifying sales, the W-2 income, and Form 8949.",
+  "t": "卖出了 ESPP 股票？本文讲解如何在纳税申报表上申报这笔出售：需要哪些表格、合格与不合格出售的区别、W-2 上的收入，以及 Form 8949 的填写。"
+ },
+ "c1c852c09fea": {
+  "en": "Startup dilution calculator",
+  "t": "初创公司股权稀释计算器"
+ },
+ "c25811fbda75": {
+  "en": "Line up to three offers side by side over four years, with salary, bonus and equity vesting with a cliff.",
+  "t": "把最多三份 offer 按四年并排比较，包括工资、奖金以及带等待期的股权归属。"
+ },
+ "c2bc2ea1a0a0": {
+  "en": "The IRS treats RSU vests and bonuses as supplemental wages. Most employers withhold federal income tax on them at a flat 22%. Once your supplemental wages for the year pass $1 million, the rate on the excess is 37%.",
+  "t": "IRS 将 RSU 归属和奖金视为补充工资。大多数雇主按固定 22% 对其预扣联邦所得税。当年补充工资超过 $1 million 后，超出部分的税率为 37%。"
+ },
+ "c3127878d4a8": {
+  "en": "Regular federal income tax",
+  "t": "常规联邦所得税"
+ },
+ "c38aee35140e": {
+  "en": "<label for=\"o3-salary\">Base salary per year</label> <input type=\"number\" id=\"o3-salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\">",
+  "t": "<label for=\"o3-salary\">每年基本工资</label> <input type=\"number\" id=\"o3-salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"\">"
+ },
+ "c47f6e670c0a": {
+  "en": "Cost basis for regular tax",
+  "t": "常规税下的成本基础"
+ },
+ "c4b58ca4699d": {
+  "en": "Your grant paperwork says which",
+  "t": "你的授予文件上会注明"
+ },
+ "c516c85adf95": {
+  "en": "<label for=\"o2-cliff\">Cliff (months)</label> <span class=\"hint\" id=\"o2-cliff-hint\">0 for no cliff</span> <input type=\"number\" id=\"o2-cliff\" inputmode=\"numeric\" min=\"0\" max=\"48\" step=\"1\" value=\"0\" aria-describedby=\"o2-cliff-hint\">",
+  "t": "<label for=\"o2-cliff\">等待期（月）</label> <span class=\"hint\" id=\"o2-cliff-hint\">没有等待期则填 0</span> <input type=\"number\" id=\"o2-cliff\" inputmode=\"numeric\" min=\"0\" max=\"48\" step=\"1\" value=\"0\" aria-describedby=\"o2-cliff-hint\">"
+ },
+ "c5d4bdf17f74": {
+  "en": "<label for=\"r1-name\">Round name</label> <input type=\"text\" id=\"r1-name\" value=\"Seed\" autocomplete=\"off\">",
+  "t": "<label for=\"r1-name\">轮次名称</label> <input type=\"text\" id=\"r1-name\" value=\"Seed\" autocomplete=\"off\">"
+ },
+ "c618a3a5ba30": {
+  "en": "Disqualifying sale",
+  "t": "不合格出售"
+ },
+ "c654d078f724": {
+  "en": "Paper value of your stake",
+  "t": "你所持股份的账面价值"
+ },
+ "c6f89e344a55": {
+  "en": "Likely over-withheld (refund)",
+  "t": "可能多预扣（可退税）"
+ },
+ "c72374cbe96b": {
+  "en": "Job offer comparison calculator",
+  "t": "工作 offer 对比计算器"
+ },
+ "c77fb0b4122a": {
+  "en": "Total cash, now and at filing",
+  "t": "所需现金总额（现在及报税时）"
+ },
+ "c7c2ecaadbfc": {
+  "en": "<a href=\"https://www.irs.gov/taxtopics/tc427\" rel=\"nofollow\">IRS, Topic no. 427, Stock options</a>",
+  "t": "<a href=\"https://www.irs.gov/taxtopics/tc427\" rel=\"nofollow\">IRS，第 427 号税务主题：股票期权</a>"
+ },
+ "c7ebbb292251": {
+  "en": "Eight months later you sell all 100 shares at $60, for $6,000. That's a disqualifying sale, because you held the shares less than a year after purchase.",
+  "t": "八个月后，你以每股 $60 卖出全部 100 股，得款 $6,000。这属于不合格出售，因为你在购买后持有不足一年。"
+ },
+ "c8ccacee1e4d": {
+  "en": "Startup: $170,000 salary, $240,000 grant over 4 years with a 1-year cliff, monthly vesting. Big Co: $190,000 salary, $19,000 bonus, $20,000 signing bonus, $160,000 grant over 4 years, no cliff, quarterly vesting.",
+  "t": "Startup：工资 $170,000，$240,000 的股权授予分 4 年归属，等待期 1 年，按月归属。Big Co：工资 $190,000，奖金 $19,000，签约奖金 $20,000，$160,000 的股权授予分 4 年归属，无等待期，按季度归属。"
+ },
+ "c931aaa2cc80": {
+  "en": "Compare up to three job offers over four years: salary, bonus, signing bonus and equity with vesting and cliff.",
+  "t": "按四年比较最多三份工作 offer：工资、奖金、签约奖金，以及带归属期和等待期的股权。"
+ },
+ "c94d3175a656": {
+  "en": "Email address",
+  "t": "电子邮箱"
+ },
+ "c9d838a3c23b": {
+  "en": "Find the last day to file a section 83(b) election: 30 days after the transfer, moved past weekends and legal holidays.",
+  "t": "查出提交 83(b) 选择申报的最后一天：股票转让后 30 天，如遇周末或法定节假日则顺延至下一个工作日。"
+ },
+ "ca30f5e8ee9a": {
+  "en": "<label for=\"r3-name\">Round name</label> <input type=\"text\" id=\"r3-name\" value=\"Series B\" autocomplete=\"off\">",
+  "t": "<label for=\"r3-name\">轮次名称</label> <input type=\"text\" id=\"r3-name\" value=\"Series B\" autocomplete=\"off\">"
+ },
+ "ca499f0f1798": {
+  "en": "Plain-English explainers on stock options, RSUs, ESPP and startup equity taxes, each paired with a free calculator that does the math.",
+  "t": "用通俗易懂的语言讲解股票期权、RSU、ESPP 和初创公司股权的税务问题，每篇文章都配有一个帮你算账的免费计算器。"
+ },
+ "ca6d0e3aaa7d": {
+  "en": "Stage",
+  "t": "阶段"
+ },
+ "ca873c405e4a": {
+  "en": "<strong>Disqualifying sale.</strong> If you sell before the holding period ends, the ordinary income is the share price on the purchase date minus what you paid. That amount usually shows up on your W-2. Anything above or below the purchase-date price is a capital gain or loss, short-term unless you held more than a year.",
+  "t": "<strong>不合格出售。</strong>如果你在持有期结束前卖出，普通收入等于购买日股价减去你支付的价格。这笔金额通常会出现在你的 W-2 上。高于或低于购买日股价的部分为资本利得或损失，除非持有超过一年，否则属于短期。"
+ },
+ "cbbda8f3bbc8": {
+  "en": "Your broker reports the sale on Form 1099-B. The IRS instructions for Form 8949 say that for options granted after 2013, the basis on the 1099-B won't reflect any amount you included in income. An ESPP purchase right counts here, so the broker shows only what you paid.",
+  "t": "券商会在 Form 1099-B 上申报这笔出售。IRS 的 Form 8949 填表说明指出，对于 2013 年之后授予的期权，1099-B 上的成本基础不会反映你已计入收入的任何金额。ESPP 购买权也属于此类，因此券商只列出你实际支付的金额。"
+ },
+ "cbf73e3825cd": {
+  "en": "Filing status",
+  "t": "申报身份"
+ },
+ "cc29e790ffb1": {
+  "en": "Can I make an 83(b) election on RSUs?",
+  "t": "RSU 可以做 83(b) 选择申报吗？"
+ },
+ "cc6019030ff3": {
+  "en": "When you sell RSU shares, your broker sends a Form 1099-B. For shares that came from a vest, the basis on that form is sometimes blank or zero. If you enter it as is, you pay tax on the full sale price, even though most of it was already taxed as wages.",
+  "t": "卖出 RSU 股票时，券商会寄给你 Form 1099-B。对于归属所得的股票，这份表格上的成本基础有时是空白或零。如果原样填写，你就要按全部售价纳税，尽管其中大部分已经作为工资缴过税了。"
+ },
+ "ccf3572bc66a": {
+  "en": "AMT adjustment for {year} (Form 6251, line 2i)",
+  "t": "{year} 年的 AMT 调整项（Form 6251 第 2i 行）"
+ },
+ "cd06b4fac117": {
+  "en": "Long-term capital gain (or loss)",
+  "t": "长期资本利得（或损失）"
+ },
+ "cd0861a3f24f": {
+  "en": "A section 423 plan. Plans that aren't qualified are taxed like RSUs or nonstatutory options.",
+  "t": "适用于 Section 423 计划。非合格计划按 RSU 或非法定期权的方式征税。"
+ },
+ "cd134c6c4673": {
+  "en": "Want a reminder before tax time?",
+  "t": "想在报税季前收到提醒吗？"
+ },
+ "cdf151e8522c": {
+  "en": "AMT income",
+  "t": "AMT 收入"
+ },
+ "ce0194a66dba": {
+  "en": "<label for=\"fmv\">Current share value (409A or market price)</label> <input type=\"number\" id=\"fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"12\">",
+  "t": "<label for=\"fmv\">当前每股价值（409A 或市场价格）</label> <input type=\"number\" id=\"fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"12\">"
+ },
+ "ce12f42aef9d": {
+  "en": "Your Form 3921",
+  "t": "你的 Form 3921"
+ },
+ "ce97a52a8f84": {
+  "en": "Vesting Math Pro is planned to save your scenarios so you can update them after each round. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划提供保存计算情景的功能，方便你在每轮融资后更新。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "cec4bf18d6dc": {
+  "en": "Offer 3 (optional)",
+  "t": "Offer 3（可选）"
+ },
+ "cf34ad2a3415": {
+  "en": "<a href=\"form-3921.html\">Form 3921, box by box</a>",
+  "t": "<a href=\"form-3921.html\">Form 3921 逐栏详解</a>"
+ },
+ "cf63903f1cbc": {
+  "en": "<td>${esc(tName(h.name))}</td>",
+  "t": "<td>${esc(tName(h.name))}</td>"
+ },
+ "cffa50a32cb1": {
+  "en": " and ",
+  "t": " 和 "
+ },
+ "d033ffb953ab": {
+  "en": "Medicare withheld",
+  "t": "预扣的医疗保险税"
+ },
+ "d05ea4d11968": {
+  "en": "<label for=\"o1-name\">Name</label> <input type=\"text\" id=\"o1-name\" value=\"Startup\" autocomplete=\"off\">",
+  "t": "<label for=\"o1-name\">名称</label> <input type=\"text\" id=\"o1-name\" value=\"Startup\" autocomplete=\"off\">"
+ },
+ "d062d9190984": {
+  "en": "Which code do I use on Form 8949?",
+  "t": "Form 8949 上该用哪个代码？"
+ },
+ "d166e844a3f3": {
+  "en": "Friday",
+  "t": "星期五"
+ },
+ "d167e9a509be": {
+  "en": "Worked example",
+  "t": "计算示例"
+ },
+ "d1a327e1cb90": {
+  "en": "<label for=\"o1-salary\">Base salary per year</label> <input type=\"number\" id=\"o1-salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"170000\">",
+  "t": "<label for=\"o1-salary\">每年基本工资</label> <input type=\"number\" id=\"o1-salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"170000\">"
+ },
+ "d1c514fa9e23": {
+  "en": "ESPP tax calculator: qualifying vs disqualifying sale",
+  "t": "ESPP 税务计算器：合格出售与不合格出售"
+ },
+ "d1cd462a1593": {
+  "en": "Withheld on the RSUs: 22% x $150,000 = $33,000.",
+  "t": "RSU 预扣：22% x $150,000 = $33,000。"
+ },
+ "d273d64841ae": {
+  "en": "Turn analytics off",
+  "t": "关闭分析统计"
+ },
+ "d2c134b45996": {
+  "en": "ESPP cost basis on your 1099-B: how to avoid paying tax twice",
+  "t": "1099-B 上的 ESPP 成本基础：如何避免重复纳税"
+ },
+ "d35556b883ca": {
+  "en": "Want a reminder when your sale qualifies?",
+  "t": "想在出售符合合格条件时收到提醒吗？"
+ },
+ "d3640e4c622d": {
+  "en": "Status: draft. Not yet reviewed by a CPA or tax attorney.",
+  "t": "状态：草稿。尚未经过注册会计师或税务律师审核。"
+ },
+ "d3e2d1f90888": {
+  "en": "Convertible notes and SAFEs that convert in a round are counted inside the investor percentage.",
+  "t": "在融资轮中转股的可转换票据和 SAFE 计入投资人比例。"
+ },
+ "d43a374e2375": {
+  "en": "Any figure that could not be confirmed on an official page is marked TODO-VERIFY on the page where it is used.",
+  "t": "凡是无法在官方页面上确认的数据，在用到它的页面上都标有 TODO-VERIFY。"
+ },
+ "d476b7a5442c": {
+  "en": "Do I have to exercise all my options?",
+  "t": "我必须行使全部期权吗？"
+ },
+ "d491899fdbfd": {
+  "en": "<a href=\"dilution.html\">Startup dilution calculator</a>",
+  "t": "<a href=\"dilution.html\">初创公司股权稀释计算器</a>"
+ },
+ "d49c0c305fcb": {
+  "en": "Find deadline",
+  "t": "查询截止日"
+ },
+ "d49f6f7512b1": {
+  "en": "<strong>Work out the ordinary income for each lot.</strong> For a disqualifying sale it's the price on the purchase date minus what you paid, times the shares. Many brokers print an \"adjusted cost basis\" on the supplemental statement, which you can check against your own math.",
+  "t": "<strong>算出每批股票的普通收入。</strong>对于不合格出售，它等于购买日价格减去你支付的价格，再乘以股数。很多券商会在补充说明上列出“调整后成本基础”（adjusted cost basis），你可以用它核对自己的计算。"
+ },
+ "d534dcf3c064": {
+  "en": "Offer 1",
+  "t": "Offer 1"
+ },
+ "d574d57170a0": {
+  "en": "<strong>Price a few scenarios.</strong> All, half, and none. Compare the cash and tax with what you can afford to lose if the company never sells.",
+  "t": "<strong>测算几种情景。</strong>全部行权、行权一半、完全不行权。把所需现金和税款，与公司万一始终没被收购或上市时你能承受的损失进行比较。"
+ },
+ "d73d9dc78b4e": {
+  "en": "Social Security and Medicare are withheld separately and are not included. The Additional Medicare Tax is not included.",
+  "t": "社会保障税和医疗保险税单独预扣，不包括在内。额外医疗保险税也不包括在内。"
+ },
+ "d75f0f7ac58b": {
+  "en": "Who writes Vesting Math, how AI was used to build it, and its review status.",
+  "t": "Vesting Math 由谁撰写、如何借助 AI 搭建，以及目前的审核状态。"
+ },
+ "d775c322afa5": {
+  "en": "The $100,000 spread adds $29,200 of federal income tax, so about $7,200 more is due when you file.",
+  "t": "这 $100,000 的价差会增加 $29,200 的联邦所得税，所以报税时还要再补缴约 $7,200。"
+ },
+ "d880fbffb597": {
+  "en": "Qualifying sale",
+  "t": "合格出售"
+ },
+ "d8a29e3cc29e": {
+  "en": "A sale counts as qualifying only after both 2 years from box 1 and 1 year from box 2. Then the whole gain over box 3 is a long-term capital gain. Sell earlier and the spread at exercise becomes ordinary income in the year you sell.",
+  "t": "只有在距第 1 栏日期满 2 年且距第 2 栏日期满 1 年之后卖出，才算合格出售。此时超出第 3 栏的全部收益都是长期资本利得。提前卖出的话，行权时的价差就在出售当年计为普通收入。"
+ },
+ "d96972880e54": {
+  "en": "Say your plan gives a 15% discount on the lower of two prices: the price on the offering date and the price on the purchase date.",
+  "t": "假设你的计划按两个价格中较低的那个给予 15% 的折扣：认购起始日价格和购买日价格。"
+ },
+ "d9c7a2139298": {
+  "en": "This guide covers qualified plans under Section 423 of the tax code, which is what most public companies offer. If your plan documents call it a nonqualified ESPP, the discount is usually taxed when you buy, and the steps below differ.",
+  "t": "本指南适用于税法 Section 423 下的合格计划，大多数上市公司提供的都是这种。如果你的计划文件称其为非合格 ESPP，折扣通常在购买时就要纳税，下面的步骤也会有所不同。"
+ },
+ "da0f5708b97e": {
+  "en": "<label for=\"o2-signing\">Signing bonus</label> <span class=\"hint\" id=\"o2-signing-hint\">Paid in year 1</span> <input type=\"number\" id=\"o2-signing\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"20000\" aria-describedby=\"o2-signing-hint\">",
+  "t": "<label for=\"o2-signing\">签约奖金</label> <span class=\"hint\" id=\"o2-signing-hint\">第 1 年发放</span> <input type=\"number\" id=\"o2-signing\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"20000\" aria-describedby=\"o2-signing-hint\">"
+ },
+ "da6f4aeb8bb7": {
+  "en": "One-off closures, such as a day the President names as a holiday, are not modeled.",
+  "t": "临时性的放假（例如总统宣布的放假日）未纳入计算。"
+ },
+ "daa55477f91f": {
+  "en": "How to fix it on Form 8949",
+  "t": "如何在 Form 8949 上更正"
+ },
+ "db5a249d66ca": {
+  "en": "Cookie choice",
+  "t": "Cookie 设置"
+ },
+ "dba6feff2f60": {
+  "en": "How AI was used to build it",
+  "t": "如何借助 AI 搭建"
+ },
+ "dbbd5280272a": {
+  "en": "Estimated tax",
+  "t": "预估税款"
+ },
+ "dcc6a06505c4": {
+  "en": "If you wait until {date} and sell at the same price",
+  "t": "如果你等到 {date} 再以相同价格卖出"
+ },
+ "dcd58a74d8a7": {
+  "en": "No. Form 3922 is for your records. It gives the dates and prices you need to figure your ordinary income and cost basis.",
+  "t": "不需要。Form 3922 供你留档备查。它提供计算普通收入和成本基础所需的日期和价格。"
+ },
+ "dcf75191c585": {
+  "en": "Children",
+  "t": "儿童"
+ },
+ "dd1186892a2f": {
+  "en": "Single",
+  "t": "单身"
+ },
+ "dd42b2bc83a0": {
+  "en": "Figures pending review by a CPA. Not tax advice.",
+  "t": "数据尚待注册会计师审核。不构成税务建议。"
+ },
+ "df09e45cbe0c": {
+  "en": "Disclaimer | Vesting Math",
+  "t": "免责声明 | Vesting Math"
+ },
+ "df44ab932272": {
+  "en": "<strong>Social Security and Medicare:</strong> these apply too, just as they do on your salary.",
+  "t": "<strong>社会保障税和医疗保险税：</strong>同样适用，和你的工资一样。"
+ },
+ "dfd58d753627": {
+  "en": "Married filing jointly",
+  "t": "夫妻合并申报"
+ },
+ "e05b2b8749a2": {
+  "en": "Bought shares through an ESPP instead? Your company sends Form 3922. The <a href=\"espp-calculator.html\">ESPP tax calculator</a> uses its boxes.",
+  "t": "你是通过 ESPP 购买的股票？公司会寄给你 Form 3922。<a href=\"espp-calculator.html\">ESPP 税务计算器</a>用的就是它上面的各栏。"
+ },
+ "e06786920658": {
+  "en": "2026 AMT exemption phase-out starts at $500,000 single, $1,000,000 married filing jointly",
+  "t": "2026 年 AMT 豁免额递减起点：单身 $500,000，夫妻合并申报 $1,000,000"
+ },
+ "e07ebd0f6091": {
+  "en": "Strike cost",
+  "t": "行权价成本"
+ },
+ "e28853993d39": {
+  "en": "Columbus Day / Indigenous Peoples' Day",
+  "t": "哥伦布日 / 原住民日"
+ },
+ "e2a85c23fa2f": {
+  "en": "Employers generally don't withhold income tax on ESPP income from a qualified plan. A large sale can leave you owing when you file, so it's worth running the numbers before April.",
+  "t": "对于合格计划下的 ESPP 收入，雇主一般不会预扣所得税。一笔大额出售可能让你在报税时需要补税，所以最好在 4 月之前先算一算。"
+ },
+ "e2b0b39f14bb": {
+  "en": "<label for=\"sale-date\">Sale date</label> <input type=\"date\" id=\"sale-date\" value=\"2026-03-02\">",
+  "t": "<label for=\"sale-date\">出售日期</label> <input type=\"date\" id=\"sale-date\" value=\"2026-03-02\">"
+ },
+ "e3049ad142c8": {
+  "en": "Price on the purchase date: $50",
+  "t": "购买日价格：$50"
+ },
+ "e30b02382d69": {
+  "en": "Ordinary income",
+  "t": "普通收入"
+ },
+ "e326150c28e3": {
+  "en": "How vesting works",
+  "t": "归属如何运作"
+ },
+ "e3313bafaeb2": {
+  "en": "<label for=\"o1-cliff\">Cliff (months)</label> <span class=\"hint\" id=\"o1-cliff-hint\">0 for no cliff</span> <input type=\"number\" id=\"o1-cliff\" inputmode=\"numeric\" min=\"0\" max=\"48\" step=\"1\" value=\"12\" aria-describedby=\"o1-cliff-hint\">",
+  "t": "<label for=\"o1-cliff\">等待期（月）</label> <span class=\"hint\" id=\"o1-cliff-hint\">没有等待期则填 0</span> <input type=\"number\" id=\"o1-cliff\" inputmode=\"numeric\" min=\"0\" max=\"48\" step=\"1\" value=\"12\" aria-describedby=\"o1-cliff-hint\">"
+ },
+ "e3dfd15e1026": {
+  "en": "ISO exercise AMT estimator (2026)",
+  "t": "ISO 行权 AMT 估算器（2026）"
+ },
+ "e419b6bb97de": {
+  "en": "<strong>Box 5, number of shares transferred:</strong> the shares you got from this exercise.",
+  "t": "<strong>第 5 栏，转让股数：</strong>你通过这次行权获得的股数。"
+ },
+ "e457ae418977": {
+  "en": "Qualifying sale: estimated tax",
+  "t": "合格出售：预估税款"
+ },
+ "e5368859eda4": {
+  "en": "Taxable excess: $400,000 - $90,100 = $309,900.",
+  "t": "应税超额部分：$400,000 - $90,100 = $309,900。"
+ },
+ "e5602304e9f3": {
+  "en": "The main tax event is vesting, or more exactly, the day the shares are delivered to you. On that day, the market value of the shares counts as wages, the same as a cash bonus.",
+  "t": "主要的纳税事件是归属，更准确地说，是股票交付给你的那一天。当天股票的市场价值计为工资，和现金奖金一样。"
+ },
+ "e5757cac46c5": {
+  "en": "<label for=\"o1-equity\">Equity grant value</label> <span class=\"hint\" id=\"o1-equity-hint\">Total value of the whole grant today</span> <input type=\"number\" id=\"o1-equity\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"240000\" aria-describedby=\"o1-equity-hint\">",
+  "t": "<label for=\"o1-equity\">股权授予价值</label> <span class=\"hint\" id=\"o1-equity-hint\">整笔授予目前的总价值</span> <input type=\"number\" id=\"o1-equity\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"240000\" aria-describedby=\"o1-equity-hint\">"
+ },
+ "e5a8ca38f615": {
+  "en": "Simplified math",
+  "t": "简化的计算"
+ },
+ "e61b352e7a87": {
+  "en": "Open items: Inauguration Day handling in the 83(b) calculator is marked TODO-VERIFY. The 50% AMT phase-out rate was read from the draft 2026 Form 6251 instructions and should be rechecked against the final version.",
+  "t": "待处理事项：83(b) 计算器对总统就职日的处理标记为 TODO-VERIFY。50% 的 AMT 豁免额递减比率取自 2026 年 Form 6251 填表说明草案，应对照最终版本重新核实。"
+ },
+ "e6b1e2f928c4": {
+  "en": "<label for=\"o3-cliff\">Cliff (months)</label> <span class=\"hint\" id=\"o3-cliff-hint\">0 for no cliff</span> <input type=\"number\" id=\"o3-cliff\" inputmode=\"numeric\" min=\"0\" max=\"48\" step=\"1\" value=\"12\" aria-describedby=\"o3-cliff-hint\">",
+  "t": "<label for=\"o3-cliff\">等待期（月）</label> <span class=\"hint\" id=\"o3-cliff-hint\">没有等待期则填 0</span> <input type=\"number\" id=\"o3-cliff\" inputmode=\"numeric\" min=\"0\" max=\"48\" step=\"1\" value=\"12\" aria-describedby=\"o3-cliff-hint\">"
+ },
+ "e71f463cce1c": {
+  "en": "Is the window always 90 days?",
+  "t": "行权窗口一定是 90 天吗？"
+ },
+ "e7231a389892": {
+  "en": "Email list",
+  "t": "邮件列表"
+ },
+ "e7604be9133e": {
+  "en": "<label for=\"o2-salary\">Base salary per year</label> <input type=\"number\" id=\"o2-salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"190000\">",
+  "t": "<label for=\"o2-salary\">每年基本工资</label> <input type=\"number\" id=\"o2-salary\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"190000\">"
+ },
+ "e83679fe02fb": {
+  "en": "This sale is disqualifying. Ordinary income: ($60 - $34) x 100 = $2,600. Short-term gain: ($70 - $60) x 100 = $1,000.",
+  "t": "这是一笔不合格出售。普通收入：($60 - $34) x 100 = $2,600。短期利得：($70 - $60) x 100 = $1,000。"
+ },
+ "e8537611acd9": {
+  "en": "As NSOs, withheld at exercise: $22,000 federal (22%), $279 Social Security (only $4,500 of room left under the $184,500 wage base), $1,450 Medicare and $720 Additional Medicare. Cash at exercise: <strong>$44,449</strong>.",
+  "t": "如果是 NSO，行权时预扣：联邦税 $22,000（22%）、社会保障税 $279（距 $184,500 的工资基数上限只剩 $4,500）、医疗保险税 $1,450，以及额外医疗保险税 $720。行权所需现金：<strong>$44,449</strong>。"
+ },
+ "e939d0f14131": {
+  "en": "<label for=\"r1-pool\">Option pool top-up (% after the round)</label> <span class=\"hint\" id=\"r1-pool-hint\">New pool shares only, 0 if none</span> <input type=\"number\" id=\"r1-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"10\" aria-describedby=\"r1-pool-hint\">",
+  "t": "<label for=\"r1-pool\">期权池扩充（本轮后 %）</label> <span class=\"hint\" id=\"r1-pool-hint\">仅新增的期权池股份，没有则填 0</span> <input type=\"number\" id=\"r1-pool\" inputmode=\"decimal\" min=\"0\" max=\"99\" step=\"0.1\" value=\"10\" aria-describedby=\"r1-pool-hint\">"
+ },
+ "e9572940c3e1": {
+  "en": "<a class=\"cta-btn\" href=\"/espp-calculator.html\">Open the ESPP tax calculator</a>",
+  "t": "<a class=\"cta-btn\" href=\"/espp-calculator.html\">打开 ESPP 税务计算器</a>"
+ },
+ "e9a7456a4169": {
+  "en": "Stock transferred on Wednesday, June 3, 2026.",
+  "t": "股票于 2026 年 6 月 3 日（星期三）转让。"
+ },
+ "ea064ee59230": {
+  "en": "The purchase date can't be before the offering (grant) date.",
+  "t": "购买日不能早于认购起始日（授予日）。"
+ },
+ "ea1e26aae0e1": {
+  "en": "Additional Medicare Tax: 0.9%, withheld by the employer on wages over $200,000 in a year",
+  "t": "额外医疗保险税：0.9%，由雇主对一年内超过 $200,000 的工资预扣"
+ },
+ "ea3bdf0a09da": {
+  "en": "<label for=\"o1-bonus\">Annual bonus</label> <span class=\"hint\" id=\"o1-bonus-hint\">Expected cash bonus per year, in dollars</span> <input type=\"number\" id=\"o1-bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"0\" aria-describedby=\"o1-bonus-hint\">",
+  "t": "<label for=\"o1-bonus\">年度奖金</label> <span class=\"hint\" id=\"o1-bonus-hint\">每年预计的现金奖金，以美元计</span> <input type=\"number\" id=\"o1-bonus\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"0\" aria-describedby=\"o1-bonus-hint\">"
+ },
+ "ea7f9834907e": {
+  "en": "The shares were vested when you exercised. Early exercise of unvested shares works differently unless you filed an 83(b) election.",
+  "t": "你行权时股票已经归属。对未归属股票提前行权的处理方式不同，除非你提交了 83(b) 选择申报。"
+ },
+ "ea9676003762": {
+  "en": "Line",
+  "t": "项目"
+ },
+ "eaa2ff98f47b": {
+  "en": "Your employer uses the flat-rate method for all bonuses and RSU vests. Some employers use a different method.",
+  "t": "雇主对所有奖金和 RSU 归属都采用固定税率法。有些雇主采用其他方法。"
+ },
+ "eb20e97566ce": {
+  "en": "To see your own split before you file, the <a href=\"/espp-calculator.html\">ESPP calculator</a> takes your Form 3922 prices and your sale price. This is general education, not tax advice. If your numbers are large or your forms disagree, a CPA can confirm them before you file.",
+  "t": "想在报税前看看你自己的拆分结果，可以使用<a href=\"/espp-calculator.html\">ESPP 计算器</a>，输入 Form 3922 上的价格和你的售价即可。以上仅为一般性知识，不构成税务建议。如果涉及金额较大或各表格数据不一致，可以在报税前请注册会计师确认。"
+ },
+ "eb9a4bc1c0c1": {
+  "en": "Date",
+  "t": "日期"
+ },
+ "ebef37c3275b": {
+  "en": "You kept the shares through December 31 of the exercise year. Selling in the same year changes the AMT treatment.",
+  "t": "你在行权当年持有股票至 12 月 31 日之后。在同一年内卖出会改变 AMT 处理方式。"
+ },
+ "ec689eb74e97": {
+  "en": "Step 3: work out the ordinary income",
+  "t": "第 3 步：算出普通收入"
+ },
+ "ecb74869afda": {
+  "en": "What we collect today",
+  "t": "我们目前收集的信息"
+ },
+ "ecfd2e5c423d": {
+  "en": "Regular tax: $200,000 - $16,100 standard deduction = $183,900 taxable, which gives $36,734 of tax.",
+  "t": "常规税：$200,000 - $16,100 标准扣除额 = $183,900 应税收入，对应税款 $36,734。"
+ },
+ "ed2cd2698036": {
+  "en": "<a href=\"/83b-deadline.html\">83(b) deadline</a>",
+  "t": "<a href=\"/83b-deadline.html\">83(b) 截止日</a>"
+ },
+ "ed8f8b3eba22": {
+  "en": "Form 3921 explained, box by box",
+  "t": "Form 3921 逐栏详解"
+ },
+ "edfecb82aa90": {
+  "en": "Vested options",
+  "t": "已归属期权"
+ },
+ "ee36a544bd9d": {
+  "en": "Likely owed at filing: $48,900 - $33,000 = <strong>about $15,900</strong>.",
+  "t": "报税时可能需补缴：$48,900 - $33,000 = <strong>约 $15,900</strong>。"
+ },
+ "ee3e233ffc3e": {
+  "en": "<label for=\"o1-signing\">Signing bonus</label> <span class=\"hint\" id=\"o1-signing-hint\">Paid in year 1</span> <input type=\"number\" id=\"o1-signing\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"0\" aria-describedby=\"o1-signing-hint\">",
+  "t": "<label for=\"o1-signing\">签约奖金</label> <span class=\"hint\" id=\"o1-signing-hint\">第 1 年发放</span> <input type=\"number\" id=\"o1-signing\" inputmode=\"decimal\" min=\"0\" step=\"1000\" value=\"0\" aria-describedby=\"o1-signing-hint\">"
+ },
+ "ef35547f2526": {
+  "en": "Vesting Math Pro is planned to remind you before deadlines like an 83(b) filing. Join the waitlist and we'll email you when it opens.",
+  "t": "Vesting Math Pro 计划在 83(b) 申报等截止日之前提醒你。加入候补名单，开放时我们会发邮件通知你。"
+ },
+ "ef52a4f3a131": {
+  "en": "<strong>Watch the ISO limit.</strong> Only $100,000 worth of ISOs (valued at grant) can first become exercisable in a year. Anything above that is treated as an NSO, so some of your \"ISOs\" may already be NSOs.",
+  "t": "<strong>留意 ISO 额度限制。</strong>每年首次可行权的 ISO 价值（按授予时计算）最多只有 $100,000。超出部分按 NSO 处理，所以你的一些“ISO”可能早已是 NSO 了。"
+ },
+ "ef5fc86d1eb1": {
+  "en": "Incentive stock options (ISOs) get special tax treatment only if you meet an employment rule. The Treasury regulation for ISOs requires you to have been an employee until three months before you exercise. In practice, that means exercising within three months after you leave, or one year if you left because of permanent and total disability.",
+  "t": "激励性股票期权（ISO）只有在满足雇佣条件时才能享受特殊税收待遇。美国财政部关于 ISO 的法规要求你在行权前三个月内仍是公司员工。实际上，这意味着你要在离职后三个月内行权；如果是因永久完全残疾而离职，则为一年内。"
+ },
+ "ef69124be07d": {
+  "en": "Tentative minimum tax: 26% of $244,500 plus 28% of $65,400 = $63,570 + $18,312 = $81,882.",
+  "t": "暂定最低税：$244,500 的 26% 加 $65,400 的 28% = $63,570 + $18,312 = $81,882。"
+ },
+ "ef93d9d0fb72": {
+  "en": "Series A: investors get 20% and the pool grows by 5%. You keep 75% of 0.70% = 0.525%, or $262,500 at $50 million.",
+  "t": "A 轮：投资人获得 20%，期权池扩充 5%。你保留 0.70% 的 75% = 0.525%，按 $50 million 计算为 $262,500。"
+ },
+ "efe4e3838a10": {
+  "en": "<label for=\"fmv\">Fair market value per share at exercise</label> <span class=\"hint\" id=\"fmv-hint\">Usually the latest 409A value for a private company</span> <input type=\"number\" id=\"fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"21\" aria-describedby=\"fmv-hint\">",
+  "t": "<label for=\"fmv\">行权时每股公允市场价值</label> <span class=\"hint\" id=\"fmv-hint\">非上市公司通常采用最新的 409A 估值</span> <input type=\"number\" id=\"fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"21\" aria-describedby=\"fmv-hint\">"
+ },
+ "f02220fd33a9": {
+  "en": "Big Co over 4 years: <strong>$1,016,000</strong>, about $96,000 more than the startup at today's values.",
+  "t": "Big Co 4 年合计：<strong>$1,016,000</strong>，按今天的价值计算，比 Startup 多约 $96,000。"
+ },
+ "f0691f675174": {
+  "en": "Why does my ESPP sale look double taxed?",
+  "t": "为什么我的 ESPP 出售看起来被重复征税了？"
+ },
+ "f08d509e36ab": {
+  "en": "Your ownership",
+  "t": "你的持股比例"
+ },
+ "f126cf9fa746": {
+  "en": "<label for=\"grant-fmv\">Share price on the offering date</label> <span class=\"hint\" id=\"grant-fmv-hint\">Form 3922, box 3</span> <input type=\"number\" id=\"grant-fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"40\" aria-describedby=\"grant-fmv-hint\">",
+  "t": "<label for=\"grant-fmv\">认购起始日股价</label> <span class=\"hint\" id=\"grant-fmv-hint\">Form 3922 第 3 栏</span> <input type=\"number\" id=\"grant-fmv\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"40\" aria-describedby=\"grant-fmv-hint\">"
+ },
+ "f13d1b75a5f1": {
+  "en": "Educational only",
+  "t": "仅供学习参考"
+ },
+ "f19edd8dcd94": {
+  "en": "Enter at least one offer.",
+  "t": "请至少输入一份 offer。"
+ },
+ "f1eb6806f7b6": {
+  "en": "Single, $180,000 of other wages, exercising 10,000 options at a $2 strike when the shares are worth $12.",
+  "t": "单身，其他工资 $180,000，在股票价值 $12 时以 $2 的行权价行使 10,000 份期权。"
+ },
+ "f20f0fbbfbce": {
+  "en": "Your stock",
+  "t": "你的股票"
+ },
+ "f29e9f962a90": {
+  "en": "<a href=\"/blog/feed.xml\">RSS feed</a>",
+  "t": "<a href=\"/blog/feed.xml\">RSS 订阅</a>"
+ },
+ "f2d363f8befb": {
+  "en": "<a href=\"83b-deadline.html\">83(b) election deadline calculator</a>",
+  "t": "<a href=\"83b-deadline.html\">83(b) 选择申报截止日计算器</a>"
+ },
+ "f3126dd597f7": {
+  "en": "<a href=\"rsu-withholding.html\">RSU withholding gap</a>",
+  "t": "<a href=\"rsu-withholding.html\">RSU 预扣缺口</a>"
+ },
+ "f33572019bd3": {
+  "en": "Withholding on your regular salary roughly matches the tax on your salary.",
+  "t": "常规工资的预扣税与工资部分的税款大致相当。"
+ },
+ "f3c5d3a841fd": {
+  "en": "A sale is a qualifying disposition when you held the shares more than two years after the offering date and more than one year after the purchase date. Miss either one and it's a disqualifying disposition. Each purchase is its own lot, so one sale can include both kinds.",
+  "t": "如果你在认购起始日后持有股票超过两年、在购买日后持有超过一年，这笔出售就是合格处置。只要有一项不满足，就是不合格处置。每次购买都是独立的一批，所以一笔出售可能同时包含两种情况。"
+ },
+ "f3ee4aab0efa": {
+  "en": "ESPP",
+  "t": "ESPP"
+ },
+ "f4a909ffca66": {
+  "en": "Estimated tax: $2,600 x 32% + $1,000 x 32% = <strong>$1,152</strong>. Adjusted basis: $3,400 + $2,600 = $6,000.",
+  "t": "预估税款：$2,600 x 32% + $1,000 x 32% = <strong>$1,152</strong>。调整后成本基础：$3,400 + $2,600 = $6,000。"
+ },
+ "f4ad68f611e2": {
+  "en": "What is an RSU and how is it taxed? | Vesting Math",
+  "t": "什么是 RSU？RSU 如何征税？ | Vesting Math"
+ },
+ "f4ea6ff9b860": {
+  "en": "Three things to do this year",
+  "t": "今年要做的三件事"
+ },
+ "f529335697bf": {
+  "en": "2026 federal rules",
+  "t": "2026 年联邦规则"
+ },
+ "f5fbdb5636d5": {
+  "en": "An RSU is your employer's promise to give you company shares once you meet a vesting schedule, and you pay nothing for them. When the shares vest and are delivered, their market value is taxed as wages, and any change in value after that is a capital gain or loss when you sell.",
+  "t": "RSU 是雇主承诺在你满足归属计划后给你公司股票，你无需为此付钱。股票归属并交付时，其市场价值按工资征税；此后的任何价值变动，在你出售时计为资本利得或损失。"
+ },
+ "f6541907c991": {
+  "en": "Supplemental wages (RSUs + bonuses)",
+  "t": "补充工资（RSU + 奖金）"
+ },
+ "f683ea358b8a": {
+  "en": "ISO exercise",
+  "t": "ISO 行权"
+ },
+ "f6aa89e15e29": {
+  "en": "Why ISOs care about the three-month mark",
+  "t": "为什么 ISO 要看三个月这个节点"
+ },
+ "f6f13299d2b0": {
+  "en": "Cash to exercise",
+  "t": "行权所需现金"
+ },
+ "f7099d100183": {
+  "en": "<strong>Enter your salary and RSU income to see whether the flat 22% withheld at vesting will cover your tax.</strong>",
+  "t": "<strong>输入你的工资和 RSU 收入，看看归属时按固定 22% 预扣的税款是否够缴。</strong>"
+ },
+ "f7648d383499": {
+  "en": "Round 1",
+  "t": "第 1 轮"
+ },
+ "f82e15faa7d9": {
+  "en": "<label for=\"strike\">Strike price per share</label> <span class=\"hint\" id=\"strike-hint\">The price in your option grant</span> <input type=\"number\" id=\"strike\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"1\" aria-describedby=\"strike-hint\">",
+  "t": "<label for=\"strike\">每股行权价</label> <span class=\"hint\" id=\"strike-hint\">你的期权授予文件上的价格</span> <input type=\"number\" id=\"strike\" inputmode=\"decimal\" min=\"0\" step=\"0.01\" value=\"1\" aria-describedby=\"strike-hint\">"
+ },
+ "f87da4035bb5": {
+  "en": "<label for=\"purchase-date\">Purchase date</label> <span class=\"hint\" id=\"purchase-date-hint\">Form 3922, box 2</span> <input type=\"date\" id=\"purchase-date\" value=\"2025-06-30\" aria-describedby=\"purchase-date-hint\">",
+  "t": "<label for=\"purchase-date\">购买日</label> <span class=\"hint\" id=\"purchase-date-hint\">Form 3922 第 2 栏</span> <input type=\"date\" id=\"purchase-date\" value=\"2025-06-30\" aria-describedby=\"purchase-date-hint\">"
+ },
+ "f8dee170d5e1": {
+  "en": "Total taxable income",
+  "t": "应税收入总额"
+ },
+ "f8eaf14cd1d2": {
+  "en": "<a href=\"espp-calculator.html\">ESPP tax calculator</a>",
+  "t": "<a href=\"espp-calculator.html\">ESPP 税务计算器</a>"
+ },
+ "f9f9bae74745": {
+  "en": "<strong>RSUs:</strong> no purchase, taxed as wages when shares are delivered, worth something as long as the stock is above zero.",
+  "t": "<strong>RSU：</strong>无需购买，股票交付时按工资征税，只要股价高于零就有价值。"
+ },
+ "fa2b87ffe2ac": {
+  "en": "Round 2",
+  "t": "第 2 轮"
+ },
+ "fa45f442f76b": {
+  "en": "ESPP tax calculator 2026: qualifying or not | Vesting Math",
+  "t": "2026 年 ESPP 税务计算器：是否为合格出售 | Vesting Math"
+ },
+ "fb8b97f536a4": {
+  "en": "If you file at an IRS office outside D.C., a statewide holiday in that state also counts. State holidays are not modeled here.",
+  "t": "如果你向哥伦比亚特区以外的 IRS 办公室提交，该州的全州性节假日也算在内。此处未纳入州节假日。"
+ },
+ "fb97f60ff069": {
+  "en": "The qualifying sale moves $2,000 out of ordinary income and into long-term gain, which is usually taxed at a lower rate. That's the main reason people wait.",
+  "t": "合格出售把 $2,000 从普通收入转为长期利得，而长期利得的税率通常更低。这正是人们愿意多等一等的主要原因。"
+ },
+ "fb9c7ec3d6be": {
+  "en": "To see whether this adjustment causes AMT, enter the same numbers in the <a href=\"iso-amt.html\">ISO AMT estimator</a>.",
+  "t": "想知道这项调整是否会产生 AMT，请在<a href=\"iso-amt.html\">ISO AMT 估算器</a>中输入相同的数字。"
+ },
+ "fc3c0f0447fe": {
+  "en": "What Vesting Math collects, and what it doesn't. Last updated December 23, 2026.",
+  "t": "Vesting Math 收集和不收集哪些信息。最后更新于 2026 年 12 月 23 日。"
+ },
+ "fc65c0974653": {
+  "en": "Your ownership after {n} rounds",
+  "t": "{n} 轮融资后你的持股比例"
+ },
+ "fcae04a4b704": {
+  "en": "<strong>Mixing up Forms 3921 and 3922.</strong> Form 3922 is for ESPP shares. Form 3921 is for incentive stock options; if you have both, our <a href=\"/form-3921.html\">Form 3921 guide</a> covers the ISO side.",
+  "t": "<strong>把 Form 3921 和 Form 3922 搞混。</strong>Form 3922 用于 ESPP 股票，Form 3921 用于激励性股票期权；如果两者你都有，我们的<a href=\"/form-3921.html\">Form 3921 指南</a>会讲解 ISO 部分。"
+ },
+ "fcaedfe84019": {
+  "en": "File well before this date. The deadline cannot be extended.",
+  "t": "请务必提前提交。这个截止日不能延期。"
+ },
+ "fcb47f646a48": {
+  "en": "<a href=\"iso-amt.html\">See the full breakdown</a>. Federal only, pending review by a CPA. Not tax advice.",
+  "t": "<a href=\"iso-amt.html\">查看完整明细</a>。仅限联邦，尚待注册会计师审核。不构成税务建议。"
+ },
+ "fcf70a76475c": {
+  "en": "Want a reminder before your 83(b) deadline?",
+  "t": "想在 83(b) 截止日前收到提醒吗？"
+ },
+ "fd599fe70973": {
+  "en": "<a href=\"/espp-calculator.html\">ESPP</a>",
+  "t": "<a href=\"/espp-calculator.html\">ESPP</a>"
+ },
+ "fd7f42de0d58": {
+  "en": "You bought 100 shares for $3,400",
+  "t": "你花 $3,400 买入 100 股"
+ },
+ "fde022269ea0": {
+  "en": "The calculators model US federal rules only, for tax year 2026, for single filers and married couples filing jointly. They do not model head of household or married filing separately, and they do not model taxes outside the United States.",
+  "t": "这些计算器只模拟 2026 税务年度的美国联邦规则，适用于单身申报人和夫妻合并申报。不涵盖户主申报或夫妻分别申报，也不涵盖美国以外的税收。"
+ },
+ "ff412a77a6c1": {
+  "en": "<strong>Find your exact deadline.</strong> Look in your option agreement or equity platform for the post-termination exercise period, and put the date in your calendar.",
+  "t": "<strong>查清确切的截止日。</strong>在期权协议或股权管理平台中找到离职后行权期，把日期记到日历上。"
+ },
+ "ff4688e33403": {
+  "en": "Ownership by stage",
+  "t": "各阶段持股比例"
+ }
+}

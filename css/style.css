@@ -289,3 +289,15 @@ h2.first { margin-top: .5rem; }
 /* Waitlist right under each calculator's result */
 .signup.after-result { margin-top: 1.25rem; }
 .signup.after-result h2 { font-size: 1.15rem; margin-bottom: .3rem; }
+
+/* Language switcher (written into the header by tools/i18n.mjs) */
+.lang-switch { position: relative; font-size: .9rem; }
+.lang-switch summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .6rem; border: 1px solid var(--border, #ccc); border-radius: 6px; white-space: nowrap; color: var(--text, #222); }
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch summary::before { content: ""; width: .95em; height: .95em; border: 1.5px solid currentColor; border-radius: 50%; background: linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat, linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat; opacity: .8; }
+.lang-switch-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.lang-switch ul { position: absolute; right: 0; top: calc(100% + 4px); z-index: 50; margin: 0; padding: .35rem 0; list-style: none; min-width: 11rem; background: #fff; color: #222; border: 1px solid #ccc; border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 0, 0, .12); }
+.lang-switch li a { display: block; padding: .35rem .9rem; color: inherit; text-decoration: none; }
+.lang-switch li a:hover, .lang-switch li a:focus { background: #f1f4f8; }
+.lang-switch a[aria-current] { font-weight: 700; }
+[dir="rtl"] .lang-switch ul { right: auto; left: 0; }

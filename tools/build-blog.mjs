@@ -276,3 +276,6 @@ ${posts.slice(0, 30).map(p => `<item><title>${esc(p.h1)}</title><link>${p.url}</
   fs.writeFileSync(file, xml);
 }
 console.log(`Built ${posts.length} post(s) on ${HOST} (GTM ${GTM_ID}): ${posts.map(p => `${p.slug} (${p.words} words)`).join(', ')}`);
+
+// Translated pages: refresh language links, the switcher and translated versions (tools/i18n.mjs).
+if (fs.existsSync(path.join(ROOT, 'tools', 'i18n.mjs'))) (await import('./i18n.mjs')).build();
