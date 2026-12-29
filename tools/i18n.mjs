@@ -251,29 +251,41 @@ function pageData(file) {
 }
 
 
-// Affiliate links name their product the way js/analytics.js does on English pages, written out as data-product on
-// translated pages, so affiliate_click reports the same product_name in every language.
+// Affiliate links name their product the way the site's analytics.js does on English pages, written out as data-product on
+// translated pages, so affiliate_click reports the same product_name in every language. The known-address list
+// (PRODUCTS, PRODUCTS_FIRST) is read from analytics.js, so the two never drift apart.
+const ANALYTICS_JS = ['assets/js/analytics.js', 'js/analytics.js', 'assets/analytics.js'].map(f => path.join(ROOT, f)).find(f => fs.existsSync(f));
+const ANALYTICS_SRC = ANALYTICS_JS ? fs.readFileSync(ANALYTICS_JS, 'utf8') : '';
+const PRODUCTS = JSON.parse(((ANALYTICS_SRC.match(/var PRODUCTS = (\[[\s\S]*?\n  \]);/) || [])[1] || '[]').replace(/,\s*\]$/, ']'));
+const PRODUCTS_FIRST = /var PRODUCTS_FIRST = true;/.test(ANALYTICS_SRC);
+const WORDING = /^(?:Try|Get|Visit|Start with|Start an?|See(?: the)?|Shop|Check out)\s+(.+?)(?:\s+(?:for free|free trial|free|trial|on the maker's site|on Amazon))?$/i;
+function knownProduct(href) {
+  let u; try { u = new URL(decode(href), ORIGIN + '/'); } catch { return ''; }
+  const host = u.hostname.replace(/^www\./, '').toLowerCase();
+  for (const [h, p, n] of PRODUCTS) if ((host === h || host.endsWith('.' + h)) && u.pathname.startsWith(p)) return n;
+  return '';
+}
 function affiliateProducts(html, tree) {
   const out = new Map();
   const textOf = el => norm(decode(html.slice(el.innerStart, el.innerEnd).replace(/<[^>]*>/g, ' ')));
   const find = (el, test) => { for (const c of el.children) if (c.type === 'el') { if (test(c)) return c; const r = find(c, test); if (r) return r; } return null; };
+  const hasClass = (el, k) => new RegExp('(^|\\s)' + k + '(\\s|$)').test(attrVal(el, 'class') || '');
   (function walk(el) {
     for (const c of el.children) {
       if (c.type !== 'el') continue;
       if (c.name === 'a' && attrVal(c, 'href') && !attrVal(c, 'data-product') && (attr(c, 'data-affiliate') || /\bsponsored\b/i.test(attrVal(c, 'rel') || ''))) {
-        let name;
-        const hidden = find(c, x => /(^|\s)visually-hidden(\s|$)/.test(attrVal(x, 'class') || ''));
-        if (hidden) name = textOf(hidden).replace(/^for\s+/i, '');
-        else {
-          const m = textOf(c).match(/^(?:Try|Get|Visit|Start with)\s+(.+)$/i);
-          if (m) name = m[1];
-          else {
-            let card = c.parent; while (card && !['article', 'li', 'tr', 'section'].includes(card.name)) card = card.parent;
-            const h = card && find(card, x => /^h[234]$/.test(x.name));
-            name = h ? textOf(h) : textOf(c);
-          }
+        const known = knownProduct(attrVal(c, 'href'));
+        let name = PRODUCTS_FIRST ? known : '';
+        if (!name) { const hidden = find(c, x => hasClass(x, 'visually-hidden')); if (hidden) name = textOf(hidden).replace(/^for\s+/i, ''); }
+        if (!name) {
+          let card = c.parent; while (card && !(card.name === 'article' && hasClass(card, 'product'))) card = card.parent;
+          const h = card && find(card, x => /^h[234]$/.test(x.name));
+          if (h) name = textOf(h);
         }
-        out.set(c.start, { href: attrVal(c, 'href'), name: name.slice(0, 100) });
+        if (!name) name = known;
+        if (!name) { const m = textOf(c).match(WORDING); if (m) name = m[1]; }
+        if (!name) { let h = ''; try { h = new URL(decode(attrVal(c, 'href')), ORIGIN + '/').hostname.replace(/^www\./, ''); } catch {} name = textOf(c) || h; }
+        if (name) out.set(c.start, { href: attrVal(c, 'href'), name: name.slice(0, 100) });
       }
       walk(c);
     }
