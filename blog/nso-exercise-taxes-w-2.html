@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-NRLQQQL4',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name':'vesting_math','page_language':'en','page_type':'blog_post','content_group':'blog'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'Analytics is on for this browser.':'Analytics is off for this browser.'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie choice');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='We\u2019d like to use Google Analytics cookies to count visits. No ads, nothing that names you. <a href="/privacy.html">Privacy policy</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">Allow</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">No thanks</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NSO exercise taxes: what hits your W-2 | Vesting Math</title>
+  <meta name="description" content="Exercising NSOs turns the spread into wages. See which W-2 boxes it lands in, what is withheld in 2026, and why you may still owe, with a worked example.">
+  <link rel="canonical" href="https://vestingmath.com/blog/nso-exercise-taxes-w-2.html">
+  <link rel="alternate" type="application/rss+xml" title="Vesting Math blog" href="https://vestingmath.com/blog/feed.xml">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vesting Math">
+  <meta property="og:title" content="NSO exercise taxes: what hits your W-2 | Vesting Math">
+  <meta property="og:description" content="Exercising NSOs turns the spread into wages. See which W-2 boxes it lands in, what is withheld in 2026, and why you may still owe, with a worked example.">
+  <meta property="og:url" content="https://vestingmath.com/blog/nso-exercise-taxes-w-2.html">
+  <meta property="og:image" content="https://vestingmath.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NSO exercise taxes: what hits your W-2 | Vesting Math">
+  <meta name="twitter:description" content="Exercising NSOs turns the spread into wages. See which W-2 boxes it lands in, what is withheld in 2026, and why you may still owe, with a worked example.">
+  <meta name="twitter:image" content="https://vestingmath.com/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vestingmath.com/#org","name":"Vesting Math","url":"https://vestingmath.com/","logo":"https://vestingmath.com/og-image.png"},{"@type":"WebSite","@id":"https://vestingmath.com/#website","name":"Vesting Math","url":"https://vestingmath.com/","publisher":{"@id":"https://vestingmath.com/#org"},"inLanguage":"en"},{"@type":"BlogPosting","@id":"https://vestingmath.com/blog/nso-exercise-taxes-w-2.html#article","headline":"NSO exercise taxes: what gets withheld and what hits your W-2","description":"Exercising NSOs turns the spread into wages. See which W-2 boxes it lands in, what is withheld in 2026, and why you may still owe, with a worked example.","author":{"@type":"Person","name":"Michael Jordan","url":"https://vestingmath.com/about.html"},"publisher":{"@id":"https://vestingmath.com/#org"},"datePublished":"2026-12-29","dateModified":"2026-12-29","mainEntityOfPage":"https://vestingmath.com/blog/nso-exercise-taxes-w-2.html","inLanguage":"en","keywords":"nso exercise tax, nso taxes, w-2 box 12 code v, nonstatutory stock options tax, nso withholding, nqso exercise taxes","image":"https://vestingmath.com/og-image.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Vesting Math","item":"https://vestingmath.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://vestingmath.com/blog/"},{"@type":"ListItem","position":3,"name":"NSO exercise taxes: what gets withheld and what hits your W-2","item":"https://vestingmath.com/blog/nso-exercise-taxes-w-2.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are NSOs taxed when you exercise?","acceptedAnswer":{"@type":"Answer","text":"The spread, which is the stock's value on the exercise date minus your strike price, is taxed as wages in the year you exercise. Your employer withholds income tax, Social Security and Medicare on it and reports it on your W-2 with code V in box 12."}},{"@type":"Question","name":"What does code V in box 12 of my W-2 mean?","acceptedAnswer":{"@type":"Answer","text":"It's the income from exercising nonstatutory stock options. That amount is already included in box 1, so you don't add it to your wages again."}},{"@type":"Question","name":"Do I owe tax if I exercise NSOs and don't sell?","acceptedAnswer":{"@type":"Answer","text":"Generally yes. The spread is wages at exercise whether or not you sell, which is why private company employees need cash for both the strike price and the withholding."}},{"@type":"Question","name":"Is 22% withholding enough?","acceptedAnswer":{"@type":"Answer","text":"Not always. It's a flat withholding rate, not your tax rate, so if the spread falls in the 24% bracket or higher you'll owe the difference when you file."}},{"@type":"Question","name":"What is my cost basis after exercising NSOs?","acceptedAnswer":{"@type":"Answer","text":"What you paid to exercise plus the spread that was taxed as wages. For options granted after 2013, the broker's Form 1099-B leaves out the wage part, so you have to add it."}}]}]}</script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/index.html">Vesting Math</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/iso-amt.html">ISO AMT</a></li>
+          <li><a href="/rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="/espp-calculator.html">ESPP</a></li>
+          <li><a href="/exercise-cost.html">Exercise cost</a></li>
+          <li><a href="/offer-comparison.html">Offer comparison</a></li>
+          <li><a href="/dilution.html">Dilution</a></li>
+          <li><a href="/83b-deadline.html">83(b) deadline</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="prose">
+      <p class="post-tag"><a href="/blog/">Blog</a> &middot; Stock options</p>
+      <h1>NSO exercise taxes: what gets withheld and what hits your W-2</h1>
+      <p class="post-meta">By <a href="/about.html">Michael Jordan</a> &middot; <time datetime="2026-12-29">December 29, 2026</time></p>
+      
+      <p class="lede">When you exercise nonstatutory stock options, the discount you get counts as pay. It's taxed that year, even if you don't sell a single share. Here is how it's withheld, where it shows up on your W-2, and how to avoid paying tax on it twice.</p>
+      <p class="draft-note">Educational only, not tax advice. Figures follow 2026 federal rules and are pending review by a CPA.</p>
+      <div class="quick-answer"><p><strong>Quick answer: How are NSOs taxed when you exercise?</strong></p><p>The spread, which is the stock's value on the exercise date minus your strike price, is taxed as wages in the year you exercise. Your employer withholds income tax, Social Security and Medicare on it and reports it on your W-2 with code V in box 12.</p></div>
+<p>Nonstatutory stock options go by a few names: NSOs, NQSOs, or nonqualified options. They all mean the same thing: an option that isn't an incentive stock option (ISO) and isn't part of an employee stock purchase plan.</p>
+<p>For a typical startup or company option, there's no tax when it's granted or when it vests. The first tax event is the day you exercise.</p>
+
+<h2>The spread is pay</h2>
+<p>The spread is what the shares are worth on the exercise date, minus the strike price you pay. At a private company, the value usually comes from the latest 409A valuation. At a public company, it's based on the market price.</p>
+<p>If you exercise 5,000 options with a $2 strike when shares are worth $10, the spread is $8 a share, or $40,000. The tax rules treat that like a $40,000 bonus.</p>
+
+<h2>What's withheld on exercise day</h2>
+<p>IRS regulations list income from exercising a nonstatutory option as supplemental wages, the same group as bonuses. For an employee, that means up to four pieces of federal withholding in 2026:</p>
+<ul>
+  <li><strong>Federal income tax:</strong> often a flat 22%. Employers can use another method, and anything over $1 million of supplemental wages in the year must be withheld at 37%.</li>
+  <li><strong>Social Security:</strong> 6.2%, until your wages for the year reach $184,500. That cap rises to $192,300 in 2027.</li>
+  <li><strong>Medicare:</strong> 1.45%, with no cap.</li>
+  <li><strong>Additional Medicare Tax:</strong> 0.9% on wages over $200,000 from that employer.</li>
+</ul>
+<p>State tax may come on top. If there's no market for the shares, you usually pay the withholding in cash along with the strike price. At a public company, your plan may let you sell some shares to cover it.</p>
+
+<h2>A worked example</h2>
+<p>Say you're single, you earn $150,000 in salary for 2026, and you exercise the 5,000 options above.</p>
+<table>
+  <thead><tr><th style="text-align:left">Item</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">Strike price: 5,000 x $2</td><td>$10,000</td></tr>
+    <tr><td style="text-align:left">Federal income tax withheld: 22% of $40,000</td><td>$8,800</td></tr>
+    <tr><td style="text-align:left">Social Security: 6.2% of the $34,500 left under the cap</td><td>$2,139</td></tr>
+    <tr><td style="text-align:left">Medicare: 1.45% of $40,000</td><td>$580</td></tr>
+    <tr><td style="text-align:left"><strong>Cash needed at exercise</strong></td><td><strong>$21,519</strong></td></tr>
+  </tbody>
+</table>
+<p>With the standard deduction and no other income, the whole spread lands in the 24% bracket. The real federal income tax on it is $9,600, so $800 more is due when you file. The gap grows as your bracket rises. At 35%, the same $40,000 would leave you $5,200 short.</p>
+
+<aside class="blog-cta" data-cta="mid_post"><p><strong>Enter your options, strike price and share value to see the cash you need on exercise day and what may be due later.</strong></p><p><a class="cta-btn" href="/exercise-cost.html">Open the exercise cost calculator</a></p></aside>
+
+<h2>Where it shows up on your W-2</h2>
+<p>Using the same example, and ignoring retirement contributions and other pre-tax items, your W-2 would look like this:</p>
+<table>
+  <thead><tr><th>Box</th><th style="text-align:left">What it holds</th><th>Example</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td style="text-align:left">Wages, including the spread</td><td>$190,000</td></tr>
+    <tr><td>3</td><td style="text-align:left">Social Security wages, up to the cap</td><td>$184,500</td></tr>
+    <tr><td>5</td><td style="text-align:left">Medicare wages, including the spread</td><td>$190,000</td></tr>
+    <tr><td>12, code V</td><td style="text-align:left">The spread by itself</td><td>$40,000</td></tr>
+  </tbody>
+</table>
+<p>Code V is there to explain, not to add. The $40,000 is already inside box 1, so enter the W-2 as printed and don't report the spread again as extra income.</p>
+<p>If your last pay stub of the year shows the exercise, compare it with the W-2 when it arrives. The code V amount should equal the spread on your exercise confirmation.</p>
+
+<h2>What happens when you sell</h2>
+<p>Your cost basis is the strike price you paid plus the spread that was taxed. In the example, that's $10,000 plus $40,000, or $50,000. That works out to $10 a share, the value on the day you exercised.</p>
+<p>If you sell all 5,000 shares later at $13, you get $65,000 and have a $15,000 capital gain. It's long term if you held the shares for more than a year after exercising, and short term if not.</p>
+<div class="note"><p><strong>Watch the 1099-B.</strong> For options granted after 2013, the IRS says the basis on Form 1099-B won't include the income you were taxed on at exercise. Here it could show $10,000 instead of $50,000, which would make your gain look like $55,000. You correct it on Form 8949.</p></div>
+
+<h2>Before you exercise</h2>
+<ol>
+  <li><strong>Confirm the option type.</strong> Your grant agreement says NSO or ISO. ISOs follow different rules, with no withholding but possible AMT. The <a href="/iso-amt.html">ISO AMT estimator</a> covers those.</li>
+  <li><strong>Ask what will be withheld and how you pay it.</strong> Get the total in writing, including state tax.</li>
+  <li><strong>Set aside the gap.</strong> If you're above the 22% bracket, save the difference or ask a tax professional whether you need an estimated payment.</li>
+  <li><strong>Think about the year.</strong> The spread counts in the calendar year you exercise. A December exercise and a January one go on different returns.</li>
+  <li><strong>Remember the risk.</strong> You owe tax on the value at exercise even if the stock falls later. With private shares, you may not be able to sell any to pay the bill.</li>
+</ol>
+<p>If you're deciding because you're about to leave a job, read about <a href="/blog/leaving-a-startup-stock-options-90-day-window.html">the 90-day exercise window</a> first. To test your own numbers, the <a href="/exercise-cost.html">exercise cost calculator</a> compares NSOs and ISOs. This is general education, not tax advice, and it's pending CPA review.</p>
+      <aside class="blog-cta" data-cta="end_of_post"><p><strong>Enter your options, strike price and share value to see the cash you need on exercise day and what may be due later.</strong></p><p><a class="cta-btn" href="/exercise-cost.html">Open the exercise cost calculator</a></p></aside>
+      <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Quick questions</h2><details><summary>What does code V in box 12 of my W-2 mean?</summary><p>It's the income from exercising nonstatutory stock options. That amount is already included in box 1, so you don't add it to your wages again.</p></details><details><summary>Do I owe tax if I exercise NSOs and don't sell?</summary><p>Generally yes. The spread is wages at exercise whether or not you sell, which is why private company employees need cash for both the strike price and the withholding.</p></details><details><summary>Is 22% withholding enough?</summary><p>Not always. It's a flat withholding rate, not your tax rate, so if the spread falls in the 24% bracket or higher you'll owe the difference when you file.</p></details><details><summary>What is my cost basis after exercising NSOs?</summary><p>What you paid to exercise plus the spread that was taxed as wages. For options granted after 2013, the broker's Form 1099-B leaves out the wage part, so you have to add it.</p></details></section>
+      <section aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><ol class="sources"><li><a href="https://www.irs.gov/taxtopics/tc427" rel="nofollow">IRS, Topic no. 427, Stock options</a></li><li><a href="https://www.irs.gov/pub/irs-pdf/fw2.pdf" rel="nofollow">IRS, Form W-2 (box 12 code V in the employee instructions)</a></li><li><a href="https://www.law.cornell.edu/cfr/text/26/31.3402(g)-1" rel="nofollow">26 CFR 31.3402(g)-1, Supplemental wage payments</a></li><li><a href="https://www.irs.gov/publications/p15" rel="nofollow">IRS, Publication 15, Employer's Tax Guide</a></li><li><a href="https://www.ssa.gov/oact/COLA/cbb.html" rel="nofollow">Social Security Administration, Contribution and benefit base</a></li><li><a href="https://www.irs.gov/taxtopics/tc751" rel="nofollow">IRS, Topic no. 751, Social Security and Medicare withholding rates</a></li><li><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow">IRS, Rev. Proc. 2025-32 (2026 tax brackets)</a></li><li><a href="https://www.irs.gov/instructions/i8949" rel="nofollow">IRS, Instructions for Form 8949</a></li></ol></section>
+      <section aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul><li><a href="/blog/leaving-a-startup-stock-options-90-day-window.html">Leaving a startup with stock options: the 90-day window explained</a></li><li><a href="/blog/what-is-an-rsu-how-is-it-taxed.html">What is an RSU, and how are RSUs taxed?</a></li><li><a href="/blog/form-3922-explained-box-by-box.html">Form 3922 explained: what each box means for your ESPP taxes</a></li></ul></section>
+      <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get tax-deadline reminders</h2>
+      <p>Vesting Math Pro is planned to save your scenarios and remind you before tax deadlines. Join the waitlist and we'll email you when it opens.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+        <label for="signup-email">Email address</label>
+        <div class="signup-row">
+          <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="signup-note">See the <a href="/privacy.html">privacy policy</a> for how we handle your email.</p>
+      </form>
+    </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="/index.html">All calculators</a> &middot; <a href="/form-3921.html">Form 3921 guide</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/about.html">About</a> &middot; <a href="/disclaimer.html">Disclaimer</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+  <script src="/js/analytics.js" defer></script>
+</body>
+</html>
