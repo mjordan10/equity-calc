@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-NRLQQQL4',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name':'vesting_math','page_language':'en','page_type':'blog_post','content_group':'blog'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'Analytics is on for this browser.':'Analytics is off for this browser.'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie choice');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='We\u2019d like to use Google Analytics cookies to count visits. No ads, nothing that names you. <a href="/privacy.html">Privacy policy</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">Allow</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">No thanks</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AMT credit after an ISO exercise: get it back | Vesting Math</title>
+  <meta name="description" content="Paid AMT on an ISO exercise? See how the AMT credit carryforward works, which lines of Form 8801 matter, and how fast the money can come back, with an example.">
+  <link rel="canonical" href="https://vestingmath.com/blog/amt-credit-carryforward-iso-exercise.html">
+  <link rel="alternate" type="application/rss+xml" title="Vesting Math blog" href="https://vestingmath.com/blog/feed.xml">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vesting Math">
+  <meta property="og:title" content="AMT credit after an ISO exercise: get it back | Vesting Math">
+  <meta property="og:description" content="Paid AMT on an ISO exercise? See how the AMT credit carryforward works, which lines of Form 8801 matter, and how fast the money can come back, with an example.">
+  <meta property="og:url" content="https://vestingmath.com/blog/amt-credit-carryforward-iso-exercise.html">
+  <meta property="og:image" content="https://vestingmath.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AMT credit after an ISO exercise: get it back | Vesting Math">
+  <meta name="twitter:description" content="Paid AMT on an ISO exercise? See how the AMT credit carryforward works, which lines of Form 8801 matter, and how fast the money can come back, with an example.">
+  <meta name="twitter:image" content="https://vestingmath.com/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vestingmath.com/#org","name":"Vesting Math","url":"https://vestingmath.com/","logo":"https://vestingmath.com/og-image.png"},{"@type":"WebSite","@id":"https://vestingmath.com/#website","name":"Vesting Math","url":"https://vestingmath.com/","publisher":{"@id":"https://vestingmath.com/#org"},"inLanguage":"en"},{"@type":"BlogPosting","@id":"https://vestingmath.com/blog/amt-credit-carryforward-iso-exercise.html#article","headline":"AMT credit carryforward: how to get back the tax from an ISO exercise","description":"Paid AMT on an ISO exercise? See how the AMT credit carryforward works, which lines of Form 8801 matter, and how fast the money can come back, with an example.","author":{"@type":"Person","name":"Michael Jordan","url":"https://vestingmath.com/about.html"},"publisher":{"@id":"https://vestingmath.com/#org"},"datePublished":"2026-12-30","dateModified":"2026-12-30","mainEntityOfPage":"https://vestingmath.com/blog/amt-credit-carryforward-iso-exercise.html","inLanguage":"en","keywords":"amt credit carryforward iso, minimum tax credit, form 8801, amt credit iso, prior year minimum tax credit, amt credit form 8801 example","image":"https://vestingmath.com/og-image.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Vesting Math","item":"https://vestingmath.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://vestingmath.com/blog/"},{"@type":"ListItem","position":3,"name":"AMT credit carryforward: how to get back the tax from an ISO exercise","item":"https://vestingmath.com/blog/amt-credit-carryforward-iso-exercise.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you get AMT back after exercising ISOs?","acceptedAnswer":{"@type":"Answer","text":"Often yes, because AMT caused by an ISO exercise generally creates a minimum tax credit you can use in later years. Each year the credit is limited to the amount by which your regular tax is higher than your tentative minimum tax, and whatever you can't use carries forward."}},{"@type":"Question","name":"Does the AMT credit expire?","acceptedAnswer":{"@type":"Answer","text":"The tax code sets no expiration date for individuals. The credit is all of your past qualifying AMT minus what you've already used, so the unused part keeps carrying forward."}},{"@type":"Question","name":"Is the AMT credit refundable?","acceptedAnswer":{"@type":"Answer","text":"No. It can lower your regular tax, but only down to that year's tentative minimum tax. It can't create a refund by itself, though it can make a refund bigger if you had tax withheld."}},{"@type":"Question","name":"When can I first claim it?","acceptedAnswer":{"@type":"Answer","text":"On the return for the year after you paid AMT. If AMT was on your 2025 return, look at Form 8801 for your 2026 return. AMT for 2026 is first considered on your 2027 return."}},{"@type":"Question","name":"Do I have to sell the shares to use the credit?","acceptedAnswer":{"@type":"Answer","text":"No. Any year when your regular tax is higher than your tentative minimum tax can free up some of it. A sale often speeds it up, because the gain is smaller for AMT than for regular tax."}}]}]}</script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/index.html">Vesting Math</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/iso-amt.html">ISO AMT</a></li>
+          <li><a href="/rsu-withholding.html">RSU withholding</a></li>
+          <li><a href="/espp-calculator.html">ESPP</a></li>
+          <li><a href="/exercise-cost.html">Exercise cost</a></li>
+          <li><a href="/offer-comparison.html">Offer comparison</a></li>
+          <li><a href="/dilution.html">Dilution</a></li>
+          <li><a href="/83b-deadline.html">83(b) deadline</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="prose">
+      <p class="post-tag"><a href="/blog/">Blog</a> &middot; Stock options</p>
+      <h1>AMT credit carryforward: how to get back the tax from an ISO exercise</h1>
+      <p class="post-meta">By <a href="/about.html">Michael Jordan</a> &middot; <time datetime="2026-12-30">December 30, 2026</time></p>
+      
+      <p class="lede">If exercising incentive stock options cost you alternative minimum tax, that money isn't always gone. Much of it can come back as a credit in later years, but only if you file the right form and keep track of what's left.</p>
+      <p class="draft-note">Educational only, not tax advice. Figures follow 2026 federal rules and are pending review by a CPA.</p>
+      <div class="quick-answer"><p><strong>Quick answer: Do you get AMT back after exercising ISOs?</strong></p><p>Often yes, because AMT caused by an ISO exercise generally creates a minimum tax credit you can use in later years. Each year the credit is limited to the amount by which your regular tax is higher than your tentative minimum tax, and whatever you can't use carries forward.</p></div>
+<p>When you exercise ISOs and keep the shares past the end of the year, the spread counts as income for the alternative minimum tax (AMT), even though it isn't income for regular tax. If that pushes your tentative minimum tax above your regular tax, you pay the difference.</p>
+<p>The credit exists because this is a timing problem. The AMT taxes your paper gain now, and regular tax catches up when you sell. Form 8801 is how you avoid paying on the same gain twice.</p>
+
+<h2>Why ISO tax qualifies for the credit</h2>
+<p>The IRS sorts AMT adjustments into two groups:</p>
+<ul>
+  <li><strong>Deferral items</strong> change when income is taxed. They generally don't make a permanent difference. The ISO spread works this way, and it's what creates the credit.</li>
+  <li><strong>Exclusion items</strong> make a permanent difference. The standard deduction is one example. AMT caused by these never comes back.</li>
+</ul>
+<p>Part I of Form 8801 refigures your AMT using only the exclusion items. The rest is the part you can recover. If the ISO exercise is the only reason you owed AMT, that's often the full amount.</p>
+
+<h2>The yearly limit</h2>
+<p>Each year you compare two numbers:</p>
+<ol>
+  <li>Your regular income tax, after certain other credits.</li>
+  <li>Your tentative minimum tax, from Form 6251.</li>
+</ol>
+<p>The gap between them is the most credit you can use that year. If the tentative minimum tax is higher, you can't use any, and the whole balance waits for next year.</p>
+
+<h2>A worked example</h2>
+<p>Say you're single and earn $150,000. You exercise 10,000 ISOs with a $1 strike when the shares are worth $11, so the spread is $100,000. You keep the shares past December 31. With the standard deduction and 2026 figures:</p>
+<table>
+  <thead><tr><th style="text-align:left">Exercise year</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">Regular tax on $133,900 of taxable income</td><td>$24,734</td></tr>
+    <tr><td style="text-align:left">Tentative minimum tax: 26% of ($250,000 - $90,100)</td><td>$41,574</td></tr>
+    <tr><td style="text-align:left"><strong>AMT you pay</strong></td><td><strong>$16,840</strong></td></tr>
+  </tbody>
+</table>
+<p>The next year you earn the same salary and exercise nothing. To keep it simple, this uses the 2026 figures again. The real brackets and exemption change each year.</p>
+<table>
+  <thead><tr><th style="text-align:left">Following year</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">Regular tax</td><td>$24,734</td></tr>
+    <tr><td style="text-align:left">Tentative minimum tax: 26% of ($150,000 - $90,100)</td><td>$15,574</td></tr>
+    <tr><td style="text-align:left">Most credit you can use</td><td>$9,160</td></tr>
+    <tr><td style="text-align:left"><strong>Credit left to carry forward</strong></td><td><strong>$7,680</strong></td></tr>
+  </tbody>
+</table>
+<p>If the third year looks the same, you'd use the last $7,680. All $16,840 comes back over two years without selling a share. A bigger exercise takes longer. At the same salary, a $200,000 spread would cost $43,148 of AMT, and at $9,160 a year that takes five years.</p>
+
+<aside class="blog-cta" data-cta="mid_post"><p><strong>Enter your income and an exercise size to see the AMT it could trigger, and how much you could exercise before any is due.</strong></p><p><a class="cta-btn" href="/iso-amt.html">Open the ISO AMT estimator</a></p></aside>
+
+<h2>Why selling the shares speeds it up</h2>
+<p>After an ISO exercise you have two cost bases for the same stock. For regular tax it's the strike price. For AMT it's the strike price plus the spread you already counted.</p>
+<p>Suppose you sell all 10,000 shares the next year at $11, more than a year after exercise and more than two years after the grant. Your regular gain is $100,000, taxed at the 15% long-term rate for $15,000. Your AMT gain is zero, because your AMT basis is already $11 a share.</p>
+<p>That adds $15,000 to your regular tax and nothing to your tentative minimum tax. The gap grows from $9,160 to $24,160, which is enough to use the entire $16,840 credit in one year.</p>
+<div class="note"><p><strong>One tax the credit won't cover.</strong> The 3.8% net investment income tax applies to stock gains when a single filer's modified adjusted gross income is over $200,000. In this sale it would add $1,900. It's separate from regular income tax, so the AMT credit doesn't reduce it.</p></div>
+
+<h2>If the stock falls</h2>
+<p>This is the painful case. If you sell for much less than the value on the day you exercised, you may have a large AMT loss. AMT capital losses beyond your AMT gains are limited to $3,000 a year, the same as for regular tax. The credit is still yours, but it may come back slowly.</p>
+
+<h2>Which lines to look at</h2>
+<p>These are the line numbers on the 2025 Form 8801. Check them against the form for your year.</p>
+<table>
+  <thead><tr><th>Line</th><th style="text-align:left">What it holds</th></tr></thead>
+  <tbody>
+    <tr><td>16</td><td style="text-align:left">Last year's AMT, from Form 6251</td></tr>
+    <tr><td>19</td><td style="text-align:left">Credit carried forward from last year's Form 8801</td></tr>
+    <tr><td>21</td><td style="text-align:left">Total credit available</td></tr>
+    <tr><td>25</td><td style="text-align:left">Credit you can use now, which also goes on Schedule 3, line 6b</td></tr>
+    <tr><td>26</td><td style="text-align:left">Credit to carry to next year</td></tr>
+  </tbody>
+</table>
+
+<h2>How to avoid losing track of it</h2>
+<ol>
+  <li><strong>File Form 8801 the year after you pay AMT.</strong> The IRS says to file it if line 21 is more than zero, even when you can't use any credit yet.</li>
+  <li><strong>Save the last page every year.</strong> Line 26 feeds next year's form. If you change tax software or preparers, bring it with you, because the number may not transfer.</li>
+  <li><strong>Keep both cost bases.</strong> Form 3921 shows the strike price and the value at exercise. Our <a href="/form-3921.html">Form 3921 guide</a> explains each box.</li>
+  <li><strong>Refigure the gain for AMT when you sell.</strong> The difference goes on Form 6251, line 2k. Miss it and your credit will look smaller than it should.</li>
+</ol>
+<p>Paid AMT in the past and never filed Form 8801? Ask a tax professional whether you have an unused credit and which returns need fixing.</p>
+<p>The credit is helpful, but it's not a reason to ignore the bill. You still need the cash when AMT is due. Run the exercise through the <a href="/iso-amt.html">ISO AMT estimator</a> first, and see the total cash needed in the <a href="/exercise-cost.html">exercise cost calculator</a>. The examples here cover federal tax only and leave out state AMT. This is general education, not tax advice, and it's pending CPA review.</p>
+      <aside class="blog-cta" data-cta="end_of_post"><p><strong>Enter your income and an exercise size to see the AMT it could trigger, and how much you could exercise before any is due.</strong></p><p><a class="cta-btn" href="/iso-amt.html">Open the ISO AMT estimator</a></p></aside>
+      <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Quick questions</h2><details><summary>Does the AMT credit expire?</summary><p>The tax code sets no expiration date for individuals. The credit is all of your past qualifying AMT minus what you've already used, so the unused part keeps carrying forward.</p></details><details><summary>Is the AMT credit refundable?</summary><p>No. It can lower your regular tax, but only down to that year's tentative minimum tax. It can't create a refund by itself, though it can make a refund bigger if you had tax withheld.</p></details><details><summary>When can I first claim it?</summary><p>On the return for the year after you paid AMT. If AMT was on your 2025 return, look at Form 8801 for your 2026 return. AMT for 2026 is first considered on your 2027 return.</p></details><details><summary>Do I have to sell the shares to use the credit?</summary><p>No. Any year when your regular tax is higher than your tentative minimum tax can free up some of it. A sale often speeds it up, because the gain is smaller for AMT than for regular tax.</p></details></section>
+      <section aria-labelledby="sources-h"><h2 id="sources-h">Sources</h2><ol class="sources"><li><a href="https://www.irs.gov/pub/irs-pdf/i8801.pdf" rel="nofollow">IRS, Instructions for Form 8801</a></li><li><a href="https://www.irs.gov/pub/irs-prior/f8801--2025.pdf" rel="nofollow">IRS, Form 8801 for 2025 (line numbers)</a></li><li><a href="https://www.law.cornell.edu/uscode/text/26/53" rel="nofollow">26 U.S.C. 53, Credit for prior year minimum tax liability</a></li><li><a href="https://www.irs.gov/pub/irs-pdf/i6251.pdf" rel="nofollow">IRS, Instructions for Form 6251 (lines 2i and 2k)</a></li><li><a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" rel="nofollow">IRS, Rev. Proc. 2025-32 (2026 brackets, AMT exemption and capital gains thresholds)</a></li><li><a href="https://www.irs.gov/taxtopics/tc559" rel="nofollow">IRS, Topic no. 559, Net investment income tax</a></li></ol></section>
+      <section aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul><li><a href="/blog/leaving-a-startup-stock-options-90-day-window.html">Leaving a startup with stock options: the 90-day window explained</a></li><li><a href="/blog/nso-exercise-taxes-w-2.html">NSO exercise taxes: what gets withheld and what hits your W-2</a></li><li><a href="/blog/form-3922-explained-box-by-box.html">Form 3922 explained: what each box means for your ESPP taxes</a></li></ul></section>
+      <section class="signup" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get tax-deadline reminders</h2>
+      <p>Vesting Math Pro is planned to save your scenarios and remind you before tax deadlines. Join the waitlist and we'll email you when it opens.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10349177/subscriptions" method="post">
+        <label for="signup-email">Email address</label>
+        <div class="signup-row">
+          <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <p class="signup-note">See the <a href="/privacy.html">privacy policy</a> for how we handle your email.</p>
+      </form>
+    </section>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Educational only. Not tax, legal or investment advice. Federal US rules only; state taxes are not modeled.</p>
+      <p><a href="/index.html">All calculators</a> &middot; <a href="/form-3921.html">Form 3921 guide</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/about.html">About</a> &middot; <a href="/disclaimer.html">Disclaimer</a> &middot; <a href="/privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+  <script src="/js/analytics.js" defer></script>
+</body>
+</html>
