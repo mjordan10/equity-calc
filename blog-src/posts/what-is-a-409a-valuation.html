@@ -1,0 +1,92 @@
+<!--
+{"title": "What is a 409A valuation? A plain guide",
+ "desc": "What is a 409A valuation? How it sets your strike price, how long it lasts, why it's lower than the investor price, and how it changes your tax bill.",
+ "h1": "What is a 409A valuation, and what does it mean for your options?",
+ "lead": "A private company has no stock ticker, so someone has to work out what its shares are worth. That number is the 409A valuation. It sets your strike price, and later on it helps decide your tax.",
+ "date": "2027-01-01", "category": "options",
+ "keyword": "what is a 409a valuation",
+ "keywords": ["409a valuation", "409a valuation meaning", "409a vs preferred price", "how often is a 409a valuation done", "409a strike price"],
+ "related": ["nso-exercise-taxes-w-2", "early-exercise-83b-election"],
+ "cta": {"href": "/exercise-cost.html", "label": "Estimate your exercise cost", "text": "Enter your strike price and the latest 409A value to see the cash you'd need to exercise."},
+ "q": "What is a 409A valuation?",
+ "answer": "A 409A valuation is an estimate of what one share of a private company's common stock is worth, named after section 409A of the tax code. Companies use it to set the strike price on new stock options, and it's generally good for up to 12 months unless something important changes sooner.",
+ "faq": [
+  ["Is the 409A value what my shares would sell for?", "Not necessarily. It's an estimate made under tax rules on one date, and a buyer, a tender offer or an IPO could price the shares higher or lower."],
+  ["Does a new 409A change my strike price?", "No. Your strike price is set when the option is granted. A new 409A changes the strike price of later grants and the spread if you exercise."],
+  ["Can employees see the 409A report?", "Companies usually share the value per share, not the whole report. Ask your equity team for the current value and the date it was set."],
+  ["Do public companies need a 409A valuation?", "Generally not for their traded stock. The rules let them base fair market value on actual market prices."]
+ ],
+ "sources": [
+  ["26 CFR 1.409A-1, Definitions and covered plans (stock valuation rules)", "https://www.law.cornell.edu/cfr/text/26/1.409A-1"],
+  ["26 U.S.C. 409A, Nonqualified deferred compensation plans", "https://www.law.cornell.edu/uscode/text/26/409A"],
+  ["26 U.S.C. 422, Incentive stock options", "https://www.law.cornell.edu/uscode/text/26/422"],
+  ["26 CFR 1.422-2, Incentive stock options defined (option price)", "https://www.law.cornell.edu/cfr/text/26/1.422-2"],
+  ["IRS, Publication 5992, Equity (Stock)-Based Compensation Audit Techniques Guide", "https://www.irs.gov/pub/irs-pdf/p5992.pdf"]
+ ]}
+-->
+<p>If you have startup options, you've probably seen the phrase "409A" in a grant letter or next to a price in your equity account. You don't need to know how the math is done. You do need to know which of your own numbers it touches.</p>
+
+<h2>Why companies get one</h2>
+<p>Section 409A of the tax code covers deferred pay. Stock options can stay outside it, but only if the strike price is never below the share's fair market value on the grant date. Set the strike too low, and the option can be treated as deferred pay that breaks the rules.</p>
+<p>The cost of getting that wrong lands on the person holding the options. Under section 409A, the deferred amount becomes income once it's no longer at risk of forfeiture, and on top of the regular tax there's:</p>
+<ul>
+  <li>an extra tax of 20% of that income, and</li>
+  <li>interest, charged at the IRS underpayment rate plus 1 percentage point.</li>
+</ul>
+<p>So a careful valuation protects you as much as the company.</p>
+<p>Incentive stock options (ISOs) are carved out of 409A. They have their own rule, though, which also says the strike price can't be below fair market value at grant. The law forgives a wrong price if the company made a good-faith attempt to get it right. Most startups use the same 409A value for both types.</p>
+
+<h2>How the value is worked out</h2>
+<p>The regulations don't name one formula. They ask for a reasonable method, applied reasonably, that looks at things like:</p>
+<ul>
+  <li>what the company owns, including things like patents</li>
+  <li>the cash it's expected to bring in</li>
+  <li>what similar companies are worth</li>
+  <li>recent sales of its own stock between unrelated parties</li>
+  <li>discounts because the shares are hard to sell</li>
+</ul>
+<p>Three methods get extra protection. If a company uses one properly, the IRS has to show the result was "grossly unreasonable" to challenge it:</p>
+<ol>
+  <li><strong>An independent appraisal</strong> dated within the past 12 months.</li>
+  <li><strong>A written report for a young startup</strong> by someone qualified, when the company is under 10 years old and isn't expecting a sale within 90 days or an IPO within 180 days.</li>
+  <li><strong>A set formula</strong> that's used the same way for certain other share transfers too.</li>
+</ol>
+<p>People usually mean the first one when they say "we got our 409A done."</p>
+
+<!--cta-->
+
+<h2>How long a 409A lasts</h2>
+<p>Twelve months is the outer limit, not a guarantee. The rules say an older value can't be relied on if it leaves out new information that could matter to the price. A new funding round is the usual example. Winning a huge contract, resolving a big lawsuit or getting a serious offer to buy the company could also count.</p>
+<p>That's why some companies pause new grants around a fundraise. They're waiting for a fresh number.</p>
+
+<h2>Why it's lower than the investor price</h2>
+<p>Say investors just paid $10 a share and your option letter says $3. That gap is normal. Investors typically buy preferred stock, which often comes with rights like getting paid back first in a sale. You're getting options on common stock, which usually has none of that and can't easily be sold.</p>
+<p>A lower 409A is good news at grant, since it means a lower strike price. Just don't value an offer by multiplying your options by the investor price. The <a href="/offer-comparison.html">offer comparison calculator</a> lets you test a few share values instead of trusting one.</p>
+
+<h2>Where it shows up in your taxes</h2>
+<p>The 409A value matters at two moments:</p>
+<ul>
+  <li><strong>At grant,</strong> it sets your strike price. That number then stays put.</li>
+  <li><strong>At exercise,</strong> the value at that time sets your spread, which is the share value minus your strike price.</li>
+</ul>
+<p>Here's an example. You have 10,000 vested nonstatutory options (NSOs) with a $1 strike, and the current 409A is $4.</p>
+<table>
+  <thead><tr><th style="text-align:left">Cash due at exercise</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td style="text-align:left">Strike price: 10,000 x $1</td><td>$10,000</td></tr>
+    <tr><td style="text-align:left">Federal withholding: 22% of the $30,000 spread</td><td>$6,600</td></tr>
+    <tr><td style="text-align:left">Social Security and Medicare: 7.65% of $30,000</td><td>$2,295</td></tr>
+    <tr><td style="text-align:left"><strong>Total</strong></td><td><strong>$18,895</strong></td></tr>
+  </tbody>
+</table>
+<p>This assumes your pay for the year, including the spread, is under the Social Security wage limit. State tax is left out. If a new 409A came in at $6 before you exercised, the spread would grow to $50,000 and the total to $24,825, for the same shares.</p>
+<p>With ISOs there's no withholding, but the same spread counts toward the alternative minimum tax if you keep the shares past year end. The <a href="/iso-amt.html">ISO AMT estimator</a> uses the 409A value for that.</p>
+
+<h2>Questions to ask your company</h2>
+<ol>
+  <li>What is the current 409A value per share, and what date is it from?</li>
+  <li>Is a new one expected soon? If you plan to exercise anyway, a higher value means a bigger spread.</li>
+  <li>For a new offer, has the strike price been set, or will the board set it when it approves the grant?</li>
+</ol>
+<p>Don't rush to exercise only because the 409A is about to go up. You'd be putting cash into shares you may not be able to sell for years.</p>
+<p>This is general education, not tax advice, and it's pending CPA review. A tax professional can check how the numbers apply to your grant.</p>
